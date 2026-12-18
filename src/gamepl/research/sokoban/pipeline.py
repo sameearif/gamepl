@@ -188,7 +188,7 @@ def lock(root, plan):
     shutil.copytree(root, destination / "experiment")
     source = destination / "reproduction"
     source.mkdir()
-    for name in ("src", "tests", "docs"):
+    for name in ("src", "tests"):
         shutil.copytree(name, source / name, ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "*.egg-info"))
     for name in ("README.md", "pyproject.toml", "requirements.txt"):
         shutil.copyfile(name, source / name)

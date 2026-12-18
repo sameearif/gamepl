@@ -28,7 +28,7 @@ Each game uses a local Pygame window. Run these commands individually.
 | Connect Four | `python -m gamepl connect-four play` | [Tactical features and bounded search](outputs/connect_four/connect_four_final/06_research_report/report.md) |
 | Sokoban | `python -m gamepl sokoban play` | [Greedy control](outputs/sokoban/final_run/05_report/report.md) and [planning](outputs/sokoban/planning_run/05_report/report.md) |
 | Pong | `python -m gamepl pong play --checkpoint outputs/pong/final_run/teacher_seed_42/01_teacher/policy.pt` | [Trajectory control](outputs/pong/final_run/05_report/report.md) |
-| Chess | `python -m gamepl chess play --tablebase outputs/chess/final_run/00_reference/tablebase.npz --checkpoint outputs/chess/final_run/teacher_seed_42/01_teacher/policy.pt` | [King and rook versus king](outputs/chess/final_run/05_report/report.md) |
+| Chess | `python -m gamepl chess play --tablebase outputs/chess/final_run/00_reference/tablebase.npz --checkpoint outputs/chess/final_run/teacher_seed_42/01_teacher/policy.pt` | [King and rook versus king](outputs/chess/final_run/05_report/report.md) and [results plot](outputs/chess/final_run/figures/chess_results.png) |
 | Space Invaders | `python -m gamepl space-invaders play --checkpoint outputs/space_invaders/final_run/teacher_seed_42/01_teacher/policy.pt` | [Single-wave control](outputs/space_invaders/final_run/05_report/report.md) |
 
 ## Reproduce the core experiments
@@ -79,12 +79,14 @@ python -m gamepl report --run my_run
 
 The original Tic-tac-toe training source was not fully recovered. The included checkpoints preserve the inputs used in the analyses. Training again need not produce identical weights. Use fresh run names for all games because saved stages include source and settings hashes.
 
+For a new Sokoban planning run, use `python -m gamepl sokoban improve --run my_planning_run`. The pipeline uses the locally frozen baseline when present. In a fresh clone, it verifies the saved levels and three teacher checkpoints against the [baseline hashes](outputs/sokoban/planning_run/sokoban_baseline.json).
+
 ## Repository map
 
 - [Game rules](src/gamepl/games/) and [interactive windows](src/gamepl/ui/)
 - [Neural and program players](src/gamepl/players/) and [tree compiler](src/gamepl/language/)
 - [Research pipelines](src/gamepl/research/), [experiments and checks](tools/), and [tests](tests/)
-- [Language semantics](docs/tree_language_semantics.md), [formal proof guide](formal/README.md), and [experiment protocols](docs/)
+- [Formal proof guide](formal/README.md), [tree semantics](formal/Policy.lean), and [repair implementation](tools/final_repair.py)
 - [Saved runs](outputs/) with models, exported programs, measurements and counterexamples
 
 New runs, local environment listings and generated snapshot archives stay outside version control. The repository includes the measured run directories. Commands that verify a separate frozen archive require a snapshot created locally.

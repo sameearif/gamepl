@@ -53,7 +53,6 @@ def main():
     shutil.copytree("tests", reproduction / "tests", ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
     for name in ("pyproject.toml", "requirements.txt", "README.md"):
         shutil.copyfile(name, reproduction / name)
-    shutil.copytree("docs", reproduction / "docs")
     versions = {name: importlib.metadata.version(name) for name in
                 ("torch", "numpy", "scikit-learn", "matplotlib", "pygame", "pytest")}
     (destination / "package_versions.json").write_text(json.dumps(versions, indent=2) + "\n")

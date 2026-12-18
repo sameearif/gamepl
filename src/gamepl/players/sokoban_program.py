@@ -78,7 +78,7 @@ def program_text(program):
     lines = [program["method"], "", "Only legal U,R,D,L actions are candidates; that order breaks ties.",
              "Board trees return four action preferences; score trees are summed for each candidate.",
              f"Score multiplier: {program['rate']}. Feature calculations are excluded from node counts.",
-             "Features use normalized fractions; exact definitions are in features.py and docs/sokoban_features.md.", ""]
+             "Features use normalized fractions. See src/gamepl/research/sokoban/features.py for definitions.", ""]
 
     def render(tree, indent):
         if "feature" not in tree:
