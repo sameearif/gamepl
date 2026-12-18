@@ -1,0 +1,34 @@
+{
+  "language_version": 1,
+  "name": "Tree ensemble: squared-error objective",
+  "method": "squared_error_ensemble",
+  "kind": "move_scoring_program",
+  "features": "move_after_effects",
+  "learning_rate": 0.5,
+  "trees": [
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": 0.10660324566312256
+        },
+        "right": {
+          "score": 0.46968283582089554
+        }
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": 0.5874558303886925
+        },
+        "right": {
+          "score": 0.8768115942028986
+        }
+      }
+    }
+  ]
+}

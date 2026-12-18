@@ -1,0 +1,164 @@
+{
+  "selected": {
+    "candidate": "depth_5",
+    "depth_limit": 5,
+    "trees": 1,
+    "nodes": 47,
+    "training": {
+      "boards": 3160,
+      "agreement": 0.6908227848101266,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    },
+    "validation": {
+      "boards": 683,
+      "agreement": 0.6412884333821376,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "depth_1",
+      "depth_limit": 1,
+      "trees": 1,
+      "nodes": 3,
+      "training": {
+        "boards": 3160,
+        "agreement": 0.5417721518987342,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      },
+      "validation": {
+        "boards": 683,
+        "agreement": 0.48462664714494874,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      }
+    },
+    {
+      "candidate": "depth_2",
+      "depth_limit": 2,
+      "trees": 1,
+      "nodes": 7,
+      "training": {
+        "boards": 3160,
+        "agreement": 0.6787974683544303,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      },
+      "validation": {
+        "boards": 683,
+        "agreement": 0.6207906295754027,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      }
+    },
+    {
+      "candidate": "depth_3",
+      "depth_limit": 3,
+      "trees": 1,
+      "nodes": 15,
+      "training": {
+        "boards": 3160,
+        "agreement": 0.6636075949367088,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      },
+      "validation": {
+        "boards": 683,
+        "agreement": 0.6354319180087847,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      }
+    },
+    {
+      "candidate": "depth_4",
+      "depth_limit": 4,
+      "trees": 1,
+      "nodes": 29,
+      "training": {
+        "boards": 3160,
+        "agreement": 0.6977848101265823,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      },
+      "validation": {
+        "boards": 683,
+        "agreement": 0.6383601756954612,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      }
+    },
+    {
+      "candidate": "depth_5",
+      "depth_limit": 5,
+      "trees": 1,
+      "nodes": 47,
+      "training": {
+        "boards": 3160,
+        "agreement": 0.6908227848101266,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      },
+      "validation": {
+        "boards": 683,
+        "agreement": 0.6412884333821376,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      }
+    },
+    {
+      "candidate": "depth_6",
+      "depth_limit": 6,
+      "trees": 1,
+      "nodes": 79,
+      "training": {
+        "boards": 3160,
+        "agreement": 0.685126582278481,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      },
+      "validation": {
+        "boards": 683,
+        "agreement": 0.6325036603221084,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      }
+    },
+    {
+      "candidate": "depth_8",
+      "depth_limit": 8,
+      "trees": 1,
+      "nodes": 191,
+      "training": {
+        "boards": 3160,
+        "agreement": 0.6772151898734177,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      },
+      "validation": {
+        "boards": 683,
+        "agreement": 0.6134699853587116,
+        "raw_agreement": null,
+        "raw_illegal_choices": null,
+        "zero_support_fallbacks": null
+      }
+    }
+  ]
+}

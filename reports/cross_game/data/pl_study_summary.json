@@ -1,0 +1,167 @@
+{
+  "selected": [
+    {
+      "seed": 42,
+      "method": "uniform",
+      "depth": 10,
+      "nodes": 345,
+      "fidelity": {
+        "training": 0.6981012658227848,
+        "validation": 0.6032210834553441,
+        "test": 0.6410635155096012
+      },
+      "exhaustive_outcome_errors": 568,
+      "fixed_seat_losses": 0
+    },
+    {
+      "seed": 42,
+      "method": "neural_q_spread",
+      "depth": 10,
+      "nodes": 375,
+      "fidelity": {
+        "training": 0.700632911392405,
+        "validation": 0.6193265007320644,
+        "test": 0.6514032496307238
+      },
+      "exhaustive_outcome_errors": 563,
+      "fixed_seat_losses": 0
+    },
+    {
+      "seed": 42,
+      "method": "exact_value_spread_privileged",
+      "depth": 10,
+      "nodes": 383,
+      "fidelity": {
+        "training": 0.6965189873417722,
+        "validation": 0.5797950219619327,
+        "test": 0.6336779911373708
+      },
+      "exhaustive_outcome_errors": 554,
+      "fixed_seat_losses": 1
+    },
+    {
+      "seed": 7,
+      "method": "uniform",
+      "depth": 10,
+      "nodes": 425,
+      "fidelity": {
+        "training": 0.6914556962025317,
+        "validation": 0.5929721815519766,
+        "test": 0.5923190546528804
+      },
+      "exhaustive_outcome_errors": 598,
+      "fixed_seat_losses": 2
+    },
+    {
+      "seed": 7,
+      "method": "neural_q_spread",
+      "depth": 10,
+      "nodes": 461,
+      "fidelity": {
+        "training": 0.7015822784810126,
+        "validation": 0.6105417276720352,
+        "test": 0.6011816838995568
+      },
+      "exhaustive_outcome_errors": 550,
+      "fixed_seat_losses": 1
+    },
+    {
+      "seed": 7,
+      "method": "exact_value_spread_privileged",
+      "depth": 10,
+      "nodes": 445,
+      "fidelity": {
+        "training": 0.6882911392405063,
+        "validation": 0.5915080527086384,
+        "test": 0.6115214180206795
+      },
+      "exhaustive_outcome_errors": 587,
+      "fixed_seat_losses": 1
+    },
+    {
+      "seed": 123,
+      "method": "uniform",
+      "depth": 10,
+      "nodes": 359,
+      "fidelity": {
+        "training": 0.710126582278481,
+        "validation": 0.6178623718887262,
+        "test": 0.6100443131462334
+      },
+      "exhaustive_outcome_errors": 594,
+      "fixed_seat_losses": 1
+    },
+    {
+      "seed": 123,
+      "method": "neural_q_spread",
+      "depth": 10,
+      "nodes": 373,
+      "fidelity": {
+        "training": 0.714240506329114,
+        "validation": 0.6281112737920937,
+        "test": 0.6159527326440177
+      },
+      "exhaustive_outcome_errors": 584,
+      "fixed_seat_losses": 1
+    },
+    {
+      "seed": 123,
+      "method": "exact_value_spread_privileged",
+      "depth": 10,
+      "nodes": 383,
+      "fidelity": {
+        "training": 0.6996835443037974,
+        "validation": 0.6061493411420205,
+        "test": 0.6100443131462334
+      },
+      "exhaustive_outcome_errors": 617,
+      "fixed_seat_losses": 2
+    }
+  ],
+  "repairs": [
+    {
+      "seed": 42,
+      "original_nodes": 345,
+      "nodes": 1939,
+      "fidelity": {
+        "training": 0.7506329113924051,
+        "validation": 0.6837481698389458,
+        "test": 0.7178729689807977
+      },
+      "exhaustive_outcome_errors": 0,
+      "compiled_action_mismatches": 0
+    },
+    {
+      "seed": 7,
+      "original_nodes": 425,
+      "nodes": 1999,
+      "fidelity": {
+        "training": 0.7541139240506329,
+        "validation": 0.6617862371888726,
+        "test": 0.6971935007385525
+      },
+      "exhaustive_outcome_errors": 0,
+      "compiled_action_mismatches": 0
+    },
+    {
+      "seed": 123,
+      "original_nodes": 359,
+      "nodes": 1871,
+      "fidelity": {
+        "training": 0.7446202531645569,
+        "validation": 0.6705710102489019,
+        "test": 0.6676514032496307
+      },
+      "exhaustive_outcome_errors": 0,
+      "compiled_action_mismatches": 0
+    }
+  ],
+  "teacher_cell": 4,
+  "chosen_cell": 3,
+  "best_cells": [
+    4,
+    6,
+    7,
+    9
+  ]
+}

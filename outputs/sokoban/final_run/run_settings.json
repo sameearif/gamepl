@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "level_seed": 271828,
+  "split_seed": 161803,
+  "rollout_seed": 314159,
+  "levels": 60,
+  "training_layouts": 40,
+  "validation_layouts": 10,
+  "test_layouts": 10,
+  "teacher_seeds": [
+    42,
+    7,
+    123
+  ],
+  "epochs": 120,
+  "learning_rate": 0.002,
+  "batch_size": 512,
+  "cases_per_level": 12,
+  "horizon": 128,
+  "board_depths": [
+    4,
+    8,
+    12
+  ],
+  "move_depths": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "ensemble_depths": [
+    2,
+    3
+  ],
+  "ensemble_counts": [
+    5,
+    10,
+    20
+  ],
+  "ensemble_rate": 0.5,
+  "training_method": "exact_solver_supervised_multi_optimal_action_imitation",
+  "architecture": "sokoban_shared_24_64_64_v1",
+  "device": "cpu",
+  "source_sha256": "bc4cbd0e1834b6166ee66140e1af47adf2b603b3320b291e341c755443d0b5a9",
+  "software": {
+    "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "torch": "2.15.0",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "pygame": "2.6.1",
+    "pytest": "9.2.0"
+  }
+}

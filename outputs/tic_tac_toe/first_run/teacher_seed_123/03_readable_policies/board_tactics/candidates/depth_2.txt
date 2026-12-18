@@ -1,0 +1,21 @@
+Board tree: tactical features
+=============================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+Follow the conditions to a leaf, then choose the legal cell with the largest preference.
+If every legal preference is zero, choose the lowest-numbered legal cell.
+
+Tree 1
+    IF center: opponent can win here is false:
+        IF bottom-left: opponent can win here is false:
+            preferences = cell 1: 0.169317, cell 2: 0.087237, cell 3: 0.151268, cell 4: 0.092823, cell 5: 0.109583, cell 6: 0.089815, cell 7: 0.075634, cell 8: 0.088956, cell 9: 0.135367
+        ELSE:
+            preferences = cell 1: 0.033033, cell 2: 0.027027, cell 3: 0.060060, cell 4: 0.039039, cell 5: 0.009009, cell 6: 0.075075, cell 7: 0.681682, cell 8: 0.039039, cell 9: 0.036036
+    ELSE:
+        IF top-left: we can win here is false:
+            preferences = cell 1: 0.016598, cell 2: 0.020747, cell 3: 0.049793, cell 4: 0.018672, cell 5: 0.804979, cell 6: 0.018672, cell 7: 0.035270, cell 8: 0.012448, cell 9: 0.022822
+        ELSE:
+            preferences = cell 1: 0.722222, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.277778, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000

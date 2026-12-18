@@ -1,0 +1,1205 @@
+{
+  "perfect_reference": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 392,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / O . . / X X .",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / O . X / X X .",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . O . / . X X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . O / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 85,
+      "counterexamples": [
+        {
+          "board": "O . . / . O . / . X .",
+          "chosen_move": "top-middle (cell 2)",
+          "best_outcome": -1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O . . / . O X / . . .",
+          "chosen_move": "top-middle (cell 2)",
+          "best_outcome": -1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O . . / . . O / O X X",
+          "chosen_move": "top-middle (cell 2)",
+          "best_outcome": -1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O . . / . . . / O . X",
+          "chosen_move": "top-middle (cell 2)",
+          "best_outcome": -1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O . . / . . . / O X .",
+          "chosen_move": "top-middle (cell 2)",
+          "best_outcome": -1,
+          "chosen_outcome": -1
+        }
+      ]
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 0,
+      "counterexamples": []
+    }
+  },
+  "neural_teacher": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 354,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . O . / . X X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . X / X O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . X X / . . O",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 297,
+      "counterexamples": [
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . . / . X .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 0,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 412,
+      "counterexamples": [
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . . / . X .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 0,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    }
+  },
+  "neural_without_masking": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 2564,
+      "counterexamples": [
+        {
+          "board": "O O . / O O X / . X X",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O O X / X . X",
+          "chosen_move": "middle-right (cell 6)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "bottom-left (cell 7)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / . X X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        }
+      ]
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 1398,
+      "counterexamples": [
+        {
+          "board": "O O . / O O X / . X X",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O O X / X . X",
+          "chosen_move": "middle-right (cell 6)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "bottom-left (cell 7)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / . X X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / X . X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 1455,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "bottom-left (cell 7)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / . X X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / X . X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / X X .",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        }
+      ]
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 2768,
+      "counterexamples": [
+        {
+          "board": "O O . / O O X / . X X",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O O X / X . X",
+          "chosen_move": "middle-right (cell 6)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "bottom-left (cell 7)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / . X X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        }
+      ]
+    }
+  },
+  "board_cells": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 406,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / O . . / X X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . X O / . X X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O . / . X O / X . .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 379,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . . / . X .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 0,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 515,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . . / . X .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 0,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    }
+  },
+  "board_tactics": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 333,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . O . / . X X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . X / X O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . X X / . O .",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 182,
+      "counterexamples": [
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 408,
+      "counterexamples": [
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    }
+  },
+  "move_tactics": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 32,
+      "counterexamples": [
+        {
+          "board": "O O X / . . X / . O .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O . . / O . O / X X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": ". O . / O . O / . X X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": ". O . / O . O / X X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": ". O . / O . X / . O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 252,
+      "counterexamples": [
+        {
+          "board": "O O X / . . O / . . X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . O / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . . / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . . / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / X . O / . . X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        }
+      ]
+    }
+  },
+  "move_after_effects": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 88,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . O / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . X X / . O .",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . X X / . . O",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 223,
+      "counterexamples": [
+        {
+          "board": "O O X / . . O / . . X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . O / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . . / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . . / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / X . O / . . X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        }
+      ]
+    }
+  },
+  "squared_error_ensemble": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 132,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . O / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . X X / . O .",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . X X / . . O",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 194,
+      "counterexamples": [
+        {
+          "board": "O O X / . . O / . . X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . O / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . . / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . . / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / X . O / . . X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        }
+      ]
+    }
+  },
+  "ranking_ensemble": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 56,
+      "counterexamples": [
+        {
+          "board": "O O X / . . . / . O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O X / . . X / . O .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O X / X . . / . O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O . . / O . O / X . X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O . . / O . O / X X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 0,
+      "counterexamples": []
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 186,
+      "counterexamples": [
+        {
+          "board": "O O X / . . O / . . X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . O / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . . / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / . . . / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O X / X . O / . . X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        }
+      ]
+    }
+  },
+  "board_cells_without_masking": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 118,
+      "counterexamples": [
+        {
+          "board": "O O . / . . X / X X O",
+          "chosen_move": "top-middle (cell 2)",
+          "best_outcome": -1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / . X . / . O X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / X X O / . O X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 0,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / X X . / . O .",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / X X . / . O X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        }
+      ]
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 440,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / O . . / X X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . X O / . X X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 0
+        },
+        {
+          "board": "O O . / . X O / X . .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 411,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . . / . X .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 0,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 602,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . . / . X .",
+          "chosen_move": "bottom-right (cell 9)",
+          "best_outcome": 0,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    }
+  },
+  "board_tactics_without_masking": {
+    "legality": {
+      "eligible_boards": 4520,
+      "violations": 363,
+      "counterexamples": [
+        {
+          "board": "O O . / . . X / O X .",
+          "chosen_move": "top-middle (cell 2)",
+          "best_outcome": -1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / . X . / O X .",
+          "chosen_move": "top-middle (cell 2)",
+          "best_outcome": -1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / . X . / . O X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / X O . / X . .",
+          "chosen_move": "bottom-left (cell 7)",
+          "best_outcome": -1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / X X O / . O X",
+          "chosen_move": "top-left (cell 1)",
+          "best_outcome": 0,
+          "chosen_outcome": null
+        }
+      ]
+    },
+    "immediate_win": {
+      "eligible_boards": 2358,
+      "violations": 347,
+      "counterexamples": [
+        {
+          "board": "O O . / O . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . O . / . X X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . . / X . X",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        },
+        {
+          "board": "O O . / . . X / X O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . X X / . O .",
+          "chosen_move": "top-right (cell 3)",
+          "best_outcome": 1,
+          "chosen_outcome": 1
+        }
+      ]
+    },
+    "immediate_safety": {
+      "eligible_boards": 2440,
+      "violations": 267,
+      "counterexamples": [
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    },
+    "optimal_outcome": {
+      "eligible_boards": 4520,
+      "violations": 685,
+      "counterexamples": [
+        {
+          "board": "O O . / O . X / X . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / O X .",
+          "chosen_move": "top-middle (cell 2)",
+          "best_outcome": -1,
+          "chosen_outcome": null
+        },
+        {
+          "board": "O O . / . . X / . . .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / . X .",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        },
+        {
+          "board": "O O . / . . X / X O X",
+          "chosen_move": "center (cell 5)",
+          "best_outcome": 1,
+          "chosen_outcome": -1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,528 @@
+Board tree: tactical features
+=============================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+Follow the conditions to a leaf, then choose the legal cell with the largest preference.
+If every legal preference is zero, choose the lowest-numbered legal cell.
+
+Tree 1
+    IF center: opponent can win here is false:
+        IF top-right: opponent can win here is false:
+            IF bottom-right: we can win here is false:
+                IF top-left: opponent can win here is false:
+                    IF bottom-left: opponent can win here is false:
+                        IF middle-right: we can win here is false:
+                            IF bottom-middle: we can win here is false:
+                                IF middle-left: opponent can win here is false:
+                                    IF top-middle: opponent can win here is false:
+                                        IF bottom-right: opponent can win here is false:
+                                            preferences = cell 1: 0.118135, cell 2: 0.078756, cell 3: 0.124352, cell 4: 0.095337, cell 5: 0.202073, cell 6: 0.107772, cell 7: 0.097409, cell 8: 0.111917, cell 9: 0.064249
+                                        ELSE:
+                                            preferences = cell 1: 0.092437, cell 2: 0.025210, cell 3: 0.075630, cell 4: 0.025210, cell 5: 0.025210, cell 6: 0.042017, cell 7: 0.058824, cell 8: 0.008403, cell 9: 0.647059
+                                    ELSE:
+                                        IF top-left: we can win here is false:
+                                            preferences = cell 1: 0.025641, cell 2: 0.683761, cell 3: 0.068376, cell 4: 0.059829, cell 5: 0.025641, cell 6: 0.034188, cell 7: 0.034188, cell 8: 0.017094, cell 9: 0.051282
+                                        ELSE:
+                                            preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF top-left: we can win here is false:
+                                        IF center: opponent can fork here is false:
+                                            preferences = cell 1: 0.008772, cell 2: 0.105263, cell 3: 0.000000, cell 4: 0.745614, cell 5: 0.008772, cell 6: 0.017544, cell 7: 0.078947, cell 8: 0.035088, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.294118, cell 5: 0.529412, cell 6: 0.176471, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF bottom-left: opponent can fork here is false:
+                                    IF center: we can win here is false:
+                                        IF middle-right: we can fork here is false:
+                                            preferences = cell 1: 0.032258, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.048387, cell 5: 0.016129, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.903226, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.117647, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.176471, cell 7: 0.000000, cell 8: 0.705882, cell 9: 0.000000
+                                    ELSE:
+                                        IF middle-right: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.500000, cell 5: 0.500000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF the top-left cell contains the rival's mark:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF bottom-middle: opponent can fork here is false:
+                                            preferences = cell 1: 0.500000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.500000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF top-left: we can win here is false:
+                                IF top-left: we can fork here is false:
+                                    IF center: we can win here is false:
+                                        IF bottom-right: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.015873, cell 3: 0.000000, cell 4: 0.015873, cell 5: 0.000000, cell 6: 0.936508, cell 7: 0.000000, cell 8: 0.031746, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.500000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.500000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF bottom-middle: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.333333, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.333333, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.333333, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF top-left: opponent can fork here is false:
+                                        IF top-middle: opponent can win here is false:
+                                            preferences = cell 1: 0.200000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.100000, cell 5: 0.000000, cell 6: 0.400000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.300000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 1.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF middle-right: opponent can win here is false:
+                                    IF the top-middle cell contains the rival's mark:
+                                        IF top-right: opponent can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF middle-right: we can win here is false:
+                            IF top-right: we can win here is false:
+                                IF bottom-left: we can win here is false:
+                                    IF top-middle: opponent can win here is false:
+                                        IF middle-right: opponent can win here is false:
+                                            preferences = cell 1: 0.008065, cell 2: 0.056452, cell 3: 0.024194, cell 4: 0.104839, cell 5: 0.032258, cell 6: 0.008065, cell 7: 0.645161, cell 8: 0.072581, cell 9: 0.048387
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.071429, cell 4: 0.071429, cell 5: 0.000000, cell 6: 0.571429, cell 7: 0.285714, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF bottom-right: opponent can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.750000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.062500, cell 7: 0.187500, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.333333, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.666667, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF middle-left: we can win here is false:
+                                        IF middle-right: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.028571, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.014286, cell 7: 0.957143, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.117647, cell 3: 0.058824, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.058824, cell 7: 0.764706, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF top-left: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-left cell does not contain our mark:
+                                    IF middle-left: opponent can fork here is false:
+                                        IF bottom-middle: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.666667, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.333333, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF middle-right: opponent can win here is false:
+                                IF top-middle: we can fork here is false:
+                                    IF top-left: we can fork here is false:
+                                        IF the bottom-middle cell does not contain our mark:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF bottom-middle: we can win here is false:
+                        IF middle-right: we can win here is false:
+                            IF top-left: we can win here is false:
+                                IF middle-right: opponent can win here is false:
+                                    IF middle-left: we can win here is false:
+                                        IF middle-left: opponent can win here is false:
+                                            preferences = cell 1: 0.686131, cell 2: 0.051095, cell 3: 0.072993, cell 4: 0.036496, cell 5: 0.029197, cell 6: 0.000000, cell 7: 0.087591, cell 8: 0.007299, cell 9: 0.029197
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF the bottom-left cell does not contain our mark:
+                                            preferences = cell 1: 0.166667, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.833333, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF the center cell does not contain our mark:
+                                        IF the bottom-left cell does not contain our mark:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.571429, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.428571, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF bottom-middle: opponent can fork here is false:
+                                            preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF top-middle: we can fork here is false:
+                                    IF top-right: we can win here is false:
+                                        IF top-right: we can fork here is false:
+                                            preferences = cell 1: 0.950000, cell 2: 0.012500, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.012500, cell 7: 0.012500, cell 8: 0.012500, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.500000, cell 2: 0.500000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF the bottom-middle cell contains the rival's mark:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF the top-right cell contains the rival's mark:
+                                        preferences = cell 1: 0.000000, cell 2: 1.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF top-right: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF middle-right: opponent can win here is false:
+                                IF the bottom-middle cell does not contain our mark:
+                                    IF the center cell does not contain our mark:
+                                        preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF bottom-middle: we can fork here is false:
+                                            preferences = cell 1: 0.250000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.750000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the top-right cell does not contain our mark:
+                            IF the center cell does not contain our mark:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                            ELSE:
+                                IF middle-left: we can fork here is false:
+                                    IF the middle-right cell contains the rival's mark:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF the middle-right cell does not contain our mark:
+                                            preferences = cell 1: 0.666667, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.333333, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+            ELSE:
+                IF bottom-right: opponent can win here is false:
+                    IF top-middle: opponent can win here is false:
+                        IF middle-left: we can win here is false:
+                            IF top-right: opponent can fork here is false:
+                                IF bottom-left: we can win here is false:
+                                    IF bottom-middle: opponent can fork here is false:
+                                        IF middle-left: we can fork here is false:
+                                            preferences = cell 1: 0.014286, cell 2: 0.014286, cell 3: 0.028571, cell 4: 0.000000, cell 5: 0.014286, cell 6: 0.014286, cell 7: 0.014286, cell 8: 0.028571, cell 9: 0.871429
+                                        ELSE:
+                                            preferences = cell 1: 0.142857, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.142857, cell 5: 0.000000, cell 6: 0.071429, cell 7: 0.000000, cell 8: 0.071429, cell 9: 0.571429
+                                    ELSE:
+                                        IF the center cell contains the rival's mark:
+                                            preferences = cell 1: 0.500000, cell 2: 0.250000, cell 3: 0.000000, cell 4: 0.250000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.142857, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.142857, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.714286
+                                ELSE:
+                                    IF the middle-right cell does not contain our mark:
+                                        IF the middle-right cell contains the rival's mark:
+                                            preferences = cell 1: 0.000000, cell 2: 0.250000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.250000, cell 8: 0.000000, cell 9: 0.500000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF middle-left: we can fork here is false:
+                                    IF the center cell does not contain our mark:
+                                        IF top-left: we can win here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF bottom-left: we can win here is false:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                    ELSE:
+                        preferences = cell 1: 0.000000, cell 2: 1.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF middle-left: opponent can win here is false:
+                        IF top-middle: we can win here is false:
+                            IF bottom-middle: opponent can fork here is false:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                            ELSE:
+                                IF bottom-left: opponent can win here is false:
+                                    IF the middle-left cell does not contain our mark:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                        ELSE:
+                            IF middle-left: we can fork here is false:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                            ELSE:
+                                IF the top-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 1.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF middle-left: opponent can fork here is false:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 1.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF middle-left: we can win here is false:
+                            IF top-right: opponent can fork here is false:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+        ELSE:
+            IF middle-right: we can win here is false:
+                IF bottom-left: opponent can win here is false:
+                    IF middle-left: we can win here is false:
+                        IF center: we can win here is false:
+                            IF bottom-middle: we can win here is false:
+                                IF top-right: we can win here is false:
+                                    IF bottom-left: we can win here is false:
+                                        IF middle-left: opponent can win here is false:
+                                            preferences = cell 1: 0.047619, cell 2: 0.027211, cell 3: 0.748299, cell 4: 0.000000, cell 5: 0.013605, cell 6: 0.020408, cell 7: 0.027211, cell 8: 0.047619, cell 9: 0.068027
+                                        ELSE:
+                                            preferences = cell 1: 0.058824, cell 2: 0.000000, cell 3: 0.529412, cell 4: 0.352941, cell 5: 0.000000, cell 6: 0.058824, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF middle-left: opponent can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.250000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.750000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.750000, cell 4: 0.250000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF center: we can fork here is false:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF middle-left: opponent can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.333333, cell 4: 0.000000, cell 5: 0.666667, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF the top-left cell contains the rival's mark:
+                                        IF middle-right: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.500000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.500000, cell 9: 0.000000
+                                    ELSE:
+                                        IF the middle-left cell does not contain our mark:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the bottom-left cell contains the rival's mark:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF top-middle: opponent can fork here is false:
+                                IF top-middle: we can fork here is false:
+                                    IF the middle-right cell does not contain our mark:
+                                        IF middle-left: opponent can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.500000, cell 4: 0.500000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.333333, cell 4: 0.666667, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF the bottom-middle cell does not contain our mark:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF top-right: we can win here is false:
+                        IF the middle-right cell does not contain our mark:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF bottom-middle: opponent can fork here is false:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                    ELSE:
+                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+            ELSE:
+                IF bottom-right: we can fork here is false:
+                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+    ELSE:
+        IF bottom-right: opponent can win here is false:
+            IF top-left: opponent can win here is false:
+                IF bottom-left: we can win here is false:
+                    IF top-right: opponent can win here is false:
+                        IF middle-right: we can win here is false:
+                            IF center: we can win here is false:
+                                IF bottom-middle: we can win here is false:
+                                    IF middle-left: we can win here is false:
+                                        IF the middle-right cell does not contain our mark:
+                                            preferences = cell 1: 0.015873, cell 2: 0.007937, cell 3: 0.007937, cell 4: 0.000000, cell 5: 0.873016, cell 6: 0.063492, cell 7: 0.007937, cell 8: 0.015873, cell 9: 0.007937
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.015873, cell 3: 0.000000, cell 4: 0.111111, cell 5: 0.682540, cell 6: 0.000000, cell 7: 0.079365, cell 8: 0.015873, cell 9: 0.095238
+                                    ELSE:
+                                        IF bottom-right: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.500000, cell 5: 0.500000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    IF the top-right cell contains the rival's mark:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF top-left: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                            ELSE:
+                                IF top-left: we can win here is false:
+                                    IF bottom-right: we can fork here is false:
+                                        IF top-right: we can win here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.006757, cell 3: 0.006757, cell 4: 0.000000, cell 5: 0.979730, cell 6: 0.006757, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.250000, cell 4: 0.000000, cell 5: 0.750000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF top-left: we can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.900000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.100000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.500000, cell 9: 0.500000
+                                ELSE:
+                                    IF the top-middle cell does not contain our mark:
+                                        preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the middle-left cell does not contain our mark:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF center: we can win here is false:
+                            IF the bottom-middle cell does not contain our mark:
+                                IF the middle-left cell does not contain our mark:
+                                    IF bottom-middle: we can fork here is false:
+                                        IF bottom-right: opponent can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.714286, cell 4: 0.142857, cell 5: 0.142857, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the top-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-right cell does not contain our mark:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF the bottom-right cell does not contain our mark:
+                        IF the top-right cell contains the rival's mark:
+                            IF the middle-right cell does not contain our mark:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF top-right: opponent can fork here is false:
+                            IF the top-middle cell contains the rival's mark:
+                                IF top-right: we can fork here is false:
+                                    IF the bottom-middle cell does not contain our mark:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF the top-right cell does not contain our mark:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+            ELSE:
+                IF center: we can win here is false:
+                    IF middle-left: opponent can fork here is false:
+                        IF top-middle: we can fork here is false:
+                            IF the bottom-right cell does not contain our mark:
+                                IF top-left: we can win here is false:
+                                    IF top-middle: opponent can fork here is false:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                ELSE:
+                                    preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the bottom-middle cell does not contain our mark:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF middle-right: opponent can fork here is false:
+                                IF the bottom-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF the top-right cell does not contain our mark:
+                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+        ELSE:
+            IF bottom-right: we can win here is false:
+                IF middle-right: opponent can fork here is false:
+                    IF bottom-middle: we can fork here is false:
+                        IF the bottom-middle cell contains the rival's mark:
+                            IF center: we can fork here is false:
+                                IF the middle-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                ELSE:
+                                    IF top-right: we can fork here is false:
+                                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                    ELSE:
+                                        IF top-left: opponent can fork here is false:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                        ELSE:
+                                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                ELSE:
+                    IF top-left: opponent can fork here is false:
+                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                    ELSE:
+                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+            ELSE:
+                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000

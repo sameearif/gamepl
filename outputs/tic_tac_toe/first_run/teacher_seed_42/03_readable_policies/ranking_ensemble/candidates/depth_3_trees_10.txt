@@ -1,0 +1,250 @@
+Tree ensemble: ranking objective
+================================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+For each legal move, evaluate every score tree below.
+Final move score = 0.5 x sum of tree scores.
+Choose the legal move with the largest final score.
+
+Tree 1
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = -0.050000
+            ELSE:
+                score = -0.209617
+        ELSE:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = 0.304048
+            ELSE:
+                score = -0.001953
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.239521
+            ELSE:
+                score = 0.293966
+        ELSE:
+            IF this cell is an edge is false:
+                score = 0.459048
+            ELSE:
+                score = 0.404167
+
+Tree 2
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = -0.046150
+            ELSE:
+                score = -0.185375
+        ELSE:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = 0.263126
+            ELSE:
+                score = -0.001746
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.219633
+            ELSE:
+                score = 0.272750
+        ELSE:
+            IF this cell is an edge is false:
+                score = 0.405115
+            ELSE:
+                score = 0.371836
+
+Tree 3
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = -0.042491
+            ELSE:
+                score = -0.163746
+        ELSE:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = 0.226151
+            ELSE:
+                score = -0.000719
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.201667
+            ELSE:
+                score = 0.253417
+        ELSE:
+            IF this cell is the center is false:
+                score = 0.348514
+            ELSE:
+                score = 0.369928
+
+Tree 4
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = -0.039040
+            ELSE:
+                score = -0.144880
+        ELSE:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = 0.193753
+            ELSE:
+                score = 0.000632
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.185374
+            ELSE:
+                score = 0.235536
+        ELSE:
+            IF this cell is the center is false:
+                score = 0.309910
+            ELSE:
+                score = 0.324476
+
+Tree 5
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = -0.035808
+            ELSE:
+                score = -0.128636
+        ELSE:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = 0.165956
+            ELSE:
+                score = 0.002046
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.170517
+            ELSE:
+                score = 0.218909
+        ELSE:
+            IF this cell is a corner is false:
+                score = 0.286649
+            ELSE:
+                score = 0.273393
+
+Tree 6
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = -0.032797
+            ELSE:
+                score = -0.114745
+        ELSE:
+            IF this cell is the center is false:
+                score = 0.046361
+            ELSE:
+                score = 0.267057
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.156916
+            ELSE:
+                score = 0.203322
+        ELSE:
+            IF this cell is an edge is false:
+                score = 0.246028
+            ELSE:
+                score = 0.266507
+
+Tree 7
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is the center is false:
+                score = -0.084372
+            ELSE:
+                score = 0.037868
+        ELSE:
+            IF this cell is the center is false:
+                score = 0.042526
+            ELSE:
+                score = 0.232981
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.142599
+            ELSE:
+                score = 0.185220
+        ELSE:
+            IF this cell is an edge is false:
+                score = 0.221640
+            ELSE:
+                score = 0.247878
+
+Tree 8
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF our immediate winning cells after this move <= 0.5:
+                score = -0.121070
+            ELSE:
+                score = -0.044866
+        ELSE:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = 0.121934
+            ELSE:
+                score = -0.001424
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.127764
+            ELSE:
+                score = 0.168681
+        ELSE:
+            IF this cell is an edge is false:
+                score = 0.201990
+            ELSE:
+                score = 0.231595
+
+Tree 9
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF our immediate winning cells after this move <= 0.5:
+                score = -0.114645
+            ELSE:
+                score = -0.039623
+        ELSE:
+            IF this cell is the center is false:
+                score = 0.035051
+            ELSE:
+                score = 0.194933
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.117798
+            ELSE:
+                score = 0.157665
+        ELSE:
+            IF this cell is an edge is false:
+                score = 0.184602
+            ELSE:
+                score = 0.216476
+
+Tree 10
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF our immediate winning cells after this move <= 0.5:
+                score = -0.109053
+            ELSE:
+                score = -0.035322
+        ELSE:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = 0.101087
+            ELSE:
+                score = -0.000855
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this cell is an edge is false:
+                score = 0.107251
+            ELSE:
+                score = 0.144434
+        ELSE:
+            IF this cell is an edge is false:
+                score = 0.170869
+            ELSE:
+                score = 0.203826

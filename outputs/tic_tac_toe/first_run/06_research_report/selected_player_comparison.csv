@@ -1,0 +1,22 @@
+Teacher seed,Player,Total program nodes,Validation agreement,Descriptive test agreement,Random opponent: wins,Random opponent: draws,Random opponent: losses,Perfect opponent: losses,Exhaustive outcome errors
+42,Neural teacher,Not applicable,Teacher reference,Teacher reference,936,29,35,0,372
+42,Board tree: cell values,2829,64.42%,67.80%,914,39,47,500,440
+42,Board tree: tactical features,1025,63.10%,70.16%,878,110,12,0,358
+42,Move-scoring tree: basic tactics,43,64.86%,72.67%,907,86,7,0,252
+42,Move-scoring tree: after-move threats,47,64.13%,71.20%,911,75,14,500,239
+42,Tree ensemble: squared-error objective,70,67.06%,72.82%,911,83,6,0,247
+42,Tree ensemble: ranking objective,300,68.67%,74.74%,936,53,11,500,91
+7,Neural teacher,Not applicable,Teacher reference,Teacher reference,913,40,47,0,398
+7,Board tree: cell values,1169,61.49%,65.29%,849,49,102,500,600
+7,Board tree: tactical features,1113,60.91%,63.81%,880,104,16,0,388
+7,Move-scoring tree: basic tactics,43,65.59%,70.75%,907,86,7,0,269
+7,Move-scoring tree: after-move threats,29,65.59%,70.31%,907,83,10,500,220
+7,Tree ensemble: squared-error objective,35,65.45%,70.46%,897,97,6,0,215
+7,Tree ensemble: ranking objective,150,66.47%,70.75%,909,66,25,500,247
+123,Neural teacher,Not applicable,Teacher reference,Teacher reference,922,33,45,0,412
+123,Board tree: cell values,2099,62.66%,61.60%,897,39,64,0,515
+123,Board tree: tactical features,1063,64.71%,62.78%,860,107,33,0,408
+123,Move-scoring tree: basic tactics,43,68.23%,67.50%,907,86,7,0,252
+123,Move-scoring tree: after-move threats,47,68.23%,66.91%,917,70,13,500,223
+123,Tree ensemble: squared-error objective,140,69.25%,68.83%,893,102,5,0,194
+123,Tree ensemble: ranking objective,300,69.11%,67.65%,936,53,11,500,186

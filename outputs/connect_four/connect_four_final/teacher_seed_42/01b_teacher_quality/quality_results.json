@@ -1,0 +1,268 @@
+{
+  "passed": true,
+  "reasons": [],
+  "validation_checks": {
+    "legality": {
+      "eligible": 1836,
+      "violations": 0,
+      "examples": []
+    },
+    "take_immediate_win": {
+      "eligible": 205,
+      "violations": 0,
+      "examples": []
+    },
+    "avoid_immediate_loss": {
+      "eligible": 554,
+      "violations": 0,
+      "examples": []
+    }
+  },
+  "constructed_checks": {
+    "legality": {
+      "eligible": 10,
+      "violations": 0,
+      "examples": []
+    },
+    "take_immediate_win": {
+      "eligible": 6,
+      "violations": 0,
+      "examples": []
+    },
+    "avoid_immediate_loss": {
+      "eligible": 6,
+      "violations": 0,
+      "examples": []
+    }
+  },
+  "games": {
+    "random": {
+      "wins": 198,
+      "draws": 0,
+      "losses": 2,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 0,
+      "second_seat_losses": 2
+    },
+    "randomized_tactical": {
+      "wins": 102,
+      "draws": 12,
+      "losses": 86,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 39,
+      "second_seat_losses": 47
+    },
+    "randomized_search": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 200,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 100,
+      "second_seat_losses": 100
+    }
+  },
+  "validation_rates": {
+    "take_immediate_win": 0.0,
+    "avoid_immediate_loss": 0.0
+  },
+  "thresholds": {
+    "max_missed_win_rate": 0.15,
+    "max_unsafe_rate": 0.15,
+    "min_random_win_rate": 0.8,
+    "constructed_tactical_violations": 0
+  },
+  "scope": "Validation-only suitability gate; constructed cases are coverage diagnostics; not a guarantee of strong play.",
+  "baseline_teacher": {
+    "checkpoint_sha256": "7a389afcfbe8f74abd9bf8e4d69bc77f19938a8fed067ae32cc9c2781cd09ff6",
+    "validation_checks": {
+      "legality": {
+        "eligible": 1836,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 205,
+        "violations": 130,
+        "examples": [
+          {
+            "board": "O . X O X X . / X . O X X X O / O . X X O O X / X . O O O X O / X . X X O O O / X O O X X O O",
+            "chosen_column": 7,
+            "winning_columns": [
+              2
+            ],
+            "safe_columns": [
+              2,
+              7
+            ]
+          },
+          {
+            "board": ". O . X . . . / . O . X . . . / . X . O . . . / . O . O O . . / . O O X X X O / . O X O X X X",
+            "chosen_column": 1,
+            "winning_columns": [
+              3
+            ],
+            "safe_columns": [
+              3
+            ]
+          },
+          {
+            "board": ". O . X X . . / . X . O O . . / . O O X X . . / . O X O X . X / X X O X X . X / O O O X O O O",
+            "chosen_column": 1,
+            "winning_columns": [
+              6
+            ],
+            "safe_columns": [
+              1,
+              3,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 554,
+        "violations": 248,
+        "examples": [
+          {
+            "board": "O . X O X . . / O . O O X . O / X . O X X . X / X X X O O . O / X O O X X . O / O O X X O O X",
+            "chosen_column": 2,
+            "winning_columns": [],
+            "safe_columns": [
+              7
+            ]
+          },
+          {
+            "board": ". O O X . . . / . X X O . . . / . X O O . . . / O O X X . . . / X O O O . . . / X X O X O X X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              5
+            ]
+          },
+          {
+            "board": ". O . X . . . / . O . X . . . / . X . O . . . / . O . O O . . / . O O X X X O / . O X O X X X",
+            "chosen_column": 1,
+            "winning_columns": [
+              3
+            ],
+            "safe_columns": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "constructed_checks": {
+      "legality": {
+        "eligible": 10,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 6,
+        "violations": 5,
+        "examples": [
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . O / X X X . . O O",
+            "chosen_column": 3,
+            "winning_columns": [
+              4
+            ],
+            "safe_columns": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / O . . . . . . / O O . . X X X",
+            "chosen_column": 2,
+            "winning_columns": [
+              4
+            ],
+            "safe_columns": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / X . . . . . . / X O . . . . . / X O O . . . .",
+            "chosen_column": 5,
+            "winning_columns": [
+              1
+            ],
+            "safe_columns": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 6,
+        "violations": 2,
+        "examples": [
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / X . . . . . . / X X . . O O O",
+            "chosen_column": 6,
+            "winning_columns": [],
+            "safe_columns": [
+              4
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . X O . . . / . X O O X . . / X O O O X X .",
+            "chosen_column": 3,
+            "winning_columns": [
+              4
+            ],
+            "safe_columns": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    "games": {
+      "random": {
+        "wins": 161,
+        "draws": 1,
+        "losses": 38,
+        "illegal_forfeits": 0,
+        "first_seat_losses": 15,
+        "second_seat_losses": 23
+      },
+      "randomized_tactical": {
+        "wins": 42,
+        "draws": 2,
+        "losses": 156,
+        "illegal_forfeits": 0,
+        "first_seat_losses": 80,
+        "second_seat_losses": 76
+      },
+      "randomized_search": {
+        "wins": 47,
+        "draws": 0,
+        "losses": 153,
+        "illegal_forfeits": 0,
+        "first_seat_losses": 53,
+        "second_seat_losses": 100
+      }
+    }
+  }
+}

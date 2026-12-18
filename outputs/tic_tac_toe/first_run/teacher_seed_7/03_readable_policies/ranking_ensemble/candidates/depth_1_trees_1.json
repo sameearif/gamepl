@@ -1,0 +1,20 @@
+{
+  "language_version": 1,
+  "name": "Tree ensemble: ranking objective",
+  "method": "ranking_ensemble",
+  "kind": "move_scoring_program",
+  "features": "move_after_effects",
+  "learning_rate": 0.5,
+  "trees": [
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.07344669249533899
+      },
+      "right": {
+        "score": 0.3481972789115639
+      }
+    }
+  ]
+}

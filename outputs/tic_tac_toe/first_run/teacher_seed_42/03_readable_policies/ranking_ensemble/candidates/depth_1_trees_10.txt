@@ -1,0 +1,70 @@
+Tree ensemble: ranking objective
+================================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+For each legal move, evaluate every score tree below.
+Final move score = 0.5 x sum of tree scores.
+Choose the legal move with the largest final score.
+
+Tree 1
+    IF this move wins immediately is false:
+        score = -0.072048
+    ELSE:
+        score = 0.341565
+
+Tree 2
+    IF opponent immediate winning cells after this move <= 0.5:
+        score = 0.132635
+    ELSE:
+        score = -0.159994
+
+Tree 3
+    IF opponent immediate winning cells after this move <= 0.5:
+        score = 0.123916
+    ELSE:
+        score = -0.149477
+
+Tree 4
+    IF this move wins immediately is false:
+        score = -0.058933
+    ELSE:
+        score = 0.279388
+
+Tree 5
+    IF this move occupies an opponent winning cell is false:
+        score = -0.074953
+    ELSE:
+        score = 0.208819
+
+Tree 6
+    IF opponent immediate winning cells after this move <= 0.5:
+        score = 0.104108
+    ELSE:
+        score = -0.125582
+
+Tree 7
+    IF this move wins immediately is false:
+        score = -0.049936
+    ELSE:
+        score = 0.236740
+
+Tree 8
+    IF this move occupies an opponent winning cell is false:
+        score = -0.063306
+    ELSE:
+        score = 0.176370
+
+Tree 9
+    IF this move wins immediately is false:
+        score = -0.044489
+    ELSE:
+        score = 0.210915
+
+Tree 10
+    IF this move occupies an opponent winning cell is false:
+        score = -0.056709
+    ELSE:
+        score = 0.157992

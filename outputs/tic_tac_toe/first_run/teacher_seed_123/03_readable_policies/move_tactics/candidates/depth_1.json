@@ -1,0 +1,20 @@
+{
+  "language_version": 1,
+  "name": "Move-scoring tree: basic tactics",
+  "method": "move_tactics",
+  "kind": "move_scoring_program",
+  "features": "move_tactics",
+  "learning_rate": 1.0,
+  "trees": [
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.21330637129499463
+      },
+      "right": {
+        "score": 0.7641827589392858
+      }
+    }
+  ]
+}

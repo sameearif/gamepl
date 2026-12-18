@@ -1,0 +1,106 @@
+Ranking move ensemble (comparison)
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 0.5 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Distance from center column <= 1.5:
+        score = 0.092287
+    ELSE:
+        score = -0.047390
+Tree 2
+    IF Distance from center column <= 2.5:
+        score = 0.043585
+    ELSE:
+        score = -0.087591
+Tree 3
+    IF Distance from center column <= 1.5:
+        score = 0.081751
+    ELSE:
+        score = -0.041979
+Tree 4
+    IF Distance from center column <= 0.5:
+        score = 0.236240
+    ELSE:
+        score = -0.013816
+Tree 5
+    IF Distance from center column <= 2.5:
+        score = 0.038017
+    ELSE:
+        score = -0.076403
+Tree 6
+    IF Distance from center column <= 0.5:
+        score = 0.216554
+    ELSE:
+        score = -0.012665
+Tree 7
+    IF Distance from center column <= 1.5:
+        score = 0.068806
+    ELSE:
+        score = -0.035332
+Tree 8
+    IF Distance from center column <= 2.5:
+        score = 0.033301
+    ELSE:
+        score = -0.066924
+Tree 9
+    IF Distance from center column <= 0.5:
+        score = 0.191981
+    ELSE:
+        score = -0.011228
+Tree 10
+    IF Distance from center column <= 2.5:
+        score = 0.030416
+    ELSE:
+        score = -0.061127
+Tree 11
+    IF Distance from center column <= 0.5:
+        score = 0.173056
+    ELSE:
+        score = -0.010121
+Tree 12
+    IF Distance from center column <= 1.5:
+        score = 0.055223
+    ELSE:
+        score = -0.028357
+Tree 13
+    IF Distance from center column <= 2.5:
+        score = 0.026800
+    ELSE:
+        score = -0.053859
+Tree 14
+    IF Distance from center column <= 0.5:
+        score = 0.150527
+    ELSE:
+        score = -0.008803
+Tree 15
+    IF Distance from center column <= 2.5:
+        score = 0.024587
+    ELSE:
+        score = -0.049412
+Tree 16
+    IF Distance from center column <= 1.5:
+        score = 0.045560
+    ELSE:
+        score = -0.023395
+Tree 17
+    IF Distance from center column <= 0.5:
+        score = 0.129981
+    ELSE:
+        score = -0.007602
+Tree 18
+    IF Distance from center column <= 2.5:
+        score = 0.021790
+    ELSE:
+        score = -0.043790
+Tree 19
+    IF Distance from center column <= 2.5:
+        score = 0.020326
+    ELSE:
+        score = -0.040849
+Tree 20
+    IF Distance from center column <= 0.5:
+        score = 0.113402
+    ELSE:
+        score = -0.006632

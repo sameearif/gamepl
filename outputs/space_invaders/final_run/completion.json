@@ -1,0 +1,85 @@
+{
+  "status": "ready_for_cross_game_review_bounded_space_invaders_pilot",
+  "plan": {
+    "version": 1,
+    "teacher_seeds": [
+      42,
+      7,
+      123
+    ],
+    "scenario_counts": [
+      120,
+      30,
+      60
+    ],
+    "scenario_seeds": [
+      941101,
+      941113,
+      941117
+    ],
+    "stress_episodes": 30,
+    "stress_seeds": [
+      941123,
+      941129
+    ],
+    "sample_stride": 2,
+    "probe_fraction": 0.5,
+    "probe_seed": 941137,
+    "baseline_seed": 941141,
+    "epochs": 100,
+    "learning_rate": 0.002,
+    "batch_size": 512,
+    "device": "cpu",
+    "raw_depths": [
+      4,
+      8,
+      12
+    ],
+    "trajectory_depths": [
+      2,
+      4,
+      6,
+      8,
+      12
+    ],
+    "ensemble_depths": [
+      2,
+      3
+    ],
+    "ensemble_counts": [
+      5,
+      15
+    ],
+    "ensemble_rate": 0.5,
+    "minimum_clear_rate": 0.9,
+    "min_neural_fidelity": 0.98,
+    "min_neural_probe_fidelity": 0.95,
+    "min_program_fidelity": 0.95,
+    "min_program_probe_fidelity": 0.9,
+    "method": "reference_supervised_trajectory_feature_joint_movement_fire_imitation",
+    "source_sha256": "5ecf4175104bf68f07826ddda3a619b4895835ca6dac86078eec7946b637e9bc",
+    "software": {
+      "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+      "torch": "2.15.0",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.9.1",
+      "matplotlib": "3.11.2",
+      "pygame": "2.6.1",
+      "pytest": "9.2.0",
+      "chess": "1.11.2"
+    }
+  },
+  "limits": "Single-wave supervised trajectory control; not pixel perception, RL or learned fire timing; stress is descriptive.",
+  "stages": {
+    "00_benchmark": "44f40279e92d5a9a0727b7f7bef72ad4d4a30dc72b520cc04558d816d3a1b022",
+    "05_report": "a8005e998f8fcc8735ec5e592f89aee88ac027c7fb21a9815e4c34043415c9be",
+    "teacher_seed_123/01_teacher": "a5e127d2485fa9c3982020282b3762581304e5e80eaadfd43b9fc31c824be935",
+    "teacher_seed_123/02_programs": "48dc5a85e1b4472c18d90d6808ea335a8f78733a7a85dc252245964beb3e40d6",
+    "04_test": "512c8875e39ef1550524ecb1457b45248c81196f67b3d5c7e879dd5df3c46f8f",
+    "03_validation": "7fa92bdf617153125f91baa5b4ad9d2a1b845325d4526f39d9e3a9262327e68c",
+    "teacher_seed_7/01_teacher": "b6e575eeee690051ae6cdd004426cdc1542f6e5579d3b904391357ff54df1726",
+    "teacher_seed_7/02_programs": "a1ec7ac8849482136b17332bfc7bed4f3d31b42d37a99f8166579b44273eb07a",
+    "teacher_seed_42/01_teacher": "9c229f32a2cb62bd904bbf6419343a8c6ef8f214a3362ab366f3f3c200be08d5",
+    "teacher_seed_42/02_programs": "df112e04fca37cf40e8458bb28a2e2b9308165ed682ff2b76937957745daf0f1"
+  }
+}

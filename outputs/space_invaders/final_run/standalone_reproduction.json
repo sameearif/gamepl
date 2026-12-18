@@ -1,0 +1,58 @@
+[
+  {
+    "policy": "neural_teacher",
+    "regime": "normal",
+    "episode": 0,
+    "matched_fields": [
+      "outcome",
+      "ticks",
+      "score",
+      "lives",
+      "aliens_remaining",
+      "hits_taken"
+    ],
+    "outcome": "cleared"
+  },
+  {
+    "policy": "neural_teacher",
+    "regime": "stress",
+    "episode": 0,
+    "matched_fields": [
+      "outcome",
+      "ticks",
+      "score",
+      "lives",
+      "aliens_remaining",
+      "hits_taken"
+    ],
+    "outcome": "cleared"
+  },
+  {
+    "policy": "trajectory_tree",
+    "regime": "normal",
+    "episode": 0,
+    "matched_fields": [
+      "outcome",
+      "ticks",
+      "score",
+      "lives",
+      "aliens_remaining",
+      "hits_taken"
+    ],
+    "outcome": "cleared"
+  },
+  {
+    "policy": "trajectory_tree",
+    "regime": "stress",
+    "episode": 0,
+    "matched_fields": [
+      "outcome",
+      "ticks",
+      "score",
+      "lives",
+      "aliens_remaining",
+      "hits_taken"
+    ],
+    "outcome": "cleared"
+  }
+]

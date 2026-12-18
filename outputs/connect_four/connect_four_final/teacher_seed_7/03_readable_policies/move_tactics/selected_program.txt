@@ -1,0 +1,167 @@
+Shared tactical move tree
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 1.0 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Occupies an opponent winning column <= 0.5:
+        IF Wins immediately <= 0.5:
+            IF Our open three-disc lines after move <= 0.5:
+                IF Distance from center column <= 1.5:
+                    IF Landing row (zero at top) <= 4.5:
+                        IF Landing row (zero at top) <= 3.5:
+                            score = 0.000586
+                        ELSE:
+                            score = 0.158281
+                    ELSE:
+                        IF Opponent winning columns after move <= 0.5:
+                            score = 0.382403
+                        ELSE:
+                            score = 0.000000
+                ELSE:
+                    IF Landing row (zero at top) <= 0.5:
+                        IF Opponent open three-disc lines after move <= 0.5:
+                            score = 0.383537
+                        ELSE:
+                            score = 0.052764
+                    ELSE:
+                        IF Landing row (zero at top) <= 3.5:
+                            score = 0.048934
+                        ELSE:
+                            score = 0.009873
+            ELSE:
+                IF Opponent winning columns after move <= 0.5:
+                    IF Distance from center column <= 1.5:
+                        IF Landing row (zero at top) <= 2.5:
+                            score = 0.176323
+                        ELSE:
+                            score = 0.520496
+                    ELSE:
+                        IF Distance from center column <= 2.5:
+                            score = 0.259609
+                        ELSE:
+                            score = 0.173643
+                ELSE:
+                    IF Opponent winning columns after move <= 1.5:
+                        IF Opponent open three-disc lines after move <= 2.5:
+                            score = 0.002803
+                        ELSE:
+                            score = 0.028476
+                    ELSE:
+                        IF Our winning columns after move <= 0.5:
+                            score = 0.007130
+                        ELSE:
+                            score = 0.113614
+        ELSE:
+            IF Distance from center column <= 1.5:
+                IF Our open three-disc lines after move <= 6.5:
+                    IF Landing row (zero at top) <= 2.5:
+                        IF Our open three-disc lines after move <= 1.5:
+                            score = 0.973194
+                        ELSE:
+                            score = 0.898339
+                    ELSE:
+                        IF Our open three-disc lines after move <= 2.5:
+                            score = 0.994932
+                        ELSE:
+                            score = 0.963158
+                ELSE:
+                    score = 0.000000
+            ELSE:
+                IF Our open three-disc lines after move <= 1.5:
+                    IF Our open three-disc lines after move <= 0.5:
+                        score = 1.000000
+                    ELSE:
+                        IF Distance from center column <= 2.5:
+                            score = 0.895066
+                        ELSE:
+                            score = 0.608569
+                ELSE:
+                    IF Distance from center column <= 2.5:
+                        IF Landing row (zero at top) <= 1.5:
+                            score = 0.569573
+                        ELSE:
+                            score = 0.735648
+                    ELSE:
+                        IF Opponent open three-disc lines after move <= 0.5:
+                            score = 0.625421
+                        ELSE:
+                            score = 0.339726
+    ELSE:
+        IF Opponent winning columns after move <= 0.5:
+            IF Our winning columns after move <= 0.5:
+                IF Our open three-disc lines after move <= 4.5:
+                    IF Wins immediately <= 0.5:
+                        score = 1.000000
+                    ELSE:
+                        IF Landing row (zero at top) <= 4.5:
+                            score = 0.983444
+                        ELSE:
+                            score = 0.000000
+                ELSE:
+                    IF Distance from center column <= 2.5:
+                        score = 1.000000
+                    ELSE:
+                        IF Wins immediately <= 0.5:
+                            score = 1.000000
+                        ELSE:
+                            score = 0.000000
+            ELSE:
+                IF Creates at least two immediate threats <= 0.5:
+                    IF Landing row (zero at top) <= 0.5:
+                        score = 0.000000
+                    ELSE:
+                        IF Distance from center column <= 2.5:
+                            score = 0.755909
+                        ELSE:
+                            score = 0.448472
+                ELSE:
+                    IF Landing row (zero at top) <= 1.5:
+                        score = 0.000000
+                    ELSE:
+                        IF Distance from center column <= 1.5:
+                            score = 0.573614
+                        ELSE:
+                            score = 0.220933
+        ELSE:
+            IF Opponent winning columns after move <= 1.5:
+                IF Our winning columns after move <= 0.5:
+                    IF Distance from center column <= 1.5:
+                        IF Landing row (zero at top) <= 4.5:
+                            score = 0.278645
+                        ELSE:
+                            score = 0.574850
+                    ELSE:
+                        IF Opponent open three-disc lines after move <= 1.5:
+                            score = 0.268653
+                        ELSE:
+                            score = 0.122291
+                ELSE:
+                    IF Our winning columns after move <= 1.5:
+                        IF Distance from center column <= 2.5:
+                            score = 0.533567
+                        ELSE:
+                            score = 0.232217
+                    ELSE:
+                        IF Opponent open three-disc lines after move <= 1.5:
+                            score = 0.332579
+                        ELSE:
+                            score = 0.057471
+            ELSE:
+                IF Opponent open three-disc lines after move <= 6.5:
+                    IF Our winning columns after move <= 0.5:
+                        score = 0.000000
+                    ELSE:
+                        IF Opponent open three-disc lines after move <= 4.5:
+                            score = 0.070707
+                        ELSE:
+                            score = 0.297710
+                ELSE:
+                    IF Landing row (zero at top) <= 3.5:
+                        IF Opponent open three-disc lines after move <= 7.5:
+                            score = 1.000000
+                        ELSE:
+                            score = 0.000000
+                    ELSE:
+                        score = 0.000000

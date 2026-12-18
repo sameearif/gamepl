@@ -1,0 +1,17 @@
+Shared tactical move tree
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 1.0 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Distance from center column <= 1.5:
+        IF Landing row (zero at top) <= 0.5:
+            score = 0.236874
+        ELSE:
+            score = 0.337409
+    ELSE:
+        IF Landing row (zero at top) <= 2.5:
+            score = 0.199906
+        ELSE:
+            score = 0.087970

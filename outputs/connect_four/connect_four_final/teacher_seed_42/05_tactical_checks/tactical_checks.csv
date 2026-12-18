@@ -1,0 +1,85 @@
+Player,Checked domain,Boards,Property,Eligible boards,Violations
+neural teacher,Opening prefix (bounded exhaustive),1415,legality,1415,0
+neural teacher,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+neural teacher,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+neural teacher,Teacher-example positions (sampled),12266,legality,12266,0
+neural teacher,Teacher-example positions (sampled),12266,take immediate win,1541,0
+neural teacher,Teacher-example positions (sampled),12266,avoid immediate loss,3842,3
+neural teacher,"Additional positions (sampled, novel exact boards)",3274,legality,3274,0
+neural teacher,"Additional positions (sampled, novel exact boards)",3274,take immediate win,336,0
+neural teacher,"Additional positions (sampled, novel exact boards)",3274,avoid immediate loss,800,4
+neural teacher,"Constructed tactical cases (coverage, not statistical sample)",10,legality,10,0
+neural teacher,"Constructed tactical cases (coverage, not statistical sample)",10,take immediate win,6,0
+neural teacher,"Constructed tactical cases (coverage, not statistical sample)",10,avoid immediate loss,6,0
+Board-cell tree (control),Opening prefix (bounded exhaustive),1415,legality,1415,0
+Board-cell tree (control),Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+Board-cell tree (control),Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+Board-cell tree (control),Teacher-example positions (sampled),12266,legality,12266,0
+Board-cell tree (control),Teacher-example positions (sampled),12266,take immediate win,1541,531
+Board-cell tree (control),Teacher-example positions (sampled),12266,avoid immediate loss,3842,1238
+Board-cell tree (control),"Additional positions (sampled, novel exact boards)",3274,legality,3274,0
+Board-cell tree (control),"Additional positions (sampled, novel exact boards)",3274,take immediate win,336,208
+Board-cell tree (control),"Additional positions (sampled, novel exact boards)",3274,avoid immediate loss,800,378
+Board-cell tree (control),"Constructed tactical cases (coverage, not statistical sample)",10,legality,10,0
+Board-cell tree (control),"Constructed tactical cases (coverage, not statistical sample)",10,take immediate win,6,5
+Board-cell tree (control),"Constructed tactical cases (coverage, not statistical sample)",10,avoid immediate loss,6,6
+Shared tactical move tree,Opening prefix (bounded exhaustive),1415,legality,1415,0
+Shared tactical move tree,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+Shared tactical move tree,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+Shared tactical move tree,Teacher-example positions (sampled),12266,legality,12266,0
+Shared tactical move tree,Teacher-example positions (sampled),12266,take immediate win,1541,14
+Shared tactical move tree,Teacher-example positions (sampled),12266,avoid immediate loss,3842,8
+Shared tactical move tree,"Additional positions (sampled, novel exact boards)",3274,legality,3274,0
+Shared tactical move tree,"Additional positions (sampled, novel exact boards)",3274,take immediate win,336,9
+Shared tactical move tree,"Additional positions (sampled, novel exact boards)",3274,avoid immediate loss,800,1
+Shared tactical move tree,"Constructed tactical cases (coverage, not statistical sample)",10,legality,10,0
+Shared tactical move tree,"Constructed tactical cases (coverage, not statistical sample)",10,take immediate win,6,0
+Shared tactical move tree,"Constructed tactical cases (coverage, not statistical sample)",10,avoid immediate loss,6,0
+Squared-error move ensemble,Opening prefix (bounded exhaustive),1415,legality,1415,0
+Squared-error move ensemble,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+Squared-error move ensemble,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+Squared-error move ensemble,Teacher-example positions (sampled),12266,legality,12266,0
+Squared-error move ensemble,Teacher-example positions (sampled),12266,take immediate win,1541,98
+Squared-error move ensemble,Teacher-example positions (sampled),12266,avoid immediate loss,3842,23
+Squared-error move ensemble,"Additional positions (sampled, novel exact boards)",3274,legality,3274,0
+Squared-error move ensemble,"Additional positions (sampled, novel exact boards)",3274,take immediate win,336,22
+Squared-error move ensemble,"Additional positions (sampled, novel exact boards)",3274,avoid immediate loss,800,7
+Squared-error move ensemble,"Constructed tactical cases (coverage, not statistical sample)",10,legality,10,0
+Squared-error move ensemble,"Constructed tactical cases (coverage, not statistical sample)",10,take immediate win,6,0
+Squared-error move ensemble,"Constructed tactical cases (coverage, not statistical sample)",10,avoid immediate loss,6,0
+Ranking move ensemble (comparison),Opening prefix (bounded exhaustive),1415,legality,1415,0
+Ranking move ensemble (comparison),Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+Ranking move ensemble (comparison),Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+Ranking move ensemble (comparison),Teacher-example positions (sampled),12266,legality,12266,0
+Ranking move ensemble (comparison),Teacher-example positions (sampled),12266,take immediate win,1541,0
+Ranking move ensemble (comparison),Teacher-example positions (sampled),12266,avoid immediate loss,3842,89
+Ranking move ensemble (comparison),"Additional positions (sampled, novel exact boards)",3274,legality,3274,0
+Ranking move ensemble (comparison),"Additional positions (sampled, novel exact boards)",3274,take immediate win,336,0
+Ranking move ensemble (comparison),"Additional positions (sampled, novel exact boards)",3274,avoid immediate loss,800,17
+Ranking move ensemble (comparison),"Constructed tactical cases (coverage, not statistical sample)",10,legality,10,0
+Ranking move ensemble (comparison),"Constructed tactical cases (coverage, not statistical sample)",10,take immediate win,6,0
+Ranking move ensemble (comparison),"Constructed tactical cases (coverage, not statistical sample)",10,avoid immediate loss,6,0
+neural without masking,Opening prefix (bounded exhaustive),1415,legality,1415,0
+neural without masking,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+neural without masking,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+neural without masking,Teacher-example positions (sampled),12266,legality,12266,2267
+neural without masking,Teacher-example positions (sampled),12266,take immediate win,1541,0
+neural without masking,Teacher-example positions (sampled),12266,avoid immediate loss,3842,1358
+neural without masking,"Additional positions (sampled, novel exact boards)",3274,legality,3274,496
+neural without masking,"Additional positions (sampled, novel exact boards)",3274,take immediate win,336,0
+neural without masking,"Additional positions (sampled, novel exact boards)",3274,avoid immediate loss,800,278
+neural without masking,"Constructed tactical cases (coverage, not statistical sample)",10,legality,10,0
+neural without masking,"Constructed tactical cases (coverage, not statistical sample)",10,take immediate win,6,0
+neural without masking,"Constructed tactical cases (coverage, not statistical sample)",10,avoid immediate loss,6,0
+board tree without masking,Opening prefix (bounded exhaustive),1415,legality,1415,0
+board tree without masking,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+board tree without masking,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+board tree without masking,Teacher-example positions (sampled),12266,legality,12266,67
+board tree without masking,Teacher-example positions (sampled),12266,take immediate win,1541,532
+board tree without masking,Teacher-example positions (sampled),12266,avoid immediate loss,3842,1250
+board tree without masking,"Additional positions (sampled, novel exact boards)",3274,legality,3274,76
+board tree without masking,"Additional positions (sampled, novel exact boards)",3274,take immediate win,336,216
+board tree without masking,"Additional positions (sampled, novel exact boards)",3274,avoid immediate loss,800,392
+board tree without masking,"Constructed tactical cases (coverage, not statistical sample)",10,legality,10,0
+board tree without masking,"Constructed tactical cases (coverage, not statistical sample)",10,take immediate win,6,5
+board tree without masking,"Constructed tactical cases (coverage, not statistical sample)",10,avoid immediate loss,6,6

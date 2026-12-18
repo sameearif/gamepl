@@ -1,0 +1,15 @@
+{
+  "baseline_run": "first_run",
+  "baseline_pool_sha256": "76670b1aca83d4d7b3c3bd0f208639dd994193fb2f847c1731d2c9a695ff0e80",
+  "collection_games": 1000,
+  "collection_seed": 8675309,
+  "split_seed": 161803,
+  "excluded_groups": 14383,
+  "prepared_before_training": true,
+  "quality_thresholds": {
+    "max_missed_win_rate": 0.15,
+    "max_unsafe_rate": 0.15,
+    "min_random_win_rate": 0.8,
+    "constructed_tactical_violations": 0
+  }
+}

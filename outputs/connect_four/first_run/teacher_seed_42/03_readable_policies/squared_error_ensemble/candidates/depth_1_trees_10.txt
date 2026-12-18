@@ -1,0 +1,56 @@
+Squared-error move ensemble
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 0.5 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Distance from center column <= 1.5:
+        score = 0.323708
+    ELSE:
+        score = 0.087901
+Tree 2
+    IF Distance from center column <= 1.5:
+        score = 0.161854
+    ELSE:
+        score = 0.043951
+Tree 3
+    IF Distance from center column <= 2.5:
+        score = 0.067598
+    ELSE:
+        score = -0.009514
+Tree 4
+    IF Our open three-disc lines after move <= 0.5:
+        score = 0.001402
+    ELSE:
+        score = 0.046266
+Tree 5
+    IF Landing row (zero at top) <= 3.5:
+        score = 0.035455
+    ELSE:
+        score = -0.004340
+Tree 6
+    IF Distance from center column <= 1.5:
+        score = 0.029841
+    ELSE:
+        score = -0.007382
+Tree 7
+    IF Opponent open three-disc lines after move <= 1.5:
+        score = -0.002880
+    ELSE:
+        score = 0.038147
+Tree 8
+    IF Occupies an opponent winning column <= 0.5:
+        score = -0.001264
+    ELSE:
+        score = 0.065660
+Tree 9
+    IF Distance from center column <= 2.5:
+        score = 0.009395
+    ELSE:
+        score = -0.016907
+Tree 10
+    IF Wins immediately <= 0.5:
+        score = -0.001413
+    ELSE:
+        score = 0.077144

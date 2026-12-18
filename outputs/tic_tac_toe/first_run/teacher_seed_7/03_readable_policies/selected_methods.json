@@ -1,0 +1,122 @@
+{
+  "board_cells": {
+    "candidate": "depth_10",
+    "depth_limit": 10,
+    "trees": 1,
+    "nodes": 1169,
+    "training": {
+      "boards": 3160,
+      "agreement": 0.7895569620253164,
+      "raw_agreement": 0.7705696202531646,
+      "raw_illegal_choices": 91,
+      "zero_support_fallbacks": 0
+    },
+    "validation": {
+      "boards": 683,
+      "agreement": 0.6149341142020498,
+      "raw_agreement": 0.5900439238653001,
+      "raw_illegal_choices": 35,
+      "zero_support_fallbacks": 14
+    }
+  },
+  "board_tactics": {
+    "candidate": "depth_16",
+    "depth_limit": 16,
+    "trees": 1,
+    "nodes": 1113,
+    "training": {
+      "boards": 3160,
+      "agreement": 0.8319620253164557,
+      "raw_agreement": 0.8037974683544303,
+      "raw_illegal_choices": 172,
+      "zero_support_fallbacks": 0
+    },
+    "validation": {
+      "boards": 683,
+      "agreement": 0.6090775988286969,
+      "raw_agreement": 0.5841874084919473,
+      "raw_illegal_choices": 62,
+      "zero_support_fallbacks": 11
+    }
+  },
+  "move_tactics": {
+    "candidate": "depth_5",
+    "depth_limit": 5,
+    "trees": 1,
+    "nodes": 43,
+    "training": {
+      "boards": 3160,
+      "agreement": 0.6787974683544303,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    },
+    "validation": {
+      "boards": 683,
+      "agreement": 0.6559297218155198,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    }
+  },
+  "move_after_effects": {
+    "candidate": "depth_4",
+    "depth_limit": 4,
+    "trees": 1,
+    "nodes": 29,
+    "training": {
+      "boards": 3160,
+      "agreement": 0.6854430379746835,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    },
+    "validation": {
+      "boards": 683,
+      "agreement": 0.6559297218155198,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    }
+  },
+  "squared_error_ensemble": {
+    "candidate": "depth_2_trees_5",
+    "depth_limit": 2,
+    "trees": 5,
+    "nodes": 35,
+    "training": {
+      "boards": 3160,
+      "agreement": 0.6870253164556962,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    },
+    "validation": {
+      "boards": 683,
+      "agreement": 0.6544655929721815,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    }
+  },
+  "ranking_ensemble": {
+    "candidate": "depth_3_trees_10",
+    "depth_limit": 3,
+    "trees": 10,
+    "nodes": 150,
+    "training": {
+      "boards": 3160,
+      "agreement": 0.6829113924050633,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    },
+    "validation": {
+      "boards": 683,
+      "agreement": 0.664714494875549,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    }
+  }
+}

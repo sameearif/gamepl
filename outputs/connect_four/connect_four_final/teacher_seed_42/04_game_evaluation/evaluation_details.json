@@ -1,0 +1,234 @@
+{
+  "neural_teacher": {
+    "random": {
+      "wins": 200,
+      "draws": 0,
+      "losses": 0,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 0,
+      "second_seat_losses": 0
+    },
+    "tactical": {
+      "wins": 100,
+      "draws": 0,
+      "losses": 100,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 0,
+      "second_seat_losses": 100
+    },
+    "bounded_search": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 200,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 100,
+      "second_seat_losses": 100
+    },
+    "randomized_tactical": {
+      "wins": 110,
+      "draws": 15,
+      "losses": 75,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 25,
+      "second_seat_losses": 50
+    },
+    "randomized_search": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 200,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 100,
+      "second_seat_losses": 100
+    }
+  },
+  "board_cells": {
+    "random": {
+      "wins": 143,
+      "draws": 0,
+      "losses": 57,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 30,
+      "second_seat_losses": 27
+    },
+    "tactical": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 200,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 100,
+      "second_seat_losses": 100
+    },
+    "bounded_search": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 200,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 100,
+      "second_seat_losses": 100
+    },
+    "randomized_tactical": {
+      "wins": 3,
+      "draws": 0,
+      "losses": 197,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 99,
+      "second_seat_losses": 98
+    },
+    "randomized_search": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 200,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 100,
+      "second_seat_losses": 100
+    },
+    "test_agreement": 0.4364130434782609
+  },
+  "move_tactics": {
+    "random": {
+      "wins": 195,
+      "draws": 0,
+      "losses": 5,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 3,
+      "second_seat_losses": 2
+    },
+    "tactical": {
+      "wins": 0,
+      "draws": 100,
+      "losses": 100,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 0,
+      "second_seat_losses": 100
+    },
+    "bounded_search": {
+      "wins": 100,
+      "draws": 0,
+      "losses": 100,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 0,
+      "second_seat_losses": 100
+    },
+    "randomized_tactical": {
+      "wins": 50,
+      "draws": 9,
+      "losses": 141,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 56,
+      "second_seat_losses": 85
+    },
+    "randomized_search": {
+      "wins": 51,
+      "draws": 0,
+      "losses": 149,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 49,
+      "second_seat_losses": 100
+    },
+    "test_agreement": 0.6711956521739131
+  },
+  "squared_error_ensemble": {
+    "random": {
+      "wins": 199,
+      "draws": 0,
+      "losses": 1,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 0,
+      "second_seat_losses": 1
+    },
+    "tactical": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 200,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 100,
+      "second_seat_losses": 100
+    },
+    "bounded_search": {
+      "wins": 100,
+      "draws": 0,
+      "losses": 100,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 0,
+      "second_seat_losses": 100
+    },
+    "randomized_tactical": {
+      "wins": 115,
+      "draws": 17,
+      "losses": 68,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 23,
+      "second_seat_losses": 45
+    },
+    "randomized_search": {
+      "wins": 44,
+      "draws": 0,
+      "losses": 156,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 56,
+      "second_seat_losses": 100
+    },
+    "test_agreement": 0.6983695652173914
+  },
+  "ranking_ensemble": {
+    "random": {
+      "wins": 194,
+      "draws": 0,
+      "losses": 6,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 2,
+      "second_seat_losses": 4
+    },
+    "tactical": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 200,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 100,
+      "second_seat_losses": 100
+    },
+    "bounded_search": {
+      "wins": 100,
+      "draws": 0,
+      "losses": 100,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 0,
+      "second_seat_losses": 100
+    },
+    "randomized_tactical": {
+      "wins": 48,
+      "draws": 7,
+      "losses": 145,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 64,
+      "second_seat_losses": 81
+    },
+    "randomized_search": {
+      "wins": 51,
+      "draws": 0,
+      "losses": 149,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 49,
+      "second_seat_losses": 100
+    },
+    "test_agreement": 0.7184782608695652
+  },
+  "unfiltered_board_tree": {
+    "random": {
+      "wins": 120,
+      "draws": 0,
+      "losses": 80,
+      "illegal_forfeits": 65,
+      "first_seat_losses": 38,
+      "second_seat_losses": 42
+    },
+    "bounded_search": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 200,
+      "illegal_forfeits": 0,
+      "first_seat_losses": 100,
+      "second_seat_losses": 100
+    }
+  }
+}

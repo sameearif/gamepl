@@ -1,0 +1,584 @@
+Board-cell tree (control)
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 1.0 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Mark at row 3, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+        IF Mark at row 3, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+            IF Mark at row 2, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                    IF Mark at row 5, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                        IF Mark at row 4, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                        ELSE:
+                            IF Mark at row 1, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                            ELSE:
+                                IF Mark at row 2, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.076923, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.923077, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.500000, column 6: 0.500000, column 7: 0.000000
+                    ELSE:
+                        IF Mark at row 6, column 4 (-1 rival, 0 empty, +1 us) <= 0:
+                            IF Mark at row 1, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 3, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.200000, column 3: 0.000000, column 4: 0.000000, column 5: 0.200000, column 6: 0.400000, column 7: 0.200000
+                            ELSE:
+                                IF Mark at row 3, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.181818, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.181818, column 7: 0.636364
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.083333, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.916667
+                        ELSE:
+                            IF Mark at row 3, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                            ELSE:
+                                IF Mark at row 3, column 4 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.357143, column 2: 0.071429, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.285714, column 7: 0.285714
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.083333, column 3: 0.000000, column 4: 0.000000, column 5: 0.333333, column 6: 0.500000, column 7: 0.083333
+                ELSE:
+                    IF Mark at row 1, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                        IF Mark at row 3, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 6, column 2 (-1 rival, 0 empty, +1 us) <= 0:
+                                IF Mark at row 4, column 7 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.500000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.500000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.619048, column 2: 0.047619, column 3: 0.047619, column 4: 0.000000, column 5: 0.000000, column 6: 0.047619, column 7: 0.238095
+                            ELSE:
+                                IF Mark at row 4, column 3 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                        ELSE:
+                            IF Mark at row 6, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 4, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.769231, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.153846, column 7: 0.076923
+                                ELSE:
+                                    column 1: 0.328767, column 2: 0.219178, column 3: 0.027397, column 4: 0.000000, column 5: 0.068493, column 6: 0.136986, column 7: 0.219178
+                            ELSE:
+                                IF Mark at row 3, column 4 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.102564, column 2: 0.205128, column 3: 0.000000, column 4: 0.000000, column 5: 0.128205, column 6: 0.358974, column 7: 0.205128
+                                ELSE:
+                                    column 1: 0.137931, column 2: 0.103448, column 3: 0.034483, column 4: 0.000000, column 5: 0.103448, column 6: 0.137931, column 7: 0.482759
+                    ELSE:
+                        IF Mark at row 2, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            IF Mark at row 1, column 4 (-1 rival, 0 empty, +1 us) <= 0:
+                                IF Mark at row 3, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.500000, column 7: 0.500000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                            ELSE:
+                                column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                        ELSE:
+                            column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+            ELSE:
+                IF Mark at row 2, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    IF Mark at row 5, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                        IF Mark at row 3, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 5, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                                IF Mark at row 6, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.263158, column 2: 0.105263, column 3: 0.000000, column 4: 0.000000, column 5: 0.368421, column 6: 0.210526, column 7: 0.052632
+                            ELSE:
+                                IF Mark at row 4, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.125000, column 2: 0.125000, column 3: 0.125000, column 4: 0.000000, column 5: 0.312500, column 6: 0.250000, column 7: 0.062500
+                                ELSE:
+                                    column 1: 0.071429, column 2: 0.214286, column 3: 0.035714, column 4: 0.000000, column 5: 0.035714, column 6: 0.607143, column 7: 0.035714
+                        ELSE:
+                            IF Mark at row 4, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 3, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 1.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.163522, column 2: 0.220126, column 3: 0.031447, column 4: 0.000000, column 5: 0.257862, column 6: 0.207547, column 7: 0.119497
+                            ELSE:
+                                IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.041860, column 2: 0.190698, column 3: 0.018605, column 4: 0.000000, column 5: 0.404651, column 6: 0.288372, column 7: 0.055814
+                                ELSE:
+                                    column 1: 0.096270, column 2: 0.181709, column 3: 0.040915, column 4: 0.006017, column 5: 0.488568, column 6: 0.143201, column 7: 0.043321
+                    ELSE:
+                        IF Mark at row 3, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 4, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 4, column 7 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.666667, column 6: 0.333333, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 1.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 3, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.075000, column 2: 0.050000, column 3: 0.075000, column 4: 0.000000, column 5: 0.450000, column 6: 0.225000, column 7: 0.125000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.250000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.750000
+                        ELSE:
+                            IF Mark at row 4, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 4, column 3 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.106796, column 2: 0.223301, column 3: 0.126214, column 4: 0.000000, column 5: 0.388350, column 6: 0.087379, column 7: 0.067961
+                                ELSE:
+                                    column 1: 0.081633, column 2: 0.408163, column 3: 0.013605, column 4: 0.006803, column 5: 0.326531, column 6: 0.115646, column 7: 0.047619
+                            ELSE:
+                                IF Mark at row 5, column 4 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.083333, column 2: 0.458333, column 3: 0.083333, column 4: 0.000000, column 5: 0.166667, column 6: 0.166667, column 7: 0.041667
+                                ELSE:
+                                    column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                ELSE:
+                    IF Mark at row 1, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                        IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 3, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 1, column 7 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.125000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.875000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 4, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.833333, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.166667
+                                ELSE:
+                                    column 1: 0.363636, column 2: 0.181818, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.272727, column 7: 0.181818
+                        ELSE:
+                            IF Mark at row 3, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 1, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.600000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.400000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.183099, column 2: 0.338028, column 3: 0.000000, column 4: 0.000000, column 5: 0.028169, column 6: 0.126761, column 7: 0.323944
+                            ELSE:
+                                IF Mark at row 1, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.125000, column 2: 0.875000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.333333, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.666667, column 7: 0.000000
+                    ELSE:
+                        IF Mark at row 3, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                        ELSE:
+                            IF Mark at row 2, column 7 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 5, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+        ELSE:
+            IF Mark at row 6, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+                IF Mark at row 6, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                    IF Mark at row 5, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+                        IF Mark at row 4, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 3, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 1.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.285714, column 3: 0.428571, column 4: 0.000000, column 5: 0.142857, column 6: 0.000000, column 7: 0.142857
+                                ELSE:
+                                    column 1: 0.016667, column 2: 0.016667, column 3: 0.900000, column 4: 0.000000, column 5: 0.050000, column 6: 0.000000, column 7: 0.016667
+                        ELSE:
+                            IF Mark at row 3, column 4 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 5, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.043210, column 2: 0.148148, column 3: 0.216049, column 4: 0.006173, column 5: 0.425926, column 6: 0.123457, column 7: 0.037037
+                                ELSE:
+                                    column 1: 0.024390, column 2: 0.048780, column 3: 0.524390, column 4: 0.024390, column 5: 0.289634, column 6: 0.051829, column 7: 0.036585
+                            ELSE:
+                                IF Mark at row 3, column 4 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.009662, column 2: 0.077295, column 3: 0.111111, column 4: 0.449275, column 5: 0.265700, column 6: 0.057971, column 7: 0.028986
+                                ELSE:
+                                    column 1: 0.035294, column 2: 0.166667, column 3: 0.311765, column 4: 0.041176, column 5: 0.337255, column 6: 0.090196, column 7: 0.017647
+                    ELSE:
+                        IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            IF Mark at row 4, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 5, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.138614, column 2: 0.267327, column 3: 0.158416, column 4: 0.029703, column 5: 0.287129, column 6: 0.079208, column 7: 0.039604
+                                ELSE:
+                                    column 1: 0.042289, column 2: 0.216418, column 3: 0.121891, column 4: 0.047264, column 5: 0.460199, column 6: 0.082090, column 7: 0.029851
+                            ELSE:
+                                IF Mark at row 6, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.142857, column 2: 0.142857, column 3: 0.285714, column 4: 0.000000, column 5: 0.214286, column 6: 0.214286, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.333333, column 3: 0.583333, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.083333
+                        ELSE:
+                            IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 3, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.500000, column 3: 0.500000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 4, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.111111, column 2: 0.296296, column 3: 0.203704, column 4: 0.037037, column 5: 0.222222, column 6: 0.074074, column 7: 0.055556
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.125000, column 3: 0.875000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                ELSE:
+                    IF Mark at row 3, column 4 (-1 rival, 0 empty, +1 us) <= -0.5:
+                        IF Mark at row 5, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            IF Mark at row 4, column 4 (-1 rival, 0 empty, +1 us) <= 0:
+                                IF Mark at row 2, column 4 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.200000, column 4: 0.750000, column 5: 0.000000, column 6: 0.050000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.035714, column 2: 0.035714, column 3: 0.607143, column 4: 0.071429, column 5: 0.178571, column 6: 0.053571, column 7: 0.017857
+                            ELSE:
+                                IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.266667, column 2: 0.000000, column 3: 0.200000, column 4: 0.000000, column 5: 0.000000, column 6: 0.466667, column 7: 0.066667
+                                ELSE:
+                                    column 1: 0.015326, column 2: 0.042146, column 3: 0.754789, column 4: 0.000000, column 5: 0.126437, column 6: 0.045977, column 7: 0.015326
+                        ELSE:
+                            IF Mark at row 6, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                                IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.043478, column 3: 0.521739, column 4: 0.130435, column 5: 0.043478, column 6: 0.217391, column 7: 0.043478
+                            ELSE:
+                                IF Mark at row 4, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.571429, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.428571
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.034483, column 3: 0.137931, column 4: 0.000000, column 5: 0.689655, column 6: 0.137931, column 7: 0.000000
+                    ELSE:
+                        IF Mark at row 4, column 4 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 5, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 6, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.000000, column 2: 0.051282, column 3: 0.594872, column 4: 0.041026, column 5: 0.158974, column 6: 0.133333, column 7: 0.020513
+                                ELSE:
+                                    column 1: 0.045455, column 2: 0.218182, column 3: 0.509091, column 4: 0.045455, column 5: 0.145455, column 6: 0.036364, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 3, column 4 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.466667, column 4: 0.200000, column 5: 0.133333, column 6: 0.200000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.230769, column 3: 0.205128, column 4: 0.000000, column 5: 0.205128, column 6: 0.333333, column 7: 0.025641
+                        ELSE:
+                            IF Mark at row 5, column 4 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 3, column 4 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.000000, column 2: 0.021277, column 3: 0.755319, column 4: 0.031915, column 5: 0.148936, column 6: 0.042553, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.024390, column 2: 0.024390, column 3: 0.365854, column 4: 0.243902, column 5: 0.219512, column 6: 0.121951, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 6, column 4 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.011905, column 2: 0.023810, column 3: 0.357143, column 4: 0.488095, column 5: 0.059524, column 6: 0.047619, column 7: 0.011905
+                                ELSE:
+                                    column 1: 0.014085, column 2: 0.014085, column 3: 0.112676, column 4: 0.774648, column 5: 0.028169, column 6: 0.028169, column 7: 0.028169
+            ELSE:
+                IF Mark at row 6, column 4 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    IF Mark at row 5, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                        IF Mark at row 5, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 4, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.013699, column 2: 0.073059, column 3: 0.333333, column 4: 0.031963, column 5: 0.420091, column 6: 0.105023, column 7: 0.022831
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.278689, column 3: 0.065574, column 4: 0.016393, column 5: 0.491803, column 6: 0.098361, column 7: 0.049180
+                            ELSE:
+                                IF Mark at row 6, column 6 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.035714, column 2: 0.142857, column 3: 0.107143, column 4: 0.000000, column 5: 0.392857, column 6: 0.142857, column 7: 0.178571
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.187500, column 3: 0.125000, column 4: 0.000000, column 5: 0.125000, column 6: 0.531250, column 7: 0.031250
+                        ELSE:
+                            IF Mark at row 1, column 4 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 4, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.122449, column 2: 0.265306, column 3: 0.224490, column 4: 0.000000, column 5: 0.326531, column 6: 0.061224, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.019608, column 2: 0.071895, column 3: 0.522876, column 4: 0.000000, column 5: 0.294118, column 6: 0.078431, column 7: 0.013072
+                            ELSE:
+                                IF Mark at row 3, column 4 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.045045, column 2: 0.045045, column 3: 0.261261, column 4: 0.328829, column 5: 0.265766, column 6: 0.045045, column 7: 0.009009
+                                ELSE:
+                                    column 1: 0.018182, column 2: 0.081818, column 3: 0.354545, column 4: 0.000000, column 5: 0.400000, column 6: 0.127273, column 7: 0.018182
+                    ELSE:
+                        IF Mark at row 6, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.000000, column 2: 0.070423, column 3: 0.070423, column 4: 0.056338, column 5: 0.450704, column 6: 0.295775, column 7: 0.056338
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.250000, column 3: 0.375000, column 4: 0.125000, column 5: 0.000000, column 6: 0.125000, column 7: 0.125000
+                            ELSE:
+                                IF Mark at row 6, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.200000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.800000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.500000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.083333, column 6: 0.250000, column 7: 0.166667
+                        ELSE:
+                            IF Mark at row 3, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 1.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.019231, column 2: 0.134615, column 3: 0.173077, column 4: 0.019231, column 5: 0.576923, column 6: 0.076923, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 5, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 1.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 1.000000, column 6: 0.000000, column 7: 0.000000
+                ELSE:
+                    IF Mark at row 6, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                        IF Mark at row 6, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 4, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.058824, column 2: 0.441176, column 3: 0.117647, column 4: 0.000000, column 5: 0.294118, column 6: 0.029412, column 7: 0.058824
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.285714, column 5: 0.285714, column 6: 0.428571, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 5, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.017544, column 2: 0.087719, column 3: 0.228070, column 4: 0.070175, column 5: 0.438596, column 6: 0.087719, column 7: 0.070175
+                                ELSE:
+                                    column 1: 0.032609, column 2: 0.076087, column 3: 0.445652, column 4: 0.173913, column 5: 0.239130, column 6: 0.021739, column 7: 0.010870
+                        ELSE:
+                            IF Mark at row 6, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 6, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.057471, column 2: 0.183908, column 3: 0.379310, column 4: 0.045977, column 5: 0.172414, column 6: 0.126437, column 7: 0.034483
+                                ELSE:
+                                    column 1: 0.116279, column 2: 0.069767, column 3: 0.186047, column 4: 0.023256, column 5: 0.465116, column 6: 0.116279, column 7: 0.023256
+                            ELSE:
+                                IF Mark at row 6, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.212121, column 2: 0.636364, column 3: 0.015152, column 4: 0.000000, column 5: 0.045455, column 6: 0.075758, column 7: 0.015152
+                                ELSE:
+                                    column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                    ELSE:
+                        IF Mark at row 6, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            IF Mark at row 6, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 3, column 4 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.040000, column 2: 0.200000, column 3: 0.120000, column 4: 0.120000, column 5: 0.506667, column 6: 0.013333, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.087719, column 2: 0.385965, column 3: 0.140351, column 4: 0.017544, column 5: 0.228070, column 6: 0.105263, column 7: 0.035088
+                            ELSE:
+                                IF Mark at row 1, column 4 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.034091, column 2: 0.022727, column 3: 0.011364, column 4: 0.056818, column 5: 0.840909, column 6: 0.034091, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.166667, column 2: 0.166667, column 3: 0.000000, column 4: 0.000000, column 5: 0.555556, column 6: 0.000000, column 7: 0.111111
+                        ELSE:
+                            IF Mark at row 6, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 6, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.030769, column 2: 0.123077, column 3: 0.369231, column 4: 0.092308, column 5: 0.261538, column 6: 0.076923, column 7: 0.046154
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                            ELSE:
+                                column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+    ELSE:
+        IF Mark at row 2, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+            IF Mark at row 2, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    IF Mark at row 2, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                        IF Mark at row 2, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            IF Mark at row 3, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 6, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.083333, column 2: 0.479167, column 3: 0.000000, column 4: 0.000000, column 5: 0.062500, column 6: 0.229167, column 7: 0.145833
+                                ELSE:
+                                    column 1: 0.153846, column 2: 0.423077, column 3: 0.000000, column 4: 0.000000, column 5: 0.288462, column 6: 0.076923, column 7: 0.057692
+                        ELSE:
+                            IF Mark at row 5, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 1, column 3 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.500000, column 6: 0.000000, column 7: 0.500000
+                            ELSE:
+                                IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.750000, column 7: 0.250000
+                    ELSE:
+                        IF Mark at row 2, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                        ELSE:
+                            column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                ELSE:
+                    IF Mark at row 1, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                        IF Mark at row 4, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 6, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 3, column 7 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                                ELSE:
+                                    column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                        ELSE:
+                            IF Mark at row 3, column 7 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                    ELSE:
+                        IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 6, column 3 (-1 rival, 0 empty, +1 us) <= 0:
+                                IF Mark at row 6, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.750000, column 6: 0.000000, column 7: 0.250000
+                                ELSE:
+                                    column 1: 0.500000, column 2: 0.500000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                        ELSE:
+                            IF Mark at row 6, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                                IF Mark at row 6, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.100000, column 2: 0.100000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.700000, column 7: 0.100000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                            ELSE:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+            ELSE:
+                IF Mark at row 5, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    IF Mark at row 5, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                        IF Mark at row 1, column 4 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.092784, column 2: 0.463918, column 3: 0.041237, column 4: 0.000000, column 5: 0.268041, column 6: 0.113402, column 7: 0.020619
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.142857, column 3: 0.000000, column 4: 0.000000, column 5: 0.857143, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 1, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.187500, column 2: 0.187500, column 3: 0.000000, column 4: 0.000000, column 5: 0.187500, column 6: 0.125000, column 7: 0.312500
+                                ELSE:
+                                    column 1: 0.058824, column 2: 0.058824, column 3: 0.000000, column 4: 0.000000, column 5: 0.529412, column 6: 0.352941, column 7: 0.000000
+                        ELSE:
+                            IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 3, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.120000, column 2: 0.240000, column 3: 0.000000, column 4: 0.000000, column 5: 0.160000, column 6: 0.280000, column 7: 0.200000
+                                ELSE:
+                                    column 1: 0.048951, column 2: 0.181818, column 3: 0.062937, column 4: 0.006993, column 5: 0.440559, column 6: 0.216783, column 7: 0.041958
+                            ELSE:
+                                IF Mark at row 6, column 2 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.238095, column 2: 0.238095, column 3: 0.142857, column 4: 0.000000, column 5: 0.190476, column 6: 0.095238, column 7: 0.095238
+                                ELSE:
+                                    column 1: 0.700000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.300000, column 6: 0.000000, column 7: 0.000000
+                    ELSE:
+                        IF Mark at row 3, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 4, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 1.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 2, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.380952, column 2: 0.238095, column 3: 0.023810, column 4: 0.000000, column 5: 0.023810, column 6: 0.261905, column 7: 0.071429
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.833333, column 6: 0.166667, column 7: 0.000000
+                        ELSE:
+                            IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.062500, column 2: 0.312500, column 3: 0.062500, column 4: 0.000000, column 5: 0.062500, column 6: 0.375000, column 7: 0.125000
+                                ELSE:
+                                    column 1: 0.043103, column 2: 0.146552, column 3: 0.060345, column 4: 0.000000, column 5: 0.422414, column 6: 0.206897, column 7: 0.120690
+                            ELSE:
+                                IF Mark at row 6, column 4 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.056225, column 2: 0.116466, column 3: 0.020080, column 4: 0.000000, column 5: 0.622490, column 6: 0.148594, column 7: 0.036145
+                                ELSE:
+                                    column 1: 0.072464, column 2: 0.192029, column 3: 0.036232, column 4: 0.000000, column 5: 0.478261, column 6: 0.181159, column 7: 0.039855
+                ELSE:
+                    IF Mark at row 6, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                        IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            IF Mark at row 3, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.162162, column 2: 0.108108, column 3: 0.000000, column 4: 0.000000, column 5: 0.513514, column 6: 0.108108, column 7: 0.108108
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.500000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.500000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 6, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.061947, column 2: 0.530973, column 3: 0.017699, column 4: 0.000000, column 5: 0.283186, column 6: 0.097345, column 7: 0.008850
+                                ELSE:
+                                    column 1: 0.075000, column 2: 0.287500, column 3: 0.000000, column 4: 0.000000, column 5: 0.387500, column 6: 0.225000, column 7: 0.025000
+                        ELSE:
+                            IF Mark at row 6, column 2 (-1 rival, 0 empty, +1 us) <= 0:
+                                IF Mark at row 1, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.000000, column 2: 0.055556, column 3: 0.000000, column 4: 0.000000, column 5: 0.944444, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.500000, column 6: 0.500000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 5, column 4 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 1.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                    ELSE:
+                        IF Mark at row 3, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 5, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 3, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 1.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.333333, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.666667, column 7: 0.000000
+                                ELSE:
+                                    column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                        ELSE:
+                            IF Mark at row 2, column 2 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                IF Mark at row 1, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.333333, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.333333, column 6: 0.000000, column 7: 0.333333
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.200000, column 3: 0.000000, column 4: 0.000000, column 5: 0.800000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.400000, column 2: 0.200000, column 3: 0.000000, column 4: 0.000000, column 5: 0.100000, column 6: 0.300000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.128205, column 2: 0.576923, column 3: 0.012821, column 4: 0.000000, column 5: 0.128205, column 6: 0.128205, column 7: 0.025641
+        ELSE:
+            IF Mark at row 2, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                IF Mark at row 1, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    IF Mark at row 1, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                        IF Mark at row 1, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 1, column 7 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 2, column 7 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.666667, column 7: 0.333333
+                                ELSE:
+                                    column 1: 0.279070, column 2: 0.348837, column 3: 0.023256, column 4: 0.000000, column 5: 0.000000, column 6: 0.127907, column 7: 0.220930
+                        ELSE:
+                            IF Mark at row 1, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                IF Mark at row 6, column 3 (-1 rival, 0 empty, +1 us) <= 0:
+                                    column 1: 0.125000, column 2: 0.208333, column 3: 0.083333, column 4: 0.000000, column 5: 0.541667, column 6: 0.000000, column 7: 0.041667
+                                ELSE:
+                                    column 1: 0.173913, column 2: 0.217391, column 3: 0.000000, column 4: 0.000000, column 5: 0.173913, column 6: 0.347826, column 7: 0.086957
+                            ELSE:
+                                IF Mark at row 4, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.351351, column 2: 0.459459, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.135135, column 7: 0.054054
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.333333, column 7: 0.666667
+                    ELSE:
+                        IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            IF Mark at row 6, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                        ELSE:
+                            column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                ELSE:
+                    IF Mark at row 5, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                        column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                    ELSE:
+                        column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+            ELSE:
+                IF Mark at row 6, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    IF Mark at row 4, column 4 (-1 rival, 0 empty, +1 us) <= 0:
+                        IF Mark at row 4, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                        ELSE:
+                            IF Mark at row 5, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                                column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.500000, column 7: 0.500000
+                    ELSE:
+                        IF Mark at row 3, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                            IF Mark at row 3, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                IF Mark at row 3, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                                ELSE:
+                                    column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                        ELSE:
+                            IF Mark at row 5, column 2 (-1 rival, 0 empty, +1 us) <= 0:
+                                column 1: 0.000000, column 2: 1.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                            ELSE:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                ELSE:
+                    IF Mark at row 3, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                        IF Mark at row 4, column 7 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                        ELSE:
+                            IF Mark at row 5, column 5 (-1 rival, 0 empty, +1 us) <= 0:
+                                IF Mark at row 5, column 1 (-1 rival, 0 empty, +1 us) <= -0.5:
+                                    column 1: 1.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.000000
+                                ELSE:
+                                    column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                            ELSE:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                    ELSE:
+                        IF Mark at row 2, column 1 (-1 rival, 0 empty, +1 us) <= 0.5:
+                            IF Mark at row 2, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 1.000000, column 7: 0.000000
+                            ELSE:
+                                column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000
+                        ELSE:
+                            column 1: 0.000000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 1.000000

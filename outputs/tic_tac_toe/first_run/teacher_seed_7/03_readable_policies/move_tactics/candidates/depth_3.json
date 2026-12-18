@@ -1,0 +1,62 @@
+{
+  "language_version": 1,
+  "name": "Move-scoring tree: basic tactics",
+  "method": "move_tactics",
+  "kind": "move_scoring_program",
+  "features": "move_tactics",
+  "learning_rate": 1.0,
+  "trees": [
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.16166055757065037
+          },
+          "right": {
+            "score": 0.07424933321861725
+          }
+        },
+        "right": {
+          "feature": 6,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.5066724436741796
+          },
+          "right": {
+            "score": 0.40122151750058715
+          }
+        }
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.693838526912179
+          },
+          "right": {
+            "score": 0.5749124562281156
+          }
+        },
+        "right": {
+          "feature": 4,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.8426212590299273
+          },
+          "right": {
+            "score": 0.9173131170662907
+          }
+        }
+      }
+    }
+  ]
+}

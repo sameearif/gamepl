@@ -1,0 +1,1420 @@
+{
+  "board": "O X . / . X . / . O .",
+  "chosen_cell": 3,
+  "teacher_cell": 4,
+  "best_cells": [
+    4,
+    6,
+    7,
+    9
+  ],
+  "source_sha256": "5785b2b86b0a533de79a028872c5938c8491ac3f1815835ca10ef8d0ec060b07",
+  "decision": {
+    "board": "O X . / . X . / . O .",
+    "chosen_cell": 3,
+    "chosen_move": "top-right (cell 3)",
+    "chosen_outcome": -1,
+    "best_outcome": 0,
+    "best_cells": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "legal_move_scores": {
+      "top-right (cell 3)": -0.37989727675948115,
+      "middle-left (cell 4)": -0.37989727675948115,
+      "middle-right (cell 6)": -0.37989727675948115,
+      "bottom-left (cell 7)": -0.37989727675948115,
+      "bottom-right (cell 9)": -0.6891014535680241
+    },
+    "legal_move_features": {
+      "top-right (cell 3)": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "middle-left (cell 4)": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "middle-right (cell 6)": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bottom-left (cell 7)": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bottom-right (cell 9)": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "board_after_opponent_reply": "O X X / . X . / O O ."
+  },
+  "trace": {
+    "learner_starts": true,
+    "reward": -1.0,
+    "first_nonlosing_to_losing_decision": 2,
+    "illegal_forfeit": false,
+    "decisions": [
+      {
+        "board": ". . . / . . . / . . .",
+        "chosen_cell": 5,
+        "chosen_move": "center (cell 5)",
+        "chosen_outcome": 0,
+        "best_outcome": 0,
+        "best_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "legal_move_scores": {
+          "top-left (cell 1)": -0.6891014535680241,
+          "top-middle (cell 2)": -0.6891014535680241,
+          "top-right (cell 3)": -0.6891014535680241,
+          "middle-left (cell 4)": -0.6891014535680241,
+          "center (cell 5)": -0.48414366842325585,
+          "middle-right (cell 6)": -0.6891014535680241,
+          "bottom-left (cell 7)": -0.6891014535680241,
+          "bottom-middle (cell 8)": -0.6891014535680241,
+          "bottom-right (cell 9)": -0.6891014535680241
+        },
+        "legal_move_features": {
+          "top-left (cell 1)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "top-middle (cell 2)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "top-right (cell 3)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "middle-left (cell 4)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "center (cell 5)": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "middle-right (cell 6)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "bottom-left (cell 7)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bottom-middle (cell 8)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "bottom-right (cell 9)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "board_after_opponent_reply": "O . . / . X . / . . ."
+      },
+      {
+        "board": "O . . / . X . / . . .",
+        "chosen_cell": 2,
+        "chosen_move": "top-middle (cell 2)",
+        "chosen_outcome": 0,
+        "best_outcome": 0,
+        "best_cells": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "legal_move_scores": {
+          "top-middle (cell 2)": -0.37989727675948115,
+          "top-right (cell 3)": -0.37989727675948115,
+          "middle-left (cell 4)": -0.37989727675948115,
+          "middle-right (cell 6)": -0.37989727675948115,
+          "bottom-left (cell 7)": -0.37989727675948115,
+          "bottom-middle (cell 8)": -0.37989727675948115,
+          "bottom-right (cell 9)": -0.6891014535680241
+        },
+        "legal_move_features": {
+          "top-middle (cell 2)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "top-right (cell 3)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "middle-left (cell 4)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "middle-right (cell 6)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "bottom-left (cell 7)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "bottom-middle (cell 8)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "bottom-right (cell 9)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "board_after_opponent_reply": "O X . / . X . / . O ."
+      },
+      {
+        "board": "O X . / . X . / . O .",
+        "chosen_cell": 3,
+        "chosen_move": "top-right (cell 3)",
+        "chosen_outcome": -1,
+        "best_outcome": 0,
+        "best_cells": [
+          4,
+          6,
+          7,
+          9
+        ],
+        "legal_move_scores": {
+          "top-right (cell 3)": -0.37989727675948115,
+          "middle-left (cell 4)": -0.37989727675948115,
+          "middle-right (cell 6)": -0.37989727675948115,
+          "bottom-left (cell 7)": -0.37989727675948115,
+          "bottom-right (cell 9)": -0.6891014535680241
+        },
+        "legal_move_features": {
+          "top-right (cell 3)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "middle-left (cell 4)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "middle-right (cell 6)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "bottom-left (cell 7)": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "bottom-right (cell 9)": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "board_after_opponent_reply": "O X X / . X . / O O ."
+      },
+      {
+        "board": "O X X / . X . / O O .",
+        "chosen_cell": 9,
+        "chosen_move": "bottom-right (cell 9)",
+        "chosen_outcome": -1,
+        "best_outcome": -1,
+        "best_cells": [
+          4,
+          6,
+          9
+        ],
+        "legal_move_scores": {
+          "middle-left (cell 4)": 0.021097599097278548,
+          "middle-right (cell 6)": -0.7088754539573323,
+          "bottom-right (cell 9)": 0.06233685551829384
+        },
+        "legal_move_features": {
+          "middle-left (cell 4)": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "middle-right (cell 6)": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            2,
+            0,
+            2
+          ],
+          "bottom-right (cell 9)": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "board_after_opponent_reply": "O X X / O X . / O O X"
+      }
+    ]
+  },
+  "trees": {
+    "3": [
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.05000000000000011
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.046149861699258575
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.04249093142730211
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.03904024107141066
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.03580757628251071
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.03279666126308647
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This cell is the center",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.08437210411718486
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.044866181214574766
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.03962346200424885
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.03532207500890223
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.03130028750217506
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.02799560942095592
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.024879473201536998
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.02236865005760191
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 1.5,
+            "left": true
+          },
+          {
+            "feature": "This cell is the center",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.049545383236262674
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 1.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.05296490362296279
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move creates a fork",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This cell is the center",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.04477681621192853
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move creates a fork",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.04850296165619355
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move creates a fork",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This cell is the center",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.04065771966533465
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": 0.03366634514446912
+      }
+    ],
+    "4": [
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.05000000000000011
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.046149861699258575
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.04249093142730211
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.03904024107141066
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.03580757628251071
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.03279666126308647
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This cell is the center",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.08437210411718486
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.044866181214574766
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.03962346200424885
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.03532207500890223
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.03130028750217506
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.02799560942095592
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.024879473201536998
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          }
+        ],
+        "leaf": -0.02236865005760191
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 1.5,
+            "left": true
+          },
+          {
+            "feature": "This cell is the center",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.049545383236262674
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 1.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.05296490362296279
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move creates a fork",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This cell is the center",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.04477681621192853
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move creates a fork",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move occupies an opponent winning cell",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.04850296165619355
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This move creates a fork",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "This cell is the center",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": -0.04065771966533465
+      },
+      {
+        "path": [
+          {
+            "feature": "This move wins immediately",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          },
+          {
+            "feature": "Our immediate winning cells after this move",
+            "value": 1,
+            "threshold": 0.5,
+            "left": false
+          },
+          {
+            "feature": "Opponent immediate winning cells after this move",
+            "value": 0,
+            "threshold": 0.5,
+            "left": true
+          }
+        ],
+        "leaf": 0.03366634514446912
+      }
+    ]
+  }
+}

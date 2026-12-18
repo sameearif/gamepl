@@ -1,0 +1,445 @@
+{
+  "language_version": 1,
+  "game": "pong",
+  "method": "trajectory_tree",
+  "input": "trajectory",
+  "rate": 1.0,
+  "trees": [
+    {
+      "feature": 7,
+      "threshold": -0.014644407667219639,
+      "left": {
+        "feature": 7,
+        "threshold": -0.015116593800485134,
+        "left": {
+          "feature": 4,
+          "threshold": 0.12725669890642166,
+          "left": {
+            "value": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          "right": {
+            "feature": 5,
+            "threshold": 0.8878270983695984,
+            "left": {
+              "feature": 7,
+              "threshold": -0.0153992073610425,
+              "left": {
+                "value": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "right": {
+                "feature": 7,
+                "threshold": -0.015397239476442337,
+                "left": {
+                  "value": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "right": {
+              "feature": 9,
+              "threshold": 0.15794965252280235,
+              "left": {
+                "value": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "right": {
+                "value": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "right": {
+          "feature": 4,
+          "threshold": 0.21300853043794632,
+          "left": {
+            "feature": 6,
+            "threshold": 0.061418093740940094,
+            "left": {
+              "value": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "right": {
+              "feature": 9,
+              "threshold": 0.2687097489833832,
+              "left": {
+                "value": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "right": {
+                "feature": 6,
+                "threshold": 0.1181754320859909,
+                "left": {
+                  "value": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          },
+          "right": {
+            "feature": 3,
+            "threshold": 0.37809625267982483,
+            "left": {
+              "feature": 0,
+              "threshold": 0.278765469789505,
+              "left": {
+                "feature": 7,
+                "threshold": -0.014757381286472082,
+                "left": {
+                  "value": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.3333333333333333,
+                    0.6666666666666666,
+                    0.0
+                  ]
+                }
+              },
+              "right": {
+                "feature": 4,
+                "threshold": 0.30596724152565,
+                "left": {
+                  "value": [
+                    0.6666666666666666,
+                    0.3333333333333333,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "right": {
+              "feature": 1,
+              "threshold": 0.6383177042007446,
+              "left": {
+                "value": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "right": {
+                "feature": 5,
+                "threshold": 0.582036167383194,
+                "left": {
+                  "value": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.6666666666666666,
+                    0.3333333333333333,
+                    0.0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "feature": 7,
+        "threshold": 0.014675239101052284,
+        "left": {
+          "feature": 7,
+          "threshold": 0.01458071731030941,
+          "left": {
+            "feature": 7,
+            "threshold": -0.014591174200177193,
+            "left": {
+              "feature": 2,
+              "threshold": 0.4034480154514313,
+              "left": {
+                "value": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "right": {
+                "feature": 7,
+                "threshold": -0.01463135750964284,
+                "left": {
+                  "value": [
+                    0.3333333333333333,
+                    0.6666666666666666,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "right": {
+              "feature": 6,
+              "threshold": 0.9475651979446411,
+              "left": {
+                "feature": 6,
+                "threshold": 0.046929024159908295,
+                "left": {
+                  "value": [
+                    0.04950495049504951,
+                    0.9504950495049505,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                }
+              },
+              "right": {
+                "feature": 7,
+                "threshold": 0.013465757016092539,
+                "left": {
+                  "value": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.0,
+                    0.25,
+                    0.75
+                  ]
+                }
+              }
+            }
+          },
+          "right": {
+            "feature": 3,
+            "threshold": -0.3894341289997101,
+            "left": {
+              "value": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "right": {
+              "feature": 5,
+              "threshold": 0.32819807529449463,
+              "left": {
+                "feature": 1,
+                "threshold": 0.6699409186840057,
+                "left": {
+                  "value": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                }
+              },
+              "right": {
+                "feature": 5,
+                "threshold": 0.6796514689922333,
+                "left": {
+                  "value": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "feature": 7,
+          "threshold": 0.015446226578205824,
+          "left": {
+            "feature": 4,
+            "threshold": 0.48529836535453796,
+            "left": {
+              "feature": 4,
+              "threshold": 0.48523496091365814,
+              "left": {
+                "value": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "right": {
+                "feature": 0,
+                "threshold": 0.3875269964337349,
+                "left": {
+                  "value": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "right": {
+              "feature": 6,
+              "threshold": 0.9266217052936554,
+              "left": {
+                "feature": 4,
+                "threshold": 0.6476646065711975,
+                "left": {
+                  "value": [
+                    0.0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.0,
+                    0.9230769230769231,
+                    0.07692307692307693
+                  ]
+                }
+              },
+              "right": {
+                "value": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              }
+            }
+          },
+          "right": {
+            "feature": 4,
+            "threshold": 0.8723254501819611,
+            "left": {
+              "feature": 7,
+              "threshold": 0.015922922641038895,
+              "left": {
+                "feature": 7,
+                "threshold": 0.015916290692985058,
+                "left": {
+                  "value": [
+                    0.0,
+                    0.021505376344086023,
+                    0.978494623655914
+                  ]
+                },
+                "right": {
+                  "value": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                }
+              },
+              "right": {
+                "value": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              }
+            },
+            "right": {
+              "feature": 4,
+              "threshold": 0.8724234402179718,
+              "left": {
+                "value": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "right": {
+                "value": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

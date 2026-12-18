@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "dataset_sha256": "f6161c1cea6b527517ec550b54cebc811666f5d2bae6aaf49644113620dd3540",
+    "methods": [
+      "board_cells",
+      "board_tactics",
+      "move_tactics",
+      "move_after_effects",
+      "squared_error_ensemble",
+      "ranking_ensemble"
+    ],
+    "selection": "validation agreement, then nodes, then candidate name",
+    "extraction_seed": 42,
+    "test_used_for_selection": false
+  },
+  "source_sha256": "339864e98dfa823f84c831f2a28e9b688df035d6c48f5048dbcf397dc3fa492c"
+}

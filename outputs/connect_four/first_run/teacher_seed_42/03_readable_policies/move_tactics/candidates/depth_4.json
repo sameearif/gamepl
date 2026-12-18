@@ -1,0 +1,118 @@
+{
+  "language_version": 1,
+  "game": "connect_four",
+  "name": "Shared tactical move tree",
+  "method": "move_tactics",
+  "kind": "move_scores",
+  "rate": 1.0,
+  "trees": [
+    {
+      "feature": 5,
+      "threshold": 1.5,
+      "left": {
+        "feature": 6,
+        "threshold": 0.5,
+        "left": {
+          "feature": 0,
+          "threshold": 0.5,
+          "left": {
+            "feature": 3,
+            "threshold": 0.5,
+            "left": {
+              "score": 0.2402498491133671
+            },
+            "right": {
+              "score": 0.16238244514106592
+            }
+          },
+          "right": {
+            "feature": 7,
+            "threshold": 2.5,
+            "left": {
+              "score": 0.5817452357071212
+            },
+            "right": {
+              "score": 0.0
+            }
+          }
+        },
+        "right": {
+          "feature": 5,
+          "threshold": 0.5,
+          "left": {
+            "feature": 1,
+            "threshold": 0.5,
+            "left": {
+              "score": 0.38250919493255436
+            },
+            "right": {
+              "score": 0.6453781512605051
+            }
+          },
+          "right": {
+            "feature": 7,
+            "threshold": 1.5,
+            "left": {
+              "score": 0.31962149791706357
+            },
+            "right": {
+              "score": 0.36818149960627383
+            }
+          }
+        }
+      },
+      "right": {
+        "feature": 6,
+        "threshold": 2.5,
+        "left": {
+          "feature": 6,
+          "threshold": 1.5,
+          "left": {
+            "feature": 8,
+            "threshold": 0.5,
+            "left": {
+              "score": 0.30100816837147837
+            },
+            "right": {
+              "score": 0.21656551793156398
+            }
+          },
+          "right": {
+            "feature": 1,
+            "threshold": 0.5,
+            "left": {
+              "score": 0.15219930788553737
+            },
+            "right": {
+              "score": 0.25415878400417424
+            }
+          }
+        },
+        "right": {
+          "feature": 5,
+          "threshold": 2.5,
+          "left": {
+            "feature": 7,
+            "threshold": 0.5,
+            "left": {
+              "score": 0.08350758560094325
+            },
+            "right": {
+              "score": 0.16117576136541478
+            }
+          },
+          "right": {
+            "feature": 8,
+            "threshold": 0.5,
+            "left": {
+              "score": 0.04036726924049486
+            },
+            "right": {
+              "score": 0.08324700585075816
+            }
+          }
+        }
+      }
+    }
+  ]
+}

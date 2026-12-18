@@ -1,0 +1,21 @@
+Board tree: cell values
+=======================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+Follow the conditions to a leaf, then choose the legal cell with the largest preference.
+If every legal preference is zero, choose the lowest-numbered legal cell.
+
+Tree 1
+    IF the center cell contains the rival's mark:
+        IF the top-right cell contains the rival's mark:
+            preferences = cell 1: 0.120968, cell 2: 0.076613, cell 3: 0.000000, cell 4: 0.108871, cell 5: 0.000000, cell 6: 0.068548, cell 7: 0.375000, cell 8: 0.108871, cell 9: 0.141129
+        ELSE:
+            preferences = cell 1: 0.156944, cell 2: 0.105556, cell 3: 0.245833, cell 4: 0.083333, cell 5: 0.000000, cell 6: 0.079167, cell 7: 0.063889, cell 8: 0.087500, cell 9: 0.177778
+    ELSE:
+        IF the center cell does not contain our mark:
+            preferences = cell 1: 0.075149, cell 2: 0.061756, cell 3: 0.088542, cell 4: 0.059524, cell 5: 0.425595, cell 6: 0.060268, cell 7: 0.098214, cell 8: 0.039435, cell 9: 0.091518
+        ELSE:
+            preferences = cell 1: 0.149764, cell 2: 0.139151, cell 3: 0.140330, cell 4: 0.102594, cell 5: 0.000000, cell 6: 0.095519, cell 7: 0.149764, cell 8: 0.091981, cell 9: 0.130896

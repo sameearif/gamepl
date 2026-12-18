@@ -1,0 +1,593 @@
+[
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.9876079609463012,
+    "natural_teacher_agreement": 1.0,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9661399548532731,
+    "threat_probe_teacher_agreement": 1.0,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 265.73333333333335,
+      "mean_hits_taken": 0.35,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 180.0,
+      "mean_ticks": 339.03333333333336,
+      "mean_hits_taken": 0.5666666666666667,
+      "outcomes": {
+        "cleared": 30
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "kinematic_tree",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.6441356865690324,
+    "natural_teacher_agreement": 0.6380022530980097,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.5976925006270378,
+    "threat_probe_teacher_agreement": 0.5924253824931026,
+    "normal": {
+      "episodes": 60,
+      "cleared": 59,
+      "clear_rate": 0.9833333333333333,
+      "mean_score": 130.0,
+      "mean_ticks": 423.68333333333334,
+      "mean_hits_taken": 0.55,
+      "outcomes": {
+        "cleared": 59,
+        "destroyed": 1
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 26,
+      "clear_rate": 0.8666666666666667,
+      "mean_score": 168.0,
+      "mean_ticks": 566.8666666666667,
+      "mean_hits_taken": 0.9,
+      "outcomes": {
+        "cleared": 26,
+        "timeout": 4
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "trajectory_tree",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.997121041431969,
+    "natural_teacher_agreement": 0.9889848541744899,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9776774517180837,
+    "threat_probe_teacher_agreement": 0.9578630549285176,
+    "normal": {
+      "episodes": 60,
+      "cleared": 59,
+      "clear_rate": 0.9833333333333333,
+      "mean_score": 129.66666666666666,
+      "mean_ticks": 265.56666666666666,
+      "mean_hits_taken": 0.38333333333333336,
+      "outcomes": {
+        "cleared": 59,
+        "destroyed": 1
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 178.0,
+      "mean_ticks": 331.56666666666666,
+      "mean_hits_taken": 0.7333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.997121041431969,
+    "natural_teacher_agreement": 0.9887345099511828,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9892149485828944,
+    "threat_probe_teacher_agreement": 0.9691497366440933,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 266.0,
+      "mean_hits_taken": 0.36666666666666664,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 178.0,
+      "mean_ticks": 331.56666666666666,
+      "mean_hits_taken": 0.6333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.991863812742521,
+    "natural_teacher_agreement": 0.9853548629365377,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9573614246300477,
+    "threat_probe_teacher_agreement": 0.9362929520943065,
+    "normal": {
+      "episodes": 60,
+      "cleared": 59,
+      "clear_rate": 0.9833333333333333,
+      "mean_score": 129.66666666666666,
+      "mean_ticks": 265.3,
+      "mean_hits_taken": 0.38333333333333336,
+      "outcomes": {
+        "cleared": 59,
+        "destroyed": 1
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 178.0,
+      "mean_ticks": 329.2,
+      "mean_hits_taken": 0.7,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.9891100262861434,
+    "natural_teacher_agreement": 1.0,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9616252821670429,
+    "threat_probe_teacher_agreement": 1.0,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 266.0,
+      "mean_hits_taken": 0.36666666666666664,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 178.0,
+      "mean_ticks": 335.8,
+      "mean_hits_taken": 0.6666666666666666,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "kinematic_tree",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.6435098260107648,
+    "natural_teacher_agreement": 0.6411315558893479,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.5971908703285679,
+    "threat_probe_teacher_agreement": 0.5899172310007524,
+    "normal": {
+      "episodes": 60,
+      "cleared": 55,
+      "clear_rate": 0.9166666666666666,
+      "mean_score": 126.16666666666667,
+      "mean_ticks": 480.3333333333333,
+      "mean_hits_taken": 0.55,
+      "outcomes": {
+        "cleared": 55,
+        "timeout": 5
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 22,
+      "clear_rate": 0.7333333333333333,
+      "mean_score": 159.66666666666666,
+      "mean_ticks": 656.5333333333333,
+      "mean_hits_taken": 0.8,
+      "outcomes": {
+        "cleared": 22,
+        "destroyed": 1,
+        "timeout": 7
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "trajectory_tree",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.9938665665289773,
+    "natural_teacher_agreement": 0.9901114031793716,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9811888638073739,
+    "threat_probe_teacher_agreement": 0.9648858791070981,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 265.81666666666666,
+      "mean_hits_taken": 0.38333333333333336,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 178.0,
+      "mean_ticks": 331.56666666666666,
+      "mean_hits_taken": 0.6333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.9963700087620478,
+    "natural_teacher_agreement": 0.9888596820628364,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9841986455981941,
+    "threat_probe_teacher_agreement": 0.963631803360923,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 265.81666666666666,
+      "mean_hits_taken": 0.36666666666666664,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 28,
+      "clear_rate": 0.9333333333333333,
+      "mean_score": 177.33333333333334,
+      "mean_ticks": 332.23333333333335,
+      "mean_hits_taken": 0.7,
+      "outcomes": {
+        "cleared": 28,
+        "destroyed": 2
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.9934910501940167,
+    "natural_teacher_agreement": 0.9852296908248842,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9601203912716328,
+    "threat_probe_teacher_agreement": 0.9297717582141961,
+    "normal": {
+      "episodes": 60,
+      "cleared": 59,
+      "clear_rate": 0.9833333333333333,
+      "mean_score": 129.66666666666666,
+      "mean_ticks": 265.3,
+      "mean_hits_taken": 0.38333333333333336,
+      "outcomes": {
+        "cleared": 59,
+        "destroyed": 1
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 180.0,
+      "mean_ticks": 333.56666666666666,
+      "mean_hits_taken": 0.6666666666666666,
+      "outcomes": {
+        "cleared": 30
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.9846038302666166,
+    "natural_teacher_agreement": 1.0,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9566089791823427,
+    "threat_probe_teacher_agreement": 1.0,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 265.6,
+      "mean_hits_taken": 0.35,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 178.0,
+      "mean_ticks": 336.0,
+      "mean_hits_taken": 0.6666666666666666,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "kinematic_tree",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.6522718738265114,
+    "natural_teacher_agreement": 0.6545249718362749,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.6019563581640331,
+    "threat_probe_teacher_agreement": 0.600451467268623,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 411.5833333333333,
+      "mean_hits_taken": 0.2833333333333333,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 28,
+      "clear_rate": 0.9333333333333333,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 482.8666666666667,
+      "mean_hits_taken": 1.0,
+      "outcomes": {
+        "cleared": 28,
+        "destroyed": 2
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "trajectory_tree",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.9892351983977969,
+    "natural_teacher_agreement": 0.9886093378395293,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9746676699272636,
+    "threat_probe_teacher_agreement": 0.964384248808628,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 265.55,
+      "mean_hits_taken": 0.35,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 180.0,
+      "mean_ticks": 335.6666666666667,
+      "mean_hits_taken": 0.6666666666666666,
+      "outcomes": {
+        "cleared": 30
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.9888596820628364,
+    "natural_teacher_agreement": 0.9882338215045687,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9841986455981941,
+    "threat_probe_teacher_agreement": 0.9608728367193379,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 265.73333333333335,
+      "mean_hits_taken": 0.35,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 178.0,
+      "mean_ticks": 330.23333333333335,
+      "mean_hits_taken": 0.6,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "natural_states": 7989,
+    "natural_reference_agreement": 0.9906120916259857,
+    "natural_teacher_agreement": 0.9884841657278758,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 0.9729119638826185,
+    "threat_probe_teacher_agreement": 0.9495861550037622,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 265.73333333333335,
+      "mean_hits_taken": 0.35,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 180.0,
+      "mean_ticks": 334.6,
+      "mean_hits_taken": 0.6666666666666666,
+      "outcomes": {
+        "cleared": 30
+      }
+    }
+  },
+  {
+    "seed": "reference",
+    "policy": "predictive_reference",
+    "natural_states": 7989,
+    "natural_reference_agreement": 1.0,
+    "natural_teacher_agreement": 1.0,
+    "threat_probe_states": 3987,
+    "threat_probe_reference_agreement": 1.0,
+    "threat_probe_teacher_agreement": 1.0,
+    "normal": {
+      "episodes": 60,
+      "cleared": 60,
+      "clear_rate": 1.0,
+      "mean_score": 130.16666666666666,
+      "mean_ticks": 265.8666666666667,
+      "mean_hits_taken": 0.36666666666666664,
+      "outcomes": {
+        "cleared": 60
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 178.0,
+      "mean_ticks": 331.56666666666666,
+      "mean_hits_taken": 0.6333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": "reference",
+    "policy": "reactive_reference",
+    "natural_states": 7989,
+    "threat_probe_states": 3987,
+    "normal": {
+      "episodes": 60,
+      "cleared": 53,
+      "clear_rate": 0.8833333333333333,
+      "mean_score": 127.66666666666667,
+      "mean_ticks": 648.2166666666667,
+      "mean_hits_taken": 0.8166666666666667,
+      "outcomes": {
+        "cleared": 53,
+        "destroyed": 4,
+        "timeout": 3
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 26,
+      "clear_rate": 0.8666666666666667,
+      "mean_score": 172.33333333333334,
+      "mean_ticks": 525.4666666666667,
+      "mean_hits_taken": 1.4333333333333333,
+      "outcomes": {
+        "cleared": 26,
+        "destroyed": 4
+      }
+    }
+  },
+  {
+    "seed": "reference",
+    "policy": "random_hold_fire",
+    "natural_states": 7989,
+    "threat_probe_states": 3987,
+    "normal": {
+      "episodes": 60,
+      "cleared": 58,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 129.66666666666666,
+      "mean_ticks": 553.6166666666667,
+      "mean_hits_taken": 0.7833333333333333,
+      "outcomes": {
+        "cleared": 58,
+        "destroyed": 2
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 24,
+      "clear_rate": 0.8,
+      "mean_score": 171.66666666666666,
+      "mean_ticks": 489.8,
+      "mean_hits_taken": 1.6666666666666667,
+      "outcomes": {
+        "cleared": 24,
+        "destroyed": 6
+      }
+    }
+  }
+]

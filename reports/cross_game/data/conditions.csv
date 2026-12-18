@@ -1,0 +1,8 @@
+condition,name,teacher_learning,backend,fidelity_family,test_distribution,execution_contribution,outcome_unit
+tic_tac_toe,Tic-tac-toe,DQN rewards,MPS,action,static unique boards; exposed symmetry split,legal masking,fixed-minimax losses / 1000
+connect_four,Connect Four,Double DQN + tactical ranking supervision,CPU,action,mirror-group state split; sampled checks,shared tactical features + legal masking,randomized depth-3 search losses / 200
+sokoban_greedy,Sokoban (greedy),exact-solver action supervision,CPU,action,40/10/10 layouts; 120 fixed test starts,greedy; static dead-square features,solved starts / 120
+sokoban_planning,Sokoban (planning),exact-distance supervision,CPU,value,300/40/40 fresh layouts; 400 test starts,graph search; 2000-expansion budget,solved starts / 400
+chess_krk,Chess KRK,exact-DTM supervision,CPU,value,D4 state groups; 32 stratified test starts,two-ply/history; optional exact certification,mated starts / 32
+pong,Pong,analytic-controller supervision,CPU,action,synthetic banks + 600 reference-feasible shots,analytic intercept features,returned normal shots / 400
+space_invaders,Space Invaders,analytic-controller supervision,CPU,action,episode seeds; 60 normal + 30 stress waves,forecast/clearance features; held-fire reference,cleared normal waves / 60

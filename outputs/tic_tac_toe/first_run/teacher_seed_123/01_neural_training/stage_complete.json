@@ -1,0 +1,46 @@
+{
+  "inputs": {
+    "settings": {
+      "plan": {
+        "teacher_seeds": [
+          42,
+          7,
+          123
+        ],
+        "training_episodes": 50000,
+        "device": "mps",
+        "split_seed": 42,
+        "extraction_seed": 42,
+        "evaluation_seed": 2026,
+        "evaluation_games": 1000,
+        "algorithm": "DQN",
+        "hidden_units": 128,
+        "discount": 0.99,
+        "learning_rate": 0.001,
+        "replay_capacity": 50000,
+        "batch_size": 128,
+        "updates_per_episode": 2,
+        "target_sync_updates": 250,
+        "perfect_opponent_probability": 0.5,
+        "exploration": "1.0 to 0.05 over first 80% of episodes",
+        "software": {
+          "Python": "3.11.15",
+          "Platform": "macOS-26.5.1-arm64-arm-64bit",
+          "pygame": "2.6.1",
+          "torch": "2.15.0",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.9.1",
+          "matplotlib": "3.11.2"
+        }
+      },
+      "teacher_seed": 123
+    },
+    "source_sha256": "339864e98dfa823f84c831f2a28e9b688df035d6c48f5048dbcf397dc3fa492c"
+  },
+  "files": {
+    "stage_inputs.json": "1d5cc053cc0d500b45dff4adadca41eae3ea7870866243ae7cd9da3754500895",
+    "trained_neural_policy.pt": "e3e2d6a09c736582f1eb9f2c230fc9bf046ecb88b4cce3044a82ce2663c75267",
+    "training_progress.csv": "f8edfed7342fafe84e78d2336ee0229c8ae0caf8a864f3b6061f7b93c68c86bc",
+    "training_summary.md": "a264fd1d98ed8977a746f89c46ca6a67d034647afd0a40c5f4a4fb4e9da088f7"
+  }
+}

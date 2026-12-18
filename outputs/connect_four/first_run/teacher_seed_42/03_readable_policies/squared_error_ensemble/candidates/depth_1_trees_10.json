@@ -1,0 +1,110 @@
+{
+  "language_version": 1,
+  "game": "connect_four",
+  "name": "Squared-error move ensemble",
+  "method": "squared_error_ensemble",
+  "kind": "move_scores",
+  "rate": 0.5,
+  "trees": [
+    {
+      "feature": 5,
+      "threshold": 1.5,
+      "left": {
+        "score": 0.3237076311304677
+      },
+      "right": {
+        "score": 0.08790140263023555
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 1.5,
+      "left": {
+        "score": 0.16185381556516173
+      },
+      "right": {
+        "score": 0.04395070131509312
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 2.5,
+      "left": {
+        "score": 0.06759783126855762
+      },
+      "right": {
+        "score": -0.00951381240192196
+      }
+    },
+    {
+      "feature": 7,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.0014023299720749985
+      },
+      "right": {
+        "score": 0.0462660043626364
+      }
+    },
+    {
+      "feature": 6,
+      "threshold": 3.5,
+      "left": {
+        "score": 0.03545512139577746
+      },
+      "right": {
+        "score": -0.004340441269948317
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 1.5,
+      "left": {
+        "score": 0.029840826713258044
+      },
+      "right": {
+        "score": -0.0073819219556763675
+      }
+    },
+    {
+      "feature": 8,
+      "threshold": 1.5,
+      "left": {
+        "score": -0.00287998109585053
+      },
+      "right": {
+        "score": 0.03814662965712961
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.0012636756113442774
+      },
+      "right": {
+        "score": 0.06566019009725853
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 2.5,
+      "left": {
+        "score": 0.00939488443380728
+      },
+      "right": {
+        "score": -0.016906607432268468
+      }
+    },
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.001413270391522791
+      },
+      "right": {
+        "score": 0.07714440830181069
+      }
+    }
+  ]
+}

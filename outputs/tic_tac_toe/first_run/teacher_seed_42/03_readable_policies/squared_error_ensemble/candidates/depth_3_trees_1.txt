@@ -1,0 +1,34 @@
+Tree ensemble: squared-error objective
+======================================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+For each legal move, evaluate every score tree below.
+Final move score = 0.5 x sum of tree scores.
+Choose the legal move with the largest final score.
+
+Tree 1
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = 0.185872
+            ELSE:
+                score = 0.046860
+        ELSE:
+            IF opponent immediate winning cells after this move <= 0.5:
+                score = 0.611607
+            ELSE:
+                score = 0.314453
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this move occupies an opponent fork cell is false:
+                score = 0.622671
+            ELSE:
+                score = 0.540984
+        ELSE:
+            IF this cell is the center is false:
+                score = 0.862013
+            ELSE:
+                score = 0.919811

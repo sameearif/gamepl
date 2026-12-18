@@ -1,0 +1,60 @@
+{
+  "language_version": 1,
+  "game": "connect_four",
+  "name": "Squared-error move ensemble",
+  "method": "squared_error_ensemble",
+  "kind": "move_scores",
+  "rate": 0.5,
+  "trees": [
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.14661764091421886
+      },
+      "right": {
+        "score": 0.7055655296229802
+      }
+    },
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.06802602708077835
+      },
+      "right": {
+        "score": 0.7243161154079673
+      }
+    },
+    {
+      "feature": 7,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.03281743948675121
+      },
+      "right": {
+        "score": 0.11599552909978401
+      }
+    },
+    {
+      "feature": 2,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.05892603754623465
+      },
+      "right": {
+        "score": -0.1261622570078331
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.0012444135999325873
+      },
+      "right": {
+        "score": 0.26770202036501367
+      }
+    }
+  ]
+}

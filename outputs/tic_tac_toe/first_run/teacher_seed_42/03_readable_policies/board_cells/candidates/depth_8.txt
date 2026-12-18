@@ -1,0 +1,678 @@
+Board tree: cell values
+=======================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+Follow the conditions to a leaf, then choose the legal cell with the largest preference.
+If every legal preference is zero, choose the lowest-numbered legal cell.
+
+Tree 1
+    IF the center cell contains the rival's mark:
+        IF the bottom-left cell contains the rival's mark:
+            IF the top-right cell does not contain our mark:
+                IF the middle-left cell does not contain our mark:
+                    IF the top-left cell contains the rival's mark:
+                        IF the middle-right cell contains the rival's mark:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-right cell does not contain our mark:
+                                IF the middle-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the top-middle cell does not contain our mark:
+                            IF the bottom-middle cell does not contain our mark:
+                                IF the bottom-right cell does not contain our mark:
+                                    preferences = cell 1: 0.200000, cell 2: 0.400000, cell 3: 0.200000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.200000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.875000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.125000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF the bottom-middle cell does not contain our mark:
+                        IF the bottom-right cell does not contain our mark:
+                            IF the top-left cell does not contain our mark:
+                                IF the middle-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.111111, cell 2: 0.000000, cell 3: 0.333333, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.555556
+                            ELSE:
+                                IF the top-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-middle cell contains the rival's mark:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.500000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.500000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+            ELSE:
+                IF the top-left cell does not contain our mark:
+                    IF the top-left cell contains the rival's mark:
+                        IF the middle-right cell does not contain our mark:
+                            IF the middle-right cell contains the rival's mark:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.750000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.250000, cell 9: 0.000000
+                            ELSE:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.750000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.250000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                    ELSE:
+                        IF the bottom-right cell contains the rival's mark:
+                            IF the middle-left cell contains the rival's mark:
+                                IF the bottom-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the top-middle cell does not contain our mark:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.117647, cell 2: 0.058824, cell 3: 0.000000, cell 4: 0.294118, cell 5: 0.000000, cell 6: 0.352941, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.176471
+                                ELSE:
+                                    preferences = cell 1: 0.400000, cell 2: 0.200000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.300000, cell 9: 0.100000
+                            ELSE:
+                                IF the middle-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.333333, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.666667, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.900000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.100000
+                ELSE:
+                    IF the top-middle cell contains the rival's mark:
+                        IF the middle-left cell does not contain our mark:
+                            IF the middle-left cell contains the rival's mark:
+                                IF the middle-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                            ELSE:
+                                IF the bottom-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.400000, cell 5: 0.000000, cell 6: 0.200000, cell 7: 0.000000, cell 8: 0.200000, cell 9: 0.200000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-middle cell does not contain our mark:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                    ELSE:
+                        IF the middle-left cell contains the rival's mark:
+                            IF the bottom-middle cell contains the rival's mark:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 1.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.666667, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.333333, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 1.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+        ELSE:
+            IF the bottom-left cell does not contain our mark:
+                IF the top-right cell contains the rival's mark:
+                    IF the bottom-right cell contains the rival's mark:
+                        IF the middle-right cell does not contain our mark:
+                            IF the bottom-middle cell does not contain our mark:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.333333, cell 7: 0.666667, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.666667, cell 7: 0.333333, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the top-left cell does not contain our mark:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.666667, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.333333, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.333333, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.666667, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.250000, cell 3: 0.000000, cell 4: 0.250000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.500000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the top-left cell contains the rival's mark:
+                            IF the bottom-right cell does not contain our mark:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.500000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.250000, cell 8: 0.250000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.200000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.200000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.600000
+                            ELSE:
+                                IF the bottom-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.333333, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.666667, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the middle-left cell does not contain our mark:
+                                IF the top-left cell does not contain our mark:
+                                    preferences = cell 1: 0.047619, cell 2: 0.047619, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.857143, cell 8: 0.047619, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.064516, cell 3: 0.000000, cell 4: 0.129032, cell 5: 0.000000, cell 6: 0.064516, cell 7: 0.677419, cell 8: 0.032258, cell 9: 0.032258
+                            ELSE:
+                                IF the middle-right cell does not contain our mark:
+                                    preferences = cell 1: 0.032258, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.967742, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.400000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.400000, cell 8: 0.000000, cell 9: 0.200000
+                ELSE:
+                    IF the middle-right cell contains the rival's mark:
+                        IF the middle-left cell does not contain our mark:
+                            IF the bottom-middle cell does not contain our mark:
+                                IF the top-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.230769, cell 2: 0.153846, cell 3: 0.000000, cell 4: 0.307692, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.076923, cell 8: 0.230769, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.083333, cell 4: 0.750000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.166667, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.142857, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.857143, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the top-middle cell contains the rival's mark:
+                                IF the bottom-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.500000, cell 8: 0.500000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the top-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.181818, cell 3: 0.090909, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.272727, cell 8: 0.000000, cell 9: 0.454545
+                                ELSE:
+                                    preferences = cell 1: 0.526316, cell 2: 0.052632, cell 3: 0.157895, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.157895, cell 8: 0.052632, cell 9: 0.052632
+                    ELSE:
+                        IF the bottom-right cell contains the rival's mark:
+                            IF the top-left cell does not contain our mark:
+                                IF the top-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.285714, cell 2: 0.000000, cell 3: 0.428571, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.285714, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.840000, cell 2: 0.000000, cell 3: 0.040000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.040000, cell 7: 0.080000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.375000, cell 3: 0.041667, cell 4: 0.083333, cell 5: 0.000000, cell 6: 0.041667, cell 7: 0.291667, cell 8: 0.166667, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.714286, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.285714, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the middle-right cell does not contain our mark:
+                                IF the middle-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.032258, cell 2: 0.064516, cell 3: 0.193548, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.645161, cell 7: 0.032258, cell 8: 0.000000, cell 9: 0.032258
+                                ELSE:
+                                    preferences = cell 1: 0.021739, cell 2: 0.217391, cell 3: 0.086957, cell 4: 0.021739, cell 5: 0.000000, cell 6: 0.173913, cell 7: 0.108696, cell 8: 0.173913, cell 9: 0.195652
+                            ELSE:
+                                IF the top-right cell does not contain our mark:
+                                    preferences = cell 1: 0.025000, cell 2: 0.100000, cell 3: 0.600000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.050000, cell 8: 0.075000, cell 9: 0.150000
+                                ELSE:
+                                    preferences = cell 1: 0.071429, cell 2: 0.142857, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.071429, cell 9: 0.714286
+            ELSE:
+                IF the bottom-right cell contains the rival's mark:
+                    IF the top-left cell does not contain our mark:
+                        IF the middle-left cell contains the rival's mark:
+                            IF the bottom-middle cell does not contain our mark:
+                                IF the top-right cell does not contain our mark:
+                                    preferences = cell 1: 0.750000, cell 2: 0.000000, cell 3: 0.250000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the top-right cell does not contain our mark:
+                                IF the middle-right cell does not contain our mark:
+                                    preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.900000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.100000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.750000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.250000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.857143, cell 2: 0.142857, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the middle-left cell contains the rival's mark:
+                            IF the bottom-middle cell does not contain our mark:
+                                IF the bottom-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.666667, cell 3: 0.333333, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.100000, cell 3: 0.200000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.100000, cell 7: 0.000000, cell 8: 0.600000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.500000, cell 3: 0.500000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-middle cell contains the rival's mark:
+                                IF the top-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.500000, cell 3: 0.000000, cell 4: 0.500000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF the bottom-middle cell does not contain our mark:
+                        IF the bottom-middle cell contains the rival's mark:
+                            IF the middle-right cell contains the rival's mark:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.076923, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.923077, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.500000, cell 2: 0.300000, cell 3: 0.100000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.100000
+                            ELSE:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.088235, cell 2: 0.500000, cell 3: 0.117647, cell 4: 0.029412, cell 5: 0.000000, cell 6: 0.147059, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.117647
+                                ELSE:
+                                    preferences = cell 1: 0.120000, cell 2: 0.000000, cell 3: 0.120000, cell 4: 0.200000, cell 5: 0.000000, cell 6: 0.320000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.240000
+                        ELSE:
+                            IF the bottom-right cell does not contain our mark:
+                                IF the top-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.047619, cell 3: 0.047619, cell 4: 0.142857, cell 5: 0.000000, cell 6: 0.047619, cell 7: 0.000000, cell 8: 0.095238, cell 9: 0.619048
+                                ELSE:
+                                    preferences = cell 1: 0.029412, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.264706, cell 5: 0.000000, cell 6: 0.176471, cell 7: 0.000000, cell 8: 0.352941, cell 9: 0.176471
+                            ELSE:
+                                IF the top-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.111111, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.888889, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.176471, cell 7: 0.000000, cell 8: 0.823529, cell 9: 0.000000
+                    ELSE:
+                        IF the top-left cell contains the rival's mark:
+                            IF the top-middle cell does not contain our mark:
+                                IF the top-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.125000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.875000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                            ELSE:
+                                IF the top-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the middle-left cell contains the rival's mark:
+                                IF the top-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.250000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.750000
+                            ELSE:
+                                IF the top-left cell does not contain our mark:
+                                    preferences = cell 1: 0.333333, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.222222, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.444444
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+    ELSE:
+        IF the center cell does not contain our mark:
+            IF the top-left cell contains the rival's mark:
+                IF the bottom-right cell contains the rival's mark:
+                    IF the middle-right cell does not contain our mark:
+                        IF the top-right cell does not contain our mark:
+                            IF the top-middle cell does not contain our mark:
+                                IF the bottom-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.833333, cell 6: 0.166667, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.666667, cell 4: 0.000000, cell 5: 0.250000, cell 6: 0.083333, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.500000, cell 6: 0.500000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.050000, cell 4: 0.000000, cell 5: 0.900000, cell 6: 0.050000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-middle cell contains the rival's mark:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.333333, cell 6: 0.666667, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the top-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.857143, cell 6: 0.142857, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.040000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.960000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the middle-left cell does not contain our mark:
+                            IF the bottom-left cell does not contain our mark:
+                                IF the top-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.055556, cell 3: 0.055556, cell 4: 0.222222, cell 5: 0.388889, cell 6: 0.000000, cell 7: 0.277778, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the top-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.333333, cell 5: 0.666667, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF the top-right cell does not contain our mark:
+                        IF the top-middle cell contains the rival's mark:
+                            IF the bottom-middle cell contains the rival's mark:
+                                IF the middle-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.250000, cell 4: 0.000000, cell 5: 0.750000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.833333, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.055556, cell 8: 0.055556, cell 9: 0.055556
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.461538, cell 4: 0.000000, cell 5: 0.230769, cell 6: 0.076923, cell 7: 0.076923, cell 8: 0.153846, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-left cell contains the rival's mark:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.300000, cell 5: 0.650000, cell 6: 0.050000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.062500, cell 4: 0.000000, cell 5: 0.875000, cell 6: 0.062500, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.074627, cell 3: 0.059701, cell 4: 0.029851, cell 5: 0.388060, cell 6: 0.029851, cell 7: 0.373134, cell 8: 0.044776, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.206897, cell 3: 0.172414, cell 4: 0.000000, cell 5: 0.275862, cell 6: 0.017241, cell 7: 0.000000, cell 8: 0.206897, cell 9: 0.120690
+                    ELSE:
+                        IF the middle-right cell contains the rival's mark:
+                            IF the bottom-left cell does not contain our mark:
+                                IF the top-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.125000, cell 5: 0.125000, cell 6: 0.000000, cell 7: 0.750000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.173913, cell 5: 0.695652, cell 6: 0.000000, cell 7: 0.086957, cell 8: 0.000000, cell 9: 0.043478
+                            ELSE:
+                                IF the bottom-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.500000, cell 5: 0.500000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the middle-right cell does not contain our mark:
+                                IF the bottom-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.064516, cell 5: 0.032258, cell 6: 0.774194, cell 7: 0.064516, cell 8: 0.000000, cell 9: 0.064516
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.700000, cell 6: 0.100000, cell 7: 0.000000, cell 8: 0.100000, cell 9: 0.100000
+                            ELSE:
+                                IF the bottom-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.083333, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.083333, cell 8: 0.000000, cell 9: 0.833333
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.333333, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.333333, cell 9: 0.333333
+            ELSE:
+                IF the top-left cell does not contain our mark:
+                    IF the bottom-right cell does not contain our mark:
+                        IF the bottom-right cell contains the rival's mark:
+                            IF the top-right cell does not contain our mark:
+                                IF the bottom-left cell does not contain our mark:
+                                    preferences = cell 1: 0.032258, cell 2: 0.032258, cell 3: 0.112903, cell 4: 0.080645, cell 5: 0.645161, cell 6: 0.016129, cell 7: 0.048387, cell 8: 0.032258, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.204545, cell 2: 0.090909, cell 3: 0.204545, cell 4: 0.136364, cell 5: 0.204545, cell 6: 0.136364, cell 7: 0.000000, cell 8: 0.022727, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.500000, cell 2: 0.100000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.250000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.150000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.139535, cell 2: 0.069767, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.488372, cell 6: 0.000000, cell 7: 0.302326, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the middle-right cell does not contain our mark:
+                                IF the top-right cell does not contain our mark:
+                                    preferences = cell 1: 0.159574, cell 2: 0.000000, cell 3: 0.074468, cell 4: 0.031915, cell 5: 0.436170, cell 6: 0.031915, cell 7: 0.031915, cell 8: 0.031915, cell 9: 0.202128
+                                ELSE:
+                                    preferences = cell 1: 0.367347, cell 2: 0.020408, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.346939, cell 6: 0.061224, cell 7: 0.040816, cell 8: 0.040816, cell 9: 0.122449
+                            ELSE:
+                                IF the top-right cell does not contain our mark:
+                                    preferences = cell 1: 0.136364, cell 2: 0.000000, cell 3: 0.090909, cell 4: 0.068182, cell 5: 0.386364, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.068182, cell 9: 0.250000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.090909, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.909091
+                    ELSE:
+                        IF the bottom-left cell does not contain our mark:
+                            IF the middle-left cell contains the rival's mark:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.761905, cell 2: 0.000000, cell 3: 0.095238, cell 4: 0.000000, cell 5: 0.095238, cell 6: 0.047619, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.142857, cell 2: 0.000000, cell 3: 0.047619, cell 4: 0.000000, cell 5: 0.428571, cell 6: 0.142857, cell 7: 0.142857, cell 8: 0.095238, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-right cell does not contain our mark:
+                                    preferences = cell 1: 0.409836, cell 2: 0.016393, cell 3: 0.081967, cell 4: 0.016393, cell 5: 0.393443, cell 6: 0.032787, cell 7: 0.000000, cell 8: 0.049180, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.181818, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.818182, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-middle cell contains the rival's mark:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.272727, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.636364, cell 6: 0.090909, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                ELSE:
+                    IF the bottom-right cell does not contain our mark:
+                        IF the bottom-right cell contains the rival's mark:
+                            IF the bottom-left cell contains the rival's mark:
+                                IF the top-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.866667, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.133333, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.277778, cell 3: 0.166667, cell 4: 0.000000, cell 5: 0.305556, cell 6: 0.055556, cell 7: 0.000000, cell 8: 0.194444, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.095238, cell 3: 0.166667, cell 4: 0.000000, cell 5: 0.500000, cell 6: 0.166667, cell 7: 0.023810, cell 8: 0.047619, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.017241, cell 3: 0.137931, cell 4: 0.327586, cell 5: 0.137931, cell 6: 0.051724, cell 7: 0.310345, cell 8: 0.017241, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-middle cell contains the rival's mark:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.047619, cell 3: 0.095238, cell 4: 0.000000, cell 5: 0.047619, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.809524
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.090909, cell 3: 0.030303, cell 4: 0.181818, cell 5: 0.303030, cell 6: 0.000000, cell 7: 0.151515, cell 8: 0.000000, cell 9: 0.242424
+                            ELSE:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.025000, cell 3: 0.025000, cell 4: 0.000000, cell 5: 0.650000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.300000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.068182, cell 5: 0.318182, cell 6: 0.000000, cell 7: 0.045455, cell 8: 0.045455, cell 9: 0.522727
+                    ELSE:
+                        IF the top-middle cell contains the rival's mark:
+                            IF the top-right cell contains the rival's mark:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.125000, cell 5: 0.562500, cell 6: 0.062500, cell 7: 0.125000, cell 8: 0.125000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-right cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.037037, cell 4: 0.000000, cell 5: 0.888889, cell 6: 0.074074, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.666667, cell 4: 0.000000, cell 5: 0.333333, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the middle-left cell contains the rival's mark:
+                                IF the middle-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 1.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.272727, cell 3: 0.181818, cell 4: 0.000000, cell 5: 0.454545, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.090909, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.300000, cell 3: 0.100000, cell 4: 0.000000, cell 5: 0.600000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.200000, cell 3: 0.000000, cell 4: 0.600000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.200000, cell 8: 0.000000, cell 9: 0.000000
+        ELSE:
+            IF the top-left cell does not contain our mark:
+                IF the top-left cell contains the rival's mark:
+                    IF the bottom-left cell does not contain our mark:
+                        IF the bottom-left cell contains the rival's mark:
+                            IF the middle-left cell does not contain our mark:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.184211, cell 3: 0.000000, cell 4: 0.763158, cell 5: 0.000000, cell 6: 0.052632, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.555556, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.444444, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.304348, cell 3: 0.173913, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.347826, cell 9: 0.173913
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.062500, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.875000, cell 7: 0.000000, cell 8: 0.062500, cell 9: 0.000000
+                        ELSE:
+                            IF the top-right cell does not contain our mark:
+                                IF the middle-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.187500, cell 3: 0.093750, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.562500, cell 8: 0.125000, cell 9: 0.031250
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.192982, cell 3: 0.140351, cell 4: 0.192982, cell 5: 0.000000, cell 6: 0.210526, cell 7: 0.070175, cell 8: 0.157895, cell 9: 0.035088
+                            ELSE:
+                                IF the middle-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.040000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.920000, cell 8: 0.040000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.071429, cell 3: 0.000000, cell 4: 0.035714, cell 5: 0.000000, cell 6: 0.214286, cell 7: 0.642857, cell 8: 0.000000, cell 9: 0.035714
+                    ELSE:
+                        IF the top-right cell contains the rival's mark:
+                            IF the top-middle cell does not contain our mark:
+                                IF the middle-left cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.666667, cell 3: 0.000000, cell 4: 0.111111, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.166667, cell 9: 0.055556
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.200000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.400000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.400000
+                            ELSE:
+                                IF the bottom-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.200000, cell 5: 0.000000, cell 6: 0.400000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.400000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 1.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the middle-left cell contains the rival's mark:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.857143, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.142857, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.875000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.125000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.615385, cell 4: 0.230769, cell 5: 0.000000, cell 6: 0.153846, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF the bottom-right cell contains the rival's mark:
+                        IF the top-right cell contains the rival's mark:
+                            IF the middle-left cell does not contain our mark:
+                                IF the top-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.666667, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.333333, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.090909, cell 2: 0.272727, cell 3: 0.000000, cell 4: 0.181818, cell 5: 0.000000, cell 6: 0.272727, cell 7: 0.045455, cell 8: 0.136364, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-left cell does not contain our mark:
+                                IF the bottom-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.188679, cell 2: 0.094340, cell 3: 0.169811, cell 4: 0.075472, cell 5: 0.000000, cell 6: 0.113208, cell 7: 0.150943, cell 8: 0.207547, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.200000, cell 2: 0.000000, cell 3: 0.700000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.100000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the bottom-right cell does not contain our mark:
+                            IF the bottom-middle cell contains the rival's mark:
+                                IF the bottom-left cell does not contain our mark:
+                                    preferences = cell 1: 0.138889, cell 2: 0.000000, cell 3: 0.027778, cell 4: 0.083333, cell 5: 0.000000, cell 6: 0.138889, cell 7: 0.111111, cell 8: 0.000000, cell 9: 0.500000
+                                ELSE:
+                                    preferences = cell 1: 0.500000, cell 2: 0.000000, cell 3: 0.300000, cell 4: 0.100000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.100000
+                            ELSE:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.490566, cell 2: 0.094340, cell 3: 0.018868, cell 4: 0.037736, cell 5: 0.000000, cell 6: 0.113208, cell 7: 0.018868, cell 8: 0.056604, cell 9: 0.169811
+                                ELSE:
+                                    preferences = cell 1: 0.300000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.100000, cell 7: 0.000000, cell 8: 0.600000, cell 9: 0.000000
+                        ELSE:
+                            IF the top-right cell contains the rival's mark:
+                                IF the bottom-middle cell contains the rival's mark:
+                                    preferences = cell 1: 1.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.571429, cell 2: 0.107143, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.035714, cell 8: 0.285714, cell 9: 0.000000
+                            ELSE:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.642857, cell 2: 0.035714, cell 3: 0.142857, cell 4: 0.035714, cell 5: 0.000000, cell 6: 0.142857, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.187500, cell 2: 0.000000, cell 3: 0.437500, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.062500, cell 7: 0.125000, cell 8: 0.187500, cell 9: 0.000000
+            ELSE:
+                IF the bottom-right cell contains the rival's mark:
+                    IF the top-right cell contains the rival's mark:
+                        IF the middle-right cell does not contain our mark:
+                            IF the bottom-left cell does not contain our mark:
+                                IF the top-middle cell does not contain our mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.750000, cell 7: 0.000000, cell 8: 0.250000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the middle-left cell contains the rival's mark:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.333333, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.666667, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.142857, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.571429, cell 8: 0.285714, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the top-right cell does not contain our mark:
+                            IF the middle-left cell contains the rival's mark:
+                                IF the bottom-left cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.142857, cell 3: 0.571429, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.285714, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 1.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                IF the middle-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.600000, cell 4: 0.066667, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.266667, cell 8: 0.066667, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.666667, cell 5: 0.000000, cell 6: 0.333333, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-left cell contains the rival's mark:
+                                IF the top-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.200000, cell 5: 0.000000, cell 6: 0.400000, cell 7: 0.000000, cell 8: 0.400000, cell 9: 0.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.666667, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.333333, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    IF the middle-left cell contains the rival's mark:
+                        IF the top-right cell does not contain our mark:
+                            IF the middle-right cell contains the rival's mark:
+                                IF the top-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.200000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.800000
+                            ELSE:
+                                IF the top-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.090909, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.909091
+                        ELSE:
+                            IF the bottom-left cell contains the rival's mark:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                            ELSE:
+                                IF the middle-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.333333, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.666667
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                    ELSE:
+                        IF the middle-right cell does not contain our mark:
+                            IF the bottom-left cell contains the rival's mark:
+                                IF the bottom-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.071429, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.071429, cell 7: 0.000000, cell 8: 0.071429, cell 9: 0.785714
+                            ELSE:
+                                IF the top-right cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.090909, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.909091
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.666667, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.333333, cell 8: 0.000000, cell 9: 0.000000
+                        ELSE:
+                            IF the bottom-left cell contains the rival's mark:
+                                IF the bottom-middle cell contains the rival's mark:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 1.000000
+                                ELSE:
+                                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                            ELSE:
+                                preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000

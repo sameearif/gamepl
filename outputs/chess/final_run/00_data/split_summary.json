@@ -1,0 +1,10 @@
+{
+  "canonical_groups": 50015,
+  "states_per_split": {
+    "train": 35010,
+    "validation": 7502,
+    "test": 7503
+  },
+  "split_rule": "one D4 representative per legal group; 70/15/15 seeded group split",
+  "caveat": "Rollout transitions can cross state-split groups; this is not a whole-trajectory holdout."
+}

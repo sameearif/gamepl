@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gamepl"
+version = "0.2.0"
+description = "Readable programs extracted from neural game players"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pygame>=2.6,<3"]
+
+[project.optional-dependencies]
+research = ["torch>=2.2,<3", "numpy>=1.26,<3", "scikit-learn>=1.4,<2", "matplotlib>=3.8,<4"]
+dev = ["pytest>=8,<10", "chess>=1.11.2,<2"]
+
+[project.scripts]
+gamepl = "gamepl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,560 @@
+[
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 5,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      0,
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "board_tree",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      1
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "board_tree",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 2,
+    "optimal_steps": 11,
+    "actions": [
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "board_tree",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "move_tree",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 5,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      0,
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "move_tree",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "move_tree",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      1
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      1
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 4,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "board_tree",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "board_tree",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 2,
+    "optimal_steps": 11,
+    "actions": [
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "board_tree",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "move_tree",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 5,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      0,
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "move_tree",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "move_tree",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      1
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 4,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      1
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 4,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      3
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 4,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "board_tree",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      1
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "board_tree",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 2,
+    "optimal_steps": 11,
+    "actions": [
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "board_tree",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "move_tree",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "move_tree",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "move_tree",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 3,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "initial": "######\n#   ##\n#@ $.#\n#   $#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 2,
+    "optimal_steps": 13,
+    "actions": [
+      1,
+      1
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n# $$ #\n#  . #\n######",
+    "outcome": "loop",
+    "steps": 4,
+    "optimal_steps": 11,
+    "actions": [
+      2,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "initial": "######\n#   ##\n#  @.#\n#  $$#\n#  . #\n######",
+    "outcome": "deadlock",
+    "steps": 1,
+    "optimal_steps": 13,
+    "actions": [
+      2
+    ]
+  }
+]

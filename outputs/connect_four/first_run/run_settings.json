@@ -1,0 +1,63 @@
+{
+  "teacher_seeds": [
+    42,
+    7,
+    123
+  ],
+  "episodes": 50000,
+  "device": "mps",
+  "games": 200,
+  "search_depth": 2,
+  "collection_games": 1000,
+  "verification_plies": 4,
+  "collection_seed": 31415,
+  "split_seed": 2718,
+  "evaluation_seed": 2026,
+  "fresh_check_seed": 2027,
+  "hidden_units": 128,
+  "batch_size": 128,
+  "discount": 0.99,
+  "learning_rate": 0.001,
+  "replay_capacity": 50000,
+  "target_sync_updates": 250,
+  "updates_per_episode": 2,
+  "opponents": "50% random, 50% immediate-win/block tactical",
+  "methods": [
+    "board_cells",
+    "move_tactics",
+    "squared_error_ensemble",
+    "ranking_ensemble"
+  ],
+  "board_depths": [
+    4,
+    8,
+    12
+  ],
+  "move_depths": [
+    2,
+    3,
+    4,
+    6
+  ],
+  "ensemble_depths": [
+    1,
+    2,
+    3
+  ],
+  "ensemble_stages": [
+    5,
+    10,
+    20
+  ],
+  "boosting_rate": 0.5,
+  "source_sha256": "8342590fb4813546a7be271df8d28ee5a39267229cb3fdb26fb8482d062d5a8d",
+  "software": {
+    "Python": "3.11.15",
+    "Platform": "macOS-26.5.1-arm64-arm-64bit",
+    "pygame": "2.6.1",
+    "torch": "2.15.0",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}

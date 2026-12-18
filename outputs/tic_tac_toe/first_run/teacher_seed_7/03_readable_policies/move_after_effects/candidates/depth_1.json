@@ -1,0 +1,20 @@
+{
+  "language_version": 1,
+  "name": "Move-scoring tree: after-move threats",
+  "method": "move_after_effects",
+  "kind": "move_scoring_program",
+  "features": "move_after_effects",
+  "learning_rate": 1.0,
+  "trees": [
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.2161906975109187
+      },
+      "right": {
+        "score": 0.7544349995380106
+      }
+    }
+  ]
+}

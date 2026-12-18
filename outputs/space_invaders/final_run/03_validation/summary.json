@@ -1,0 +1,592 @@
+[
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9881235154394299,
+    "natural_teacher_agreement": 1.0,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9653238143804181,
+    "threat_probe_teacher_agreement": 1.0,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.33333333333334,
+      "mean_hits_taken": 0.3333333333333333,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 180.0,
+      "mean_ticks": 335.6666666666667,
+      "mean_hits_taken": 0.43333333333333335,
+      "outcomes": {
+        "cleared": 30
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "kinematic_tree",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.6389548693586699,
+    "natural_teacher_agreement": 0.6320929005014516,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.5930647628760837,
+    "threat_probe_teacher_agreement": 0.5833758286588475,
+    "normal": {
+      "episodes": 30,
+      "cleared": 28,
+      "clear_rate": 0.9333333333333333,
+      "mean_score": 115.33333333333333,
+      "mean_ticks": 380.93333333333334,
+      "mean_hits_taken": 0.43333333333333335,
+      "outcomes": {
+        "cleared": 28,
+        "timeout": 2
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 23,
+      "clear_rate": 0.7666666666666667,
+      "mean_score": 164.33333333333334,
+      "mean_ticks": 612.5,
+      "mean_hits_taken": 0.9666666666666667,
+      "outcomes": {
+        "cleared": 23,
+        "destroyed": 2,
+        "timeout": 5
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "trajectory_tree",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.996305093692267,
+    "natural_teacher_agreement": 0.9886513591976774,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9862315145334013,
+    "threat_probe_teacher_agreement": 0.9643039265680775,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.06666666666666,
+      "mean_hits_taken": 0.36666666666666664,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 332.1333333333333,
+      "mean_hits_taken": 0.5333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9968329374505146,
+    "natural_teacher_agreement": 0.9891792029559251,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9908210096889342,
+    "threat_probe_teacher_agreement": 0.9724630290668026,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.06666666666666,
+      "mean_hits_taken": 0.36666666666666664,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 330.53333333333336,
+      "mean_hits_taken": 0.4666666666666667,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9923462655054104,
+    "natural_teacher_agreement": 0.9878595935603062,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9546149923508415,
+    "threat_probe_teacher_agreement": 0.930137684854666,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.06666666666666,
+      "mean_hits_taken": 0.36666666666666664,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 328.3,
+      "mean_hits_taken": 0.7333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9878595935603062,
+    "natural_teacher_agreement": 1.0,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9581845996940337,
+    "threat_probe_teacher_agreement": 1.0,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.6,
+      "mean_hits_taken": 0.3333333333333333,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 335.53333333333336,
+      "mean_hits_taken": 0.5333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "kinematic_tree",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.6360517286883083,
+    "natural_teacher_agreement": 0.6331485880179467,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.5910249872514024,
+    "threat_probe_teacher_agreement": 0.5803161652218256,
+    "normal": {
+      "episodes": 30,
+      "cleared": 28,
+      "clear_rate": 0.9333333333333333,
+      "mean_score": 115.33333333333333,
+      "mean_ticks": 402.56666666666666,
+      "mean_hits_taken": 0.4666666666666667,
+      "outcomes": {
+        "cleared": 28,
+        "timeout": 2
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 22,
+      "clear_rate": 0.7333333333333333,
+      "mean_score": 158.66666666666666,
+      "mean_ticks": 694.5333333333333,
+      "mean_hits_taken": 0.7666666666666667,
+      "outcomes": {
+        "cleared": 22,
+        "destroyed": 1,
+        "timeout": 7
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "trajectory_tree",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9949854842966482,
+    "natural_teacher_agreement": 0.9897070467141726,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9821519632840388,
+    "threat_probe_teacher_agreement": 0.9622641509433962,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.06666666666666,
+      "mean_hits_taken": 0.3333333333333333,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 329.03333333333336,
+      "mean_hits_taken": 0.5,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9970968593296384,
+    "natural_teacher_agreement": 0.9886513591976774,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9872514023457419,
+    "threat_probe_teacher_agreement": 0.9622641509433962,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.06666666666666,
+      "mean_hits_taken": 0.3333333333333333,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 330.53333333333336,
+      "mean_hits_taken": 0.4666666666666667,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9941937186592769,
+    "natural_teacher_agreement": 0.9852203747690683,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9561448240693524,
+    "threat_probe_teacher_agreement": 0.9235084140744518,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.06666666666666,
+      "mean_hits_taken": 0.3333333333333333,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 328.8333333333333,
+      "mean_hits_taken": 0.7333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9841646872525732,
+    "natural_teacher_agreement": 1.0,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9627740948495666,
+    "threat_probe_teacher_agreement": 1.0,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.33333333333334,
+      "mean_hits_taken": 0.3333333333333333,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 332.96666666666664,
+      "mean_hits_taken": 0.5333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "kinematic_tree",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.6368434943256795,
+    "natural_teacher_agreement": 0.6336764317761943,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.5925548189699134,
+    "threat_probe_teacher_agreement": 0.5864354920958694,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 353.2,
+      "mean_hits_taken": 0.36666666666666664,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 180.0,
+      "mean_ticks": 475.03333333333336,
+      "mean_hits_taken": 0.8666666666666667,
+      "outcomes": {
+        "cleared": 30
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "trajectory_tree",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9862760622855635,
+    "natural_teacher_agreement": 0.9889152810768013,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9750127485976543,
+    "threat_probe_teacher_agreement": 0.9658337582865885,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.33333333333334,
+      "mean_hits_taken": 0.3333333333333333,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 331.3333333333333,
+      "mean_hits_taken": 0.4666666666666667,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9878595935603062,
+    "natural_teacher_agreement": 0.9881235154394299,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9836817950025497,
+    "threat_probe_teacher_agreement": 0.9622641509433962,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.6,
+      "mean_hits_taken": 0.3333333333333333,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 329.3333333333333,
+      "mean_hits_taken": 0.5666666666666667,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "natural_states": 3789,
+    "natural_reference_agreement": 0.9902348904724202,
+    "natural_teacher_agreement": 0.9873317498020586,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 0.9755226925038246,
+    "threat_probe_teacher_agreement": 0.9525752167261601,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.06666666666666,
+      "mean_hits_taken": 0.36666666666666664,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 330.3,
+      "mean_hits_taken": 0.6333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": "reference",
+    "policy": "predictive_reference",
+    "natural_states": 3789,
+    "natural_reference_agreement": 1.0,
+    "natural_teacher_agreement": 1.0,
+    "threat_probe_states": 1961,
+    "threat_probe_reference_agreement": 1.0,
+    "threat_probe_teacher_agreement": 1.0,
+    "normal": {
+      "episodes": 30,
+      "cleared": 30,
+      "clear_rate": 1.0,
+      "mean_score": 120.33333333333333,
+      "mean_ticks": 252.06666666666666,
+      "mean_hits_taken": 0.3333333333333333,
+      "outcomes": {
+        "cleared": 30
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 179.33333333333334,
+      "mean_ticks": 329.2,
+      "mean_hits_taken": 0.5333333333333333,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    }
+  },
+  {
+    "seed": "reference",
+    "policy": "reactive_reference",
+    "natural_states": 3789,
+    "threat_probe_states": 1961,
+    "normal": {
+      "episodes": 30,
+      "cleared": 29,
+      "clear_rate": 0.9666666666666667,
+      "mean_score": 119.33333333333333,
+      "mean_ticks": 539.1666666666666,
+      "mean_hits_taken": 0.8,
+      "outcomes": {
+        "cleared": 29,
+        "destroyed": 1
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 25,
+      "clear_rate": 0.8333333333333334,
+      "mean_score": 176.0,
+      "mean_ticks": 529.1666666666666,
+      "mean_hits_taken": 1.4333333333333333,
+      "outcomes": {
+        "cleared": 25,
+        "destroyed": 5
+      }
+    }
+  },
+  {
+    "seed": "reference",
+    "policy": "random_hold_fire",
+    "natural_states": 3789,
+    "threat_probe_states": 1961,
+    "normal": {
+      "episodes": 30,
+      "cleared": 28,
+      "clear_rate": 0.9333333333333333,
+      "mean_score": 119.66666666666667,
+      "mean_ticks": 548.7666666666667,
+      "mean_hits_taken": 1.1,
+      "outcomes": {
+        "cleared": 28,
+        "destroyed": 2
+      }
+    },
+    "stress": {
+      "episodes": 30,
+      "cleared": 22,
+      "clear_rate": 0.7333333333333333,
+      "mean_score": 175.33333333333334,
+      "mean_ticks": 502.6666666666667,
+      "mean_hits_taken": 1.6666666666666667,
+      "outcomes": {
+        "cleared": 22,
+        "destroyed": 8
+      }
+    }
+  }
+]

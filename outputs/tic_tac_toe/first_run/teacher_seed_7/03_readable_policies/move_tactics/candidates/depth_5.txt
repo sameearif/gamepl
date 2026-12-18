@@ -1,0 +1,76 @@
+Move-scoring tree: basic tactics
+================================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+For each legal move, evaluate every score tree below.
+Final move score = 1 x sum of tree scores.
+Choose the legal move with the largest final score.
+
+Tree 1
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF this move occupies an opponent fork cell is false:
+                IF this cell is an edge is false:
+                    IF this cell is the center is false:
+                        score = 0.194391
+                    ELSE:
+                        score = 0.265753
+                ELSE:
+                    IF this move creates a fork is false:
+                        score = 0.110945
+                    ELSE:
+                        score = 0.149882
+            ELSE:
+                IF this cell is the center is false:
+                    IF this cell is an edge is false:
+                        score = 0.071554
+                    ELSE:
+                        score = 0.049970
+                ELSE:
+                    IF this move creates a fork is false:
+                        score = 0.149449
+                    ELSE:
+                        score = 0.193642
+        ELSE:
+            IF this cell is an edge is false:
+                IF this move creates a fork is false:
+                    IF this cell is a corner is false:
+                        score = 0.481771
+                    ELSE:
+                        score = 0.527695
+                ELSE:
+                    IF this cell is the center is false:
+                        score = 0.411789
+                    ELSE:
+                        score = 0.587847
+            ELSE:
+                IF this move creates a fork is false:
+                    score = 0.426545
+                ELSE:
+                    score = 0.204733
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this move occupies an opponent fork cell is false:
+                IF this cell is a corner is false:
+                    score = 0.696023
+                ELSE:
+                    score = 0.691439
+            ELSE:
+                IF this cell is an edge is false:
+                    IF this cell is a corner is false:
+                        score = 0.558316
+                    ELSE:
+                        score = 0.556863
+                ELSE:
+                    score = 0.629630
+        ELSE:
+            IF this cell is the center is false:
+                IF this cell is an edge is false:
+                    score = 0.845270
+                ELSE:
+                    score = 0.833524
+            ELSE:
+                score = 0.917313

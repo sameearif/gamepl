@@ -1,0 +1,20 @@
+[
+  {
+    "policy": "exact_solver",
+    "cases": 120,
+    "solved": 120,
+    "deadlock": 0,
+    "loop": 0,
+    "timeout": 0,
+    "illegal": 0
+  },
+  {
+    "policy": "random_legal",
+    "cases": 120,
+    "solved": 19,
+    "deadlock": 101,
+    "loop": 0,
+    "timeout": 0,
+    "illegal": 0
+  }
+]

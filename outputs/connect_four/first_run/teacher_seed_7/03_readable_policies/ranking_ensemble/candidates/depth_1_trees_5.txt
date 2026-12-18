@@ -1,0 +1,31 @@
+Ranking move ensemble (comparison)
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 0.5 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Distance from center column <= 2.5:
+        score = 0.062368
+    ELSE:
+        score = -0.125340
+Tree 2
+    IF Distance from center column <= 2.5:
+        score = 0.057282
+    ELSE:
+        score = -0.115117
+Tree 3
+    IF Distance from center column <= 2.5:
+        score = 0.052755
+    ELSE:
+        score = -0.106019
+Tree 4
+    IF Distance from center column <= 2.5:
+        score = 0.048717
+    ELSE:
+        score = -0.097904
+Tree 5
+    IF Distance from center column <= 0.5:
+        score = 0.271778
+    ELSE:
+        score = -0.015894

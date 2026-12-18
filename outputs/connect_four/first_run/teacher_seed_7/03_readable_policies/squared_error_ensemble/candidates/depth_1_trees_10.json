@@ -1,0 +1,110 @@
+{
+  "language_version": 1,
+  "game": "connect_four",
+  "name": "Squared-error move ensemble",
+  "method": "squared_error_ensemble",
+  "kind": "move_scores",
+  "rate": 0.5,
+  "trees": [
+    {
+      "feature": 5,
+      "threshold": 2.5,
+      "left": {
+        "score": 0.227137153028335
+      },
+      "right": {
+        "score": 0.04887127181321603
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.3137570048811996
+      },
+      "right": {
+        "score": 0.07051352243596204
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 2.5,
+      "left": {
+        "score": 0.06824834317886048
+      },
+      "right": {
+        "score": -0.01082112531137589
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.12275433085114999
+      },
+      "right": {
+        "score": 0.015036723310934138
+      }
+    },
+    {
+      "feature": 7,
+      "threshold": 1.5,
+      "left": {
+        "score": 0.0016090265813725028
+      },
+      "right": {
+        "score": 0.049212106868585674
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 2.5,
+      "left": {
+        "score": 0.016659951380273416
+      },
+      "right": {
+        "score": -0.017689047164052694
+      }
+    },
+    {
+      "feature": 6,
+      "threshold": 3.5,
+      "left": {
+        "score": 0.02201809039032117
+      },
+      "right": {
+        "score": -0.008902850298826669
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.0015144493508944196
+      },
+      "right": {
+        "score": 0.07192587036381169
+      }
+    },
+    {
+      "feature": 8,
+      "threshold": 1.5,
+      "left": {
+        "score": -0.004157304020002164
+      },
+      "right": {
+        "score": 0.0317231848556508
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.04355809787359944
+      },
+      "right": {
+        "score": -0.0022002667063652287
+      }
+    }
+  ]
+}

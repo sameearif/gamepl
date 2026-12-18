@@ -1,0 +1,61 @@
+Ranking move ensemble (comparison)
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 0.5 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Occupies an opponent winning column <= 0.5:
+        IF Wins immediately <= 0.5:
+            score = -0.041180
+        ELSE:
+            score = 0.625214
+    ELSE:
+        IF Opponent winning columns after move <= 0.5:
+            score = 0.686715
+        ELSE:
+            score = 0.110007
+Tree 2
+    IF Occupies an opponent winning column <= 0.5:
+        IF Wins immediately <= 0.5:
+            score = -0.037971
+        ELSE:
+            score = 0.580060
+    ELSE:
+        IF Opponent winning columns after move <= 0.5:
+            score = 0.629401
+        ELSE:
+            score = 0.103986
+Tree 3
+    IF Occupies an opponent winning column <= 0.5:
+        IF Wins immediately <= 0.5:
+            score = -0.034586
+        ELSE:
+            score = 0.533374
+    ELSE:
+        IF Opponent winning columns after move <= 0.5:
+            score = 0.567797
+        ELSE:
+            score = 0.098691
+Tree 4
+    IF Distance from center column <= 1.5:
+        IF Opponent winning columns after move <= 0.5:
+            score = 0.181544
+        ELSE:
+            score = -0.102471
+    ELSE:
+        IF Wins immediately <= 0.5:
+            score = -0.075847
+        ELSE:
+            score = 0.445088
+Tree 5
+    IF Distance from center column <= 1.5:
+        IF Opponent winning columns after move <= 0.5:
+            score = 0.167813
+        ELSE:
+            score = -0.098226
+    ELSE:
+        IF Occupies an opponent winning column <= 0.5:
+            score = -0.073806
+        ELSE:
+            score = 0.337734

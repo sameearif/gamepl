@@ -1,0 +1,152 @@
+[
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "state_groups": 7502,
+    "teacher_mae_plies": 0.0,
+    "reference_mae_plies": 0.9651025533676147,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 42,
+    "policy": "board_value_tree",
+    "state_groups": 7502,
+    "teacher_mae_plies": 4.193401997408808,
+    "reference_mae_plies": 4.234658780560043,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 42,
+    "policy": "geometry_value_tree",
+    "state_groups": 7502,
+    "teacher_mae_plies": 1.1832810199165282,
+    "reference_mae_plies": 1.1674466736260476,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 42,
+    "policy": "squared_value_ensemble",
+    "state_groups": 7502,
+    "teacher_mae_plies": 2.7209729085610976,
+    "reference_mae_plies": 2.825333328300813,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 42,
+    "policy": "absolute_value_ensemble",
+    "state_groups": 7502,
+    "teacher_mae_plies": 3.1816206917334973,
+    "reference_mae_plies": 3.303587685882692,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "state_groups": 7502,
+    "teacher_mae_plies": 0.0,
+    "reference_mae_plies": 0.953256368637085,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 7,
+    "policy": "board_value_tree",
+    "state_groups": 7502,
+    "teacher_mae_plies": 4.144986730317296,
+    "reference_mae_plies": 4.220282866795388,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 7,
+    "policy": "geometry_value_tree",
+    "state_groups": 7502,
+    "teacher_mae_plies": 1.1497915922768507,
+    "reference_mae_plies": 1.1522598392227685,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 7,
+    "policy": "squared_value_ensemble",
+    "state_groups": 7502,
+    "teacher_mae_plies": 2.816663841759336,
+    "reference_mae_plies": 2.97073628997863,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 7,
+    "policy": "absolute_value_ensemble",
+    "state_groups": 7502,
+    "teacher_mae_plies": 3.156588161891919,
+    "reference_mae_plies": 3.3208970100350372,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "state_groups": 7502,
+    "teacher_mae_plies": 0.0,
+    "reference_mae_plies": 0.949039876461029,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 123,
+    "policy": "board_value_tree",
+    "state_groups": 7502,
+    "teacher_mae_plies": 4.190351999546665,
+    "reference_mae_plies": 4.2353055495931455,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 123,
+    "policy": "geometry_value_tree",
+    "state_groups": 7502,
+    "teacher_mae_plies": 1.1789001749804093,
+    "reference_mae_plies": 1.1643505660200733,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 123,
+    "policy": "squared_value_ensemble",
+    "state_groups": 7502,
+    "teacher_mae_plies": 2.8281309217699233,
+    "reference_mae_plies": 2.9245304445908804,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  },
+  {
+    "seed": 123,
+    "policy": "absolute_value_ensemble",
+    "state_groups": 7502,
+    "teacher_mae_plies": 3.181427402338211,
+    "reference_mae_plies": 3.292109335083539,
+    "mate_in_one_correct": 25,
+    "mate_in_one_cases": 25,
+    "tactical_note": "Exact terminal recognition is part of the common wrapper, not learned mate knowledge."
+  }
+]

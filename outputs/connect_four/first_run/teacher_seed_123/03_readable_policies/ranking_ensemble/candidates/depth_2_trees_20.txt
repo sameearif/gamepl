@@ -1,0 +1,226 @@
+Ranking move ensemble (comparison)
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 0.5 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Distance from center column <= 1.5:
+        IF Distance from center column <= 0.5:
+            score = 0.249769
+        ELSE:
+            score = 0.061653
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.003011
+        ELSE:
+            score = -0.091261
+Tree 2
+    IF Distance from center column <= 1.5:
+        IF Distance from center column <= 0.5:
+            score = 0.233110
+        ELSE:
+            score = 0.056704
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.003171
+        ELSE:
+            score = -0.084101
+Tree 3
+    IF Distance from center column <= 1.5:
+        IF Distance from center column <= 0.5:
+            score = 0.216298
+        ELSE:
+            score = 0.052255
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.003085
+        ELSE:
+            score = -0.077587
+Tree 4
+    IF Distance from center column <= 1.5:
+        IF Distance from center column <= 0.5:
+            score = 0.199592
+        ELSE:
+            score = 0.048259
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.002819
+        ELSE:
+            score = -0.071656
+Tree 5
+    IF Distance from center column <= 1.5:
+        IF Distance from center column <= 0.5:
+            score = 0.183235
+        ELSE:
+            score = 0.044669
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.002429
+        ELSE:
+            score = -0.066253
+Tree 6
+    IF Distance from center column <= 1.5:
+        IF Distance from center column <= 0.5:
+            score = 0.167438
+        ELSE:
+            score = 0.041435
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.001959
+        ELSE:
+            score = -0.061327
+Tree 7
+    IF Distance from center column <= 1.5:
+        IF Distance from center column <= 0.5:
+            score = 0.152370
+        ELSE:
+            score = 0.038515
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.001445
+        ELSE:
+            score = -0.056832
+Tree 8
+    IF Distance from center column <= 1.5:
+        IF Distance from center column <= 0.5:
+            score = 0.138157
+        ELSE:
+            score = 0.035866
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.000915
+        ELSE:
+            score = -0.052728
+Tree 9
+    IF Distance from center column <= 1.5:
+        IF Distance from center column <= 0.5:
+            score = 0.124883
+        ELSE:
+            score = 0.033452
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.000390
+        ELSE:
+            score = -0.048977
+Tree 10
+    IF Distance from center column <= 2.5:
+        IF Distance from center column <= 0.5:
+            score = 0.112591
+        ELSE:
+            score = 0.014551
+    ELSE:
+        IF Opponent open three-disc lines after move <= 1.5:
+            score = -0.056868
+        ELSE:
+            score = 0.013489
+Tree 11
+    IF Distance from center column <= 1.5:
+        IF Landing row (zero at top) <= 0.5:
+            score = -0.055267
+        ELSE:
+            score = 0.051094
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.000511
+        ELSE:
+            score = -0.042501
+Tree 12
+    IF Distance from center column <= 2.5:
+        IF Distance from center column <= 0.5:
+            score = 0.099530
+        ELSE:
+            score = 0.012546
+    ELSE:
+        IF Opponent open three-disc lines after move <= 1.5:
+            score = -0.050456
+        ELSE:
+            score = 0.016528
+Tree 13
+    IF Distance from center column <= 1.5:
+        IF Landing row (zero at top) <= 0.5:
+            score = -0.055460
+        ELSE:
+            score = 0.045385
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.000530
+        ELSE:
+            score = -0.037128
+Tree 14
+    IF Distance from center column <= 2.5:
+        IF Distance from center column <= 0.5:
+            score = 0.087985
+        ELSE:
+            score = 0.010905
+    ELSE:
+        IF Opponent open three-disc lines after move <= 1.5:
+            score = -0.045018
+        ELSE:
+            score = 0.018902
+Tree 15
+    IF Distance from center column <= 1.5:
+        IF Landing row (zero at top) <= 0.5:
+            score = -0.054886
+        ELSE:
+            score = 0.040356
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.000421
+        ELSE:
+            score = -0.032583
+Tree 16
+    IF Distance from center column <= 2.5:
+        IF Distance from center column <= 0.5:
+            score = 0.077815
+        ELSE:
+            score = 0.009546
+    ELSE:
+        IF Opponent open three-disc lines after move <= 1.5:
+            score = -0.040370
+        ELSE:
+            score = 0.020738
+Tree 17
+    IF Distance from center column <= 1.5:
+        IF Landing row (zero at top) <= 0.5:
+            score = -0.053737
+        ELSE:
+            score = 0.035922
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.000241
+        ELSE:
+            score = -0.028715
+Tree 18
+    IF Distance from center column <= 2.5:
+        IF Distance from center column <= 0.5:
+            score = 0.068877
+        ELSE:
+            score = 0.008409
+    ELSE:
+        IF Opponent open three-disc lines after move <= 1.5:
+            score = -0.036368
+        ELSE:
+            score = 0.022136
+Tree 19
+    IF Distance from center column <= 2.5:
+        IF Opponent winning columns after move <= 0.5:
+            score = 0.019354
+        ELSE:
+            score = -0.020689
+    ELSE:
+        IF Opponent open three-disc lines after move <= 1.5:
+            score = -0.034386
+        ELSE:
+            score = 0.021445
+Tree 20
+    IF Distance from center column <= 1.5:
+        IF Landing row (zero at top) <= 0.5:
+            score = -0.053187
+        ELSE:
+            score = 0.031225
+    ELSE:
+        IF Distance from center column <= 2.5:
+            score = -0.000573
+        ELSE:
+            score = -0.024043

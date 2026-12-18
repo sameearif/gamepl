@@ -1,0 +1,33 @@
+{
+  "language_version": 1,
+  "game": "sokoban",
+  "method": "move_tree",
+  "kind": "move_scores",
+  "rate": 1.0,
+  "trees": [
+    {
+      "feature": 9,
+      "threshold": 0.041666666977107525,
+      "left": {
+        "feature": 13,
+        "threshold": 0.5,
+        "left": {
+          "value": 0.5400882627049569
+        },
+        "right": {
+          "value": 0.1715647339158042
+        }
+      },
+      "right": {
+        "feature": 19,
+        "threshold": 0.06944444589316845,
+        "left": {
+          "value": 0.1042435424354308
+        },
+        "right": {
+          "value": 0.5135239567233346
+        }
+      }
+    }
+  ]
+}

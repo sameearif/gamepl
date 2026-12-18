@@ -1,0 +1,14 @@
+{
+  "decision_distribution": "synthetic, approximately class balanced; not rollout frequency",
+  "trajectory_features": "analytic reflection/intercept supplied to teachers and trajectory programs",
+  "incoming_filter": "only shots returned by the analytic reference, established before training",
+  "normal_initial_speed": [
+    0.6,
+    1.2
+  ],
+  "stress_initial_speed": [
+    1.25,
+    1.5
+  ],
+  "cross_split_identical_or_vertical_reflection_groups": 0
+}

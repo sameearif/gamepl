@@ -1,0 +1,63 @@
+squared_ensemble
+
+Each leaf returns preferences for up, stay, down. The first action breaks ties.
+Sum all tree preferences and multiply by 0.5; choose the largest.
+Features are normalized; trajectory reflection and clamped target are hand-designed, not learned.
+The trajectory helper supplies features only, with no reference-action or search override.
+Node counts exclude physics, feature code and summation.
+
+Tree 1
+  IF target minus paddle y <= -0.014836037531495094:
+    IF target minus paddle y <= -0.014994536992162466:
+      return [0.9996224990562477, 0.00037750094375235937, 0.0]
+    ELSE:
+      return [0.5517241379310345, 0.4482758620689655, 0.0]
+  ELSE:
+    IF target minus paddle y <= 0.01458071731030941:
+      return [0.0009705838435120203, 0.9967149469911901, 0.0023144691652978947]
+    ELSE:
+      return [0.0, 0.0034503450345034505, 0.9965496549654965]
+Tree 2
+  IF target minus paddle y <= -0.014651646371930838:
+    IF target minus paddle y <= -0.015107274986803532:
+      return [0.500037544605206, -3.754460508854732e-05, 0.0]
+    ELSE:
+      return [0.2889870722808502, 0.2115148607911423, -0.0005019330719923145]
+  ELSE:
+    IF target minus paddle y <= 0.01476336270570755:
+      return [-0.0002600455115603573, 0.49902047589473797, 0.0012395696169770368]
+    ELSE:
+      return [0.0, 0.0005308058253559626, 0.4994691941747464]
+Tree 3
+  IF target minus paddle y <= 0.015392650850117207:
+    IF target minus paddle y <= -0.014602723531424999:
+      return [0.24934223870335764, 0.0006610587126263879, -3.2974160904051707e-06]
+    ELSE:
+      return [-0.0003508626849073546, 0.24925352053406086, 0.001097342150694883]
+  ELSE:
+    IF own paddle y <= 0.87232545018196106:
+      return [0.0, -0.0016110399813186694, 0.2516110399811962]
+    ELSE:
+      return [0.0, 0.3313427579034036, -0.08134275790345476]
+Tree 4
+  IF target minus paddle y <= 0.013891188893467188:
+    IF target minus paddle y <= -0.01522588636726141:
+      return [0.12549885881758924, -0.0005005075256451815, 1.6487080452023304e-06]
+    ELSE:
+      return [0.00010772179680000925, 0.12674673175028553, -0.0018544535471063334]
+  ELSE:
+    IF own paddle y <= 0.87397217750549316:
+      return [-7.981349185128492e-07, 0.0008753233366850017, 0.12412547479821683]
+    ELSE:
+      return [-0.00017983782352215422, -0.8724944717099945, 0.997674309533515]
+Tree 5
+  IF target minus paddle y <= 0.015718230977654457:
+    IF target minus paddle y <= -0.014994536992162466:
+      return [0.06270467870976376, -0.00020864684957866804, 3.968139809763231e-06]
+    ELSE:
+      return [-8.915133283106436e-05, 0.06307119315017136, -0.000482041817351503]
+  ELSE:
+    IF target minus paddle y <= 0.016328413970768452:
+      return [3.990674592564237e-07, 0.01689580141090566, 0.04560379952165365]
+    ELSE:
+      return [3.990674592564945e-07, -0.001622717107612822, 0.06412231804017622]

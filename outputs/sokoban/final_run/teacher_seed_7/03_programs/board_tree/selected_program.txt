@@ -1,0 +1,1239 @@
+board_tree
+
+Only legal U,R,D,L actions are candidates; that order breaks ties.
+Board trees return four action preferences; score trees are summed for each candidate.
+Score multiplier: 1.0. Feature calculations are excluded from node counts.
+Features use normalized fractions; exact definitions are in features.py and docs/sokoban_features.md.
+
+Tree 1
+  IF cell 10 player <= 0.5:
+    IF cell 7 player <= 0.5:
+      IF cell 8 player <= 0.5:
+        IF cell 13 player <= 0.5:
+          IF cell 9 player <= 0.5:
+            IF cell 16 player <= 0.5:
+              IF cell 22 player <= 0.5:
+                IF cell 28 player <= 0.5:
+                  IF cell 15 player <= 0.5:
+                    IF cell 14 player <= 0.5:
+                      IF cell 27 player <= 0.5:
+                        IF cell 21 player <= 0.5:
+                          return [0.49141455437448894, 0.42273098937040066, 0.037203597710547834, 0.04865085854456255]
+                        ELSE:
+                          return [0.45661157024793386, 0.11776859504132231, 0.0743801652892562, 0.3512396694214876]
+                      ELSE:
+                        IF cell 21 box <= 0.5:
+                          return [0.7615571776155717, 0.051094890510948905, 0.0, 0.1873479318734793]
+                        ELSE:
+                          return [0.35135135135135137, 0.23783783783783785, 0.0, 0.41081081081081083]
+                    ELSE:
+                      IF cell 15 wall <= 0.5:
+                        IF cell 15 box <= 0.5:
+                          return [0.10921501706484642, 0.5597269624573379, 0.2696245733788396, 0.06143344709897611]
+                        ELSE:
+                          return [0.2777777777777778, 0.2777777777777778, 0.35802469135802467, 0.08641975308641975]
+                      ELSE:
+                        IF cell 20 box <= 0.5:
+                          return [0.0, 0.0, 0.9565217391304348, 0.043478260869565216]
+                        ELSE:
+                          return [0.35, 0.0, 0.15, 0.5]
+                  ELSE:
+                    IF cell 14 box <= 0.5:
+                      IF cell 22 box <= 0.5:
+                        IF cell 8 box <= 0.5:
+                          return [0.08368200836820083, 0.029288702928870293, 0.34309623430962344, 0.5439330543933054]
+                        ELSE:
+                          return [0.45161290322580644, 0.0, 0.1935483870967742, 0.3548387096774194]
+                      ELSE:
+                        IF cell 8 box <= 0.5:
+                          return [0.0, 0.5333333333333333, 0.23333333333333334, 0.23333333333333334]
+                        ELSE:
+                          return [1.0, 0.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 13 goal <= 0.5:
+                        IF cell 7 goal <= 0.5:
+                          return [0.27927927927927926, 0.12612612612612611, 0.5765765765765766, 0.018018018018018018]
+                        ELSE:
+                          return [0.3103448275862069, 0.10344827586206896, 0.1724137931034483, 0.41379310344827586]
+                      ELSE:
+                        IF cell 13 box <= 0.5:
+                          return [0.05555555555555555, 0.1111111111111111, 0.05555555555555555, 0.7777777777777778]
+                        ELSE:
+                          return [0.8, 0.0, 0.2, 0.0]
+                ELSE:
+                  IF cell 22 wall <= 0.5:
+                    IF cell 22 goal <= 0.5:
+                      IF cell 26 box <= 0.5:
+                        IF cell 27 box <= 0.5:
+                          return [0.780952380952381, 0.0, 0.0, 0.21904761904761905]
+                        ELSE:
+                          return [0.4576271186440678, 0.0, 0.0, 0.5423728813559322]
+                      ELSE:
+                        IF cell 7 goal <= 0.5:
+                          return [0.4838709677419355, 0.0, 0.0, 0.5161290322580645]
+                        ELSE:
+                          return [0.06666666666666667, 0.0, 0.0, 0.9333333333333333]
+                    ELSE:
+                      IF cell 22 box <= 0.5:
+                        IF cell 27 goal <= 0.5:
+                          return [0.27631578947368424, 0.0, 0.0, 0.7236842105263158]
+                        ELSE:
+                          return [0.7352941176470589, 0.0, 0.0, 0.2647058823529412]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 0.0, 0.0, 1.0]
+              ELSE:
+                IF cell 15 box <= 0.5:
+                  IF cell 21 box <= 0.5:
+                    IF cell 21 wall <= 0.5:
+                      IF cell 27 box <= 0.5:
+                        IF cell 20 box <= 0.5:
+                          return [0.2777777777777778, 0.0, 0.009259259259259259, 0.7129629629629629]
+                        ELSE:
+                          return [0.07142857142857142, 0.0, 0.01020408163265306, 0.9183673469387755]
+                      ELSE:
+                        IF cell 26 goal <= 0.5:
+                          return [0.06896551724137931, 0.0, 0.06896551724137931, 0.8620689655172413]
+                        ELSE:
+                          return [0.0, 0.0, 0.8235294117647058, 0.17647058823529413]
+                    ELSE:
+                      IF cell 16 box <= 0.5:
+                        IF cell 7 wall <= 0.5:
+                          return [1.0, 0.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.4, 0.0, 0.6, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 20 box <= 0.5:
+                      IF cell 26 goal <= 0.5:
+                        IF cell 20 goal <= 0.5:
+                          return [0.5773195876288659, 0.0, 0.12371134020618557, 0.29896907216494845]
+                        ELSE:
+                          return [0.1, 0.0, 0.0, 0.9]
+                      ELSE:
+                        IF cell 15 goal <= 0.5:
+                          return [0.05263157894736842, 0.0, 0.05263157894736842, 0.8947368421052632]
+                        ELSE:
+                          return [0.3333333333333333, 0.0, 0.3333333333333333, 0.3333333333333333]
+                    ELSE:
+                      IF cell 16 wall <= 0.5:
+                        IF cell 8 goal <= 0.5:
+                          return [0.7619047619047619, 0.0, 0.23809523809523808, 0.0]
+                        ELSE:
+                          return [0.25, 0.0, 0.75, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  IF cell 16 goal <= 0.5:
+                    IF cell 16 wall <= 0.5:
+                      IF cell 16 box <= 0.5:
+                        IF cell 27 box <= 0.5:
+                          return [0.7068965517241379, 0.0, 0.0, 0.29310344827586204]
+                        ELSE:
+                          return [0.6, 0.0, 0.4, 0.0]
+                      ELSE:
+                        IF cell 10 goal <= 0.5:
+                          return [0.0, 0.0, 0.1111111111111111, 0.8888888888888888]
+                        ELSE:
+                          return [1.0, 0.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    IF cell 21 box <= 0.5:
+                      return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [1.0, 0.0, 0.0, 0.0]
+            ELSE:
+              IF cell 15 wall <= 0.5:
+                IF cell 15 box <= 0.5:
+                  IF cell 21 box <= 0.5:
+                    IF cell 9 box <= 0.5:
+                      IF cell 14 wall <= 0.5:
+                        IF cell 22 box <= 0.5:
+                          return [0.04216867469879518, 0.0, 0.0963855421686747, 0.8614457831325302]
+                        ELSE:
+                          return [0.0, 0.0, 0.3870967741935484, 0.6129032258064516]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 9 goal <= 0.5:
+                          return [0.8125, 0.0, 0.0625, 0.125]
+                        ELSE:
+                          return [0.0, 0.0, 0.25, 0.75]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    IF cell 20 box <= 0.5:
+                      IF cell 22 goal <= 0.5:
+                        IF cell 22 wall <= 0.5:
+                          return [0.03488372093023256, 0.0, 0.6627906976744186, 0.3023255813953488]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                ELSE:
+                  IF cell 14 box <= 0.5:
+                    IF cell 22 goal <= 0.5:
+                      IF cell 16 goal <= 0.5:
+                        IF cell 15 goal <= 0.5:
+                          return [0.14942528735632185, 0.0, 0.16091954022988506, 0.6896551724137931]
+                        ELSE:
+                          return [0.45454545454545453, 0.0, 0.45454545454545453, 0.09090909090909091]
+                      ELSE:
+                        IF cell 9 goal <= 0.5:
+                          return [0.25, 0.0, 0.75, 0.0]
+                        ELSE:
+                          return [0.75, 0.0, 0.25, 0.0]
+                    ELSE:
+                      IF cell 27 goal <= 0.5:
+                        IF cell 21 box <= 0.5:
+                          return [0.75, 0.0, 0.0, 0.25]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                      ELSE:
+                        return [1.0, 0.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 10 goal <= 0.5:
+                      IF cell 9 wall <= 0.5:
+                        return [1.0, 0.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 9 wall <= 0.5:
+                  IF cell 22 box <= 0.5:
+                    IF cell 28 box <= 0.5:
+                      IF cell 20 box <= 0.5:
+                        IF cell 9 goal <= 0.5:
+                          return [0.7272727272727273, 0.0, 0.2727272727272727, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        IF cell 22 goal <= 0.5:
+                          return [0.6666666666666666, 0.0, 0.3333333333333333, 0.0]
+                        ELSE:
+                          return [0.14285714285714285, 0.0, 0.8571428571428571, 0.0]
+                    ELSE:
+                      return [1.0, 0.0, 0.0, 0.0]
+                  ELSE:
+                    return [1.0, 0.0, 0.0, 0.0]
+                ELSE:
+                  return [0.0, 0.0, 1.0, 0.0]
+          ELSE:
+            IF cell 16 box <= 0.5:
+              IF cell 14 box <= 0.5:
+                IF cell 15 box <= 0.5:
+                  IF cell 15 wall <= 0.5:
+                    IF cell 15 goal <= 0.5:
+                      IF cell 7 goal <= 0.5:
+                        IF cell 10 goal <= 0.5:
+                          return [0.0, 0.0, 0.9516129032258065, 0.04838709677419355]
+                        ELSE:
+                          return [0.0, 0.0, 0.75, 0.25]
+                      ELSE:
+                        IF cell 8 box <= 0.5:
+                          return [0.0, 0.0, 0.8, 0.2]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      IF cell 26 box <= 0.5:
+                        IF cell 20 box <= 0.5:
+                          return [0.0, 0.0, 0.45454545454545453, 0.5454545454545454]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 8 box <= 0.5:
+                      IF cell 22 box <= 0.5:
+                        return [0.0, 0.0, 0.0, 1.0]
+                      ELSE:
+                        IF cell 20 box <= 0.5:
+                          return [0.0, 1.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  IF cell 21 box <= 0.5:
+                    IF cell 20 goal <= 0.5:
+                      IF cell 14 wall <= 0.5:
+                        IF cell 22 goal <= 0.5:
+                          return [0.0, 0.14285714285714285, 0.21428571428571427, 0.6428571428571429]
+                        ELSE:
+                          return [0.0, 0.13636363636363635, 0.5, 0.36363636363636365]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 16 wall <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 15 goal <= 0.5:
+                          return [0.0, 1.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.3333333333333333, 0.0, 0.6666666666666666]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+              ELSE:
+                IF cell 15 box <= 0.5:
+                  IF cell 14 goal <= 0.5:
+                    IF cell 28 goal <= 0.5:
+                      IF cell 21 box <= 0.5:
+                        IF cell 15 goal <= 0.5:
+                          return [0.0, 0.016666666666666666, 0.38333333333333336, 0.6]
+                        ELSE:
+                          return [0.0, 0.0, 0.125, 0.875]
+                      ELSE:
+                        IF cell 8 goal <= 0.5:
+                          return [0.0, 0.0, 0.05, 0.95]
+                        ELSE:
+                          return [0.0, 0.0, 0.5, 0.5]
+                    ELSE:
+                      IF cell 8 box <= 0.5:
+                        IF cell 19 wall <= 0.5:
+                          return [0.0, 0.03225806451612903, 0.0, 0.967741935483871]
+                        ELSE:
+                          return [0.0, 0.0, 0.2, 0.8]
+                      ELSE:
+                        IF cell 9 goal <= 0.5:
+                          return [0.0, 0.0, 0.0, 1.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 15 wall <= 0.5:
+                      IF cell 13 box <= 0.5:
+                        IF cell 19 wall <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 0.75, 0.25]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                ELSE:
+                  IF cell 21 wall <= 0.5:
+                    IF cell 27 wall <= 0.5:
+                      IF cell 9 goal <= 0.5:
+                        IF cell 10 goal <= 0.5:
+                          return [0.0, 0.0, 0.8571428571428571, 0.14285714285714285]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                      ELSE:
+                        IF cell 16 wall <= 0.5:
+                          return [0.0, 0.0, 0.0, 1.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 0.0, 0.0, 1.0]
+            ELSE:
+              IF cell 16 goal <= 0.5:
+                IF cell 19 goal <= 0.5:
+                  IF cell 8 box <= 0.5:
+                    IF cell 27 box <= 0.5:
+                      IF cell 25 wall <= 0.5:
+                        IF cell 13 box <= 0.5:
+                          return [0.0, 0.8913043478260869, 0.06521739130434782, 0.043478260869565216]
+                        ELSE:
+                          return [0.0, 0.5, 0.0, 0.5]
+                      ELSE:
+                        IF cell 14 box <= 0.5:
+                          return [0.0, 0.3333333333333333, 0.6666666666666666, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 28 goal <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 8 goal <= 0.5:
+                      return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  IF cell 20 box <= 0.5:
+                    IF cell 19 box <= 0.5:
+                      return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 15 box <= 0.5:
+                  IF cell 14 box <= 0.5:
+                    return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 28 goal <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                ELSE:
+                  IF cell 9 goal <= 0.5:
+                    IF cell 25 wall <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 1.0, 0.0, 0.0]
+        ELSE:
+          IF cell 14 box <= 0.5:
+            IF cell 14 wall <= 0.5:
+              IF cell 20 box <= 0.5:
+                IF cell 8 box <= 0.5:
+                  IF cell 26 box <= 0.5:
+                    IF cell 15 wall <= 0.5:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 22 wall <= 0.5:
+                          return [0.011627906976744186, 0.9883720930232558, 0.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.8571428571428571, 0.14285714285714285, 0.0]
+                      ELSE:
+                        IF cell 19 box <= 0.5:
+                          return [0.0, 1.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 16 box <= 0.5:
+                        IF cell 14 goal <= 0.5:
+                          return [0.0, 0.42857142857142855, 0.5714285714285714, 0.0]
+                        ELSE:
+                          return [1.0, 0.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 16 box <= 0.5:
+                      IF cell 9 goal <= 0.5:
+                        IF cell 10 box <= 0.5:
+                          return [0.0, 0.8823529411764706, 0.11764705882352941, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        IF cell 9 box <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  IF cell 7 goal <= 0.5:
+                    IF cell 8 goal <= 0.5:
+                      IF cell 16 box <= 0.5:
+                        IF cell 28 box <= 0.5:
+                          return [1.0, 0.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 21 box <= 0.5:
+                        IF cell 16 box <= 0.5:
+                          return [0.0, 0.2, 0.8, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        IF cell 15 wall <= 0.5:
+                          return [0.0, 1.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.6666666666666666, 0.3333333333333333, 0.0, 0.0]
+                  ELSE:
+                    return [0.0, 1.0, 0.0, 0.0]
+              ELSE:
+                IF cell 26 box <= 0.5:
+                  IF cell 21 box <= 0.5:
+                    IF cell 19 goal <= 0.5:
+                      IF cell 19 wall <= 0.5:
+                        IF cell 15 box <= 0.5:
+                          return [0.05333333333333334, 0.6, 0.3466666666666667, 0.0]
+                        ELSE:
+                          return [0.0, 0.3181818181818182, 0.6818181818181818, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 14 goal <= 0.5:
+                      return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 19 wall <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  IF cell 26 goal <= 0.5:
+                    return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 28 goal <= 0.5:
+                      IF cell 7 goal <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 1.0, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.0, 1.0, 0.0]
+          ELSE:
+            IF cell 15 box <= 0.5:
+              IF cell 15 wall <= 0.5:
+                IF cell 20 goal <= 0.5:
+                  IF cell 13 goal <= 0.5:
+                    IF cell 7 goal <= 0.5:
+                      IF cell 8 goal <= 0.5:
+                        IF cell 14 goal <= 0.5:
+                          return [0.07142857142857142, 0.8857142857142857, 0.04285714285714286, 0.0]
+                        ELSE:
+                          return [0.6666666666666666, 0.2222222222222222, 0.1111111111111111, 0.0]
+                      ELSE:
+                        IF cell 8 box <= 0.5:
+                          return [0.0, 0.14285714285714285, 0.8571428571428571, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 26 goal <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return [0.0, 0.9, 0.1, 0.0]
+                        ELSE:
+                          return [0.0, 0.36363636363636365, 0.6363636363636364, 0.0]
+                      ELSE:
+                        IF cell 19 box <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 19 goal <= 0.5:
+                      IF cell 19 box <= 0.5:
+                        IF cell 20 wall <= 0.5:
+                          return [0.0, 0.1, 0.9, 0.0]
+                        ELSE:
+                          return [1.0, 0.0, 0.0, 0.0]
+                      ELSE:
+                        IF cell 26 goal <= 0.5:
+                          return [0.0, 1.0, 0.0, 0.0]
+                        ELSE:
+                          return [1.0, 0.0, 0.0, 0.0]
+                    ELSE:
+                      return [1.0, 0.0, 0.0, 0.0]
+                ELSE:
+                  IF cell 20 box <= 0.5:
+                    IF cell 25 goal <= 0.5:
+                      return [1.0, 0.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 21 box <= 0.5:
+                        IF cell 27 box <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [1.0, 0.0, 0.0, 0.0]
+                      ELSE:
+                        return [1.0, 0.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 25 wall <= 0.5:
+                      IF cell 19 wall <= 0.5:
+                        return [1.0, 0.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 7 wall <= 0.5:
+                  IF cell 16 box <= 0.5:
+                    IF cell 8 box <= 0.5:
+                      IF cell 22 goal <= 0.5:
+                        return [1.0, 0.0, 0.0, 0.0]
+                      ELSE:
+                        IF cell 26 wall <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [0.3333333333333333, 0.0, 0.6666666666666666, 0.0]
+                    ELSE:
+                      return [1.0, 0.0, 0.0, 0.0]
+                  ELSE:
+                    return [1.0, 0.0, 0.0, 0.0]
+                ELSE:
+                  return [0.0, 0.0, 1.0, 0.0]
+            ELSE:
+              IF cell 7 goal <= 0.5:
+                IF cell 7 wall <= 0.5:
+                  return [1.0, 0.0, 0.0, 0.0]
+                ELSE:
+                  return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 19 wall <= 0.5:
+                  return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  return [1.0, 0.0, 0.0, 0.0]
+      ELSE:
+        IF cell 14 goal <= 0.5:
+          IF cell 15 box <= 0.5:
+            IF cell 14 box <= 0.5:
+              IF cell 14 wall <= 0.5:
+                IF cell 16 box <= 0.5:
+                  IF cell 20 wall <= 0.5:
+                    IF cell 20 box <= 0.5:
+                      IF cell 19 box <= 0.5:
+                        IF cell 16 goal <= 0.5:
+                          return [0.0, 0.08433734939759036, 0.891566265060241, 0.024096385542168676]
+                        ELSE:
+                          return [0.0, 0.36363636363636365, 0.6363636363636364, 0.0]
+                      ELSE:
+                        IF cell 21 box <= 0.5:
+                          return [0.0, 0.14285714285714285, 0.8571428571428571, 0.0]
+                        ELSE:
+                          return [0.0, 0.6666666666666666, 0.3333333333333333, 0.0]
+                    ELSE:
+                      IF cell 9 box <= 0.5:
+                        IF cell 10 wall <= 0.5:
+                          return [0.0, 0.011111111111111112, 0.9888888888888889, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 0.8, 0.2]
+                      ELSE:
+                        IF cell 10 goal <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 9 box <= 0.5:
+                      return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  IF cell 20 box <= 0.5:
+                    IF cell 28 wall <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 21 goal <= 0.5:
+                          return [0.0, 0.9565217391304348, 0.043478260869565216, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        IF cell 9 box <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 7 goal <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 1.0, 0.0, 0.0]
+              ELSE:
+                return [0.0, 1.0, 0.0, 0.0]
+            ELSE:
+              IF cell 9 goal <= 0.5:
+                IF cell 20 box <= 0.5:
+                  IF cell 20 goal <= 0.5:
+                    IF cell 7 wall <= 0.5:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 13 box <= 0.5:
+                          return [0.0, 0.5774647887323944, 0.3380281690140845, 0.08450704225352113]
+                        ELSE:
+                          return [0.0, 0.125, 0.625, 0.25]
+                      ELSE:
+                        IF cell 10 box <= 0.5:
+                          return [0.0, 0.0, 0.14285714285714285, 0.8571428571428571]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 15 goal <= 0.5:
+                        IF cell 9 box <= 0.5:
+                          return [0.0, 0.058823529411764705, 0.9411764705882353, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        IF cell 21 box <= 0.5:
+                          return [0.0, 1.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 16 wall <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 21 box <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  IF cell 27 goal <= 0.5:
+                    IF cell 16 goal <= 0.5:
+                      IF cell 21 goal <= 0.5:
+                        IF cell 10 wall <= 0.5:
+                          return [0.0, 0.8235294117647058, 0.0, 0.17647058823529413]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 0.0, 0.0, 1.0]
+              ELSE:
+                IF cell 9 box <= 0.5:
+                  return [0.0, 0.0, 0.0, 1.0]
+                ELSE:
+                  IF cell 15 wall <= 0.5:
+                    IF cell 28 goal <= 0.5:
+                      return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    return [0.0, 0.0, 1.0, 0.0]
+          ELSE:
+            IF cell 9 wall <= 0.5:
+              IF cell 16 wall <= 0.5:
+                IF cell 14 box <= 0.5:
+                  IF cell 9 goal <= 0.5:
+                    IF cell 21 wall <= 0.5:
+                      IF cell 20 wall <= 0.5:
+                        IF cell 10 box <= 0.5:
+                          return [0.0, 0.7857142857142857, 0.20408163265306123, 0.01020408163265306]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        IF cell 16 box <= 0.5:
+                          return [0.0, 0.16666666666666666, 0.8333333333333334, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 27 box <= 0.5:
+                        IF cell 16 box <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 21 box <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 8 goal <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  IF cell 26 goal <= 0.5:
+                    IF cell 7 goal <= 0.5:
+                      IF cell 20 wall <= 0.5:
+                        IF cell 9 goal <= 0.5:
+                          return [0.0, 0.2222222222222222, 0.7777777777777778, 0.0]
+                        ELSE:
+                          return [0.0, 0.5, 0.0, 0.5]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 19 box <= 0.5:
+                  IF cell 13 box <= 0.5:
+                    IF cell 25 wall <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 20 box <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  return [0.0, 1.0, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.0, 1.0, 0.0]
+        ELSE:
+          IF cell 8 goal <= 0.5:
+            IF cell 13 box <= 0.5:
+              IF cell 13 wall <= 0.5:
+                IF cell 20 box <= 0.5:
+                  IF cell 28 goal <= 0.5:
+                    IF cell 14 box <= 0.5:
+                      return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 15 box <= 0.5:
+                        return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 27 box <= 0.5:
+                      return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 21 box <= 0.5:
+                        return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  IF cell 14 box <= 0.5:
+                    IF cell 15 box <= 0.5:
+                      IF cell 21 box <= 0.5:
+                        IF cell 16 box <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    return [0.0, 1.0, 0.0, 0.0]
+              ELSE:
+                return [0.0, 1.0, 0.0, 0.0]
+            ELSE:
+              IF cell 20 box <= 0.5:
+                IF cell 21 box <= 0.5:
+                  return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  return [0.0, 0.0, 0.0, 1.0]
+              ELSE:
+                return [0.0, 0.0, 0.0, 1.0]
+          ELSE:
+            IF cell 20 box <= 0.5:
+              return [0.0, 0.0, 0.0, 1.0]
+            ELSE:
+              return [0.0, 0.0, 1.0, 0.0]
+    ELSE:
+      IF cell 8 goal <= 0.5:
+        IF cell 15 box <= 0.5:
+          IF cell 9 box <= 0.5:
+            IF cell 13 goal <= 0.5:
+              IF cell 19 box <= 0.5:
+                IF cell 9 wall <= 0.5:
+                  IF cell 21 wall <= 0.5:
+                    IF cell 20 box <= 0.5:
+                      IF cell 19 wall <= 0.5:
+                        IF cell 14 box <= 0.5:
+                          return [0.0, 0.611764705882353, 0.38823529411764707, 0.0]
+                        ELSE:
+                          return [0.0, 0.7692307692307693, 0.23076923076923078, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      IF cell 14 box <= 0.5:
+                        IF cell 26 box <= 0.5:
+                          return [0.0, 0.7352941176470589, 0.2647058823529412, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        IF cell 25 goal <= 0.5:
+                          return [0.0, 0.05, 0.95, 0.0]
+                        ELSE:
+                          return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 27 box <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  IF cell 14 box <= 0.5:
+                    IF cell 20 box <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 21 box <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 1.0, 0.0, 0.0]
+                  ELSE:
+                    IF cell 20 box <= 0.5:
+                      IF cell 27 box <= 0.5:
+                        return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 14 box <= 0.5:
+                  return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  return [0.0, 1.0, 0.0, 0.0]
+            ELSE:
+              IF cell 14 box <= 0.5:
+                IF cell 13 box <= 0.5:
+                  IF cell 20 box <= 0.5:
+                    IF cell 27 box <= 0.5:
+                      IF cell 22 goal <= 0.5:
+                        return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        IF cell 16 box <= 0.5:
+                          return [0.0, 0.3333333333333333, 0.6666666666666666, 0.0]
+                        ELSE:
+                          return [0.0, 0.5, 0.5, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 26 box <= 0.5:
+                      return [0.0, 1.0, 0.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  return [0.0, 1.0, 0.0, 0.0]
+              ELSE:
+                return [0.0, 1.0, 0.0, 0.0]
+          ELSE:
+            IF cell 19 wall <= 0.5:
+              IF cell 28 wall <= 0.5:
+                return [0.0, 1.0, 0.0, 0.0]
+              ELSE:
+                IF cell 14 box <= 0.5:
+                  return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  IF cell 27 wall <= 0.5:
+                    return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    return [0.0, 1.0, 0.0, 0.0]
+            ELSE:
+              IF cell 14 box <= 0.5:
+                return [0.0, 1.0, 0.0, 0.0]
+              ELSE:
+                return [0.0, 0.0, 1.0, 0.0]
+        ELSE:
+          IF cell 9 wall <= 0.5:
+            IF cell 8 box <= 0.5:
+              IF cell 25 box <= 0.5:
+                IF cell 13 box <= 0.5:
+                  IF cell 19 box <= 0.5:
+                    IF cell 26 box <= 0.5:
+                      IF cell 28 box <= 0.5:
+                        IF cell 19 wall <= 0.5:
+                          return [0.0, 1.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.8666666666666667, 0.13333333333333333, 0.0]
+                      ELSE:
+                        IF cell 26 goal <= 0.5:
+                          return [0.0, 0.8, 0.2, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 21 wall <= 0.5:
+                        IF cell 26 goal <= 0.5:
+                          return [0.0, 1.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.5, 0.5, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 13 goal <= 0.5:
+                      IF cell 7 goal <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        IF cell 27 wall <= 0.5:
+                          return [0.0, 1.0, 0.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  IF cell 10 wall <= 0.5:
+                    IF cell 20 goal <= 0.5:
+                      IF cell 14 goal <= 0.5:
+                        return [0.0, 1.0, 0.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                return [0.0, 0.0, 1.0, 0.0]
+            ELSE:
+              IF cell 16 goal <= 0.5:
+                IF cell 22 goal <= 0.5:
+                  return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  return [0.0, 1.0, 0.0, 0.0]
+              ELSE:
+                return [0.0, 1.0, 0.0, 0.0]
+          ELSE:
+            IF cell 21 box <= 0.5:
+              IF cell 14 box <= 0.5:
+                return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                return [0.0, 1.0, 0.0, 0.0]
+            ELSE:
+              return [0.0, 1.0, 0.0, 0.0]
+      ELSE:
+        IF cell 19 wall <= 0.5:
+          IF cell 8 box <= 0.5:
+            IF cell 15 box <= 0.5:
+              return [0.0, 0.0, 1.0, 0.0]
+            ELSE:
+              IF cell 14 box <= 0.5:
+                return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 27 goal <= 0.5:
+                  return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  return [0.0, 1.0, 0.0, 0.0]
+          ELSE:
+            IF cell 14 box <= 0.5:
+              IF cell 22 goal <= 0.5:
+                return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 20 box <= 0.5:
+                  return [0.0, 1.0, 0.0, 0.0]
+                ELSE:
+                  return [0.0, 0.0, 1.0, 0.0]
+            ELSE:
+              return [0.0, 1.0, 0.0, 0.0]
+        ELSE:
+          IF cell 9 box <= 0.5:
+            IF cell 14 box <= 0.5:
+              return [0.0, 0.0, 1.0, 0.0]
+            ELSE:
+              return [0.0, 1.0, 0.0, 0.0]
+          ELSE:
+            return [0.0, 1.0, 0.0, 0.0]
+  ELSE:
+    IF cell 16 wall <= 0.5:
+      IF cell 27 goal <= 0.5:
+        IF cell 16 box <= 0.5:
+          IF cell 7 goal <= 0.5:
+            IF cell 22 wall <= 0.5:
+              IF cell 14 box <= 0.5:
+                IF cell 16 goal <= 0.5:
+                  IF cell 20 box <= 0.5:
+                    IF cell 25 goal <= 0.5:
+                      IF cell 28 box <= 0.5:
+                        IF cell 26 wall <= 0.5:
+                          return [0.0, 0.0, 0.863013698630137, 0.136986301369863]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                      ELSE:
+                        IF cell 20 goal <= 0.5:
+                          return [0.0, 0.0, 0.6666666666666666, 0.3333333333333333]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      IF cell 25 box <= 0.5:
+                        IF cell 15 box <= 0.5:
+                          return [0.0, 0.0, 0.7777777777777778, 0.2222222222222222]
+                        ELSE:
+                          return [0.0, 0.0, 0.3333333333333333, 0.6666666666666666]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    IF cell 21 box <= 0.5:
+                      IF cell 25 wall <= 0.5:
+                        IF cell 22 box <= 0.5:
+                          return [0.0, 0.0, 0.5609756097560976, 0.43902439024390244]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return [0.0, 0.0, 0.0, 1.0]
+                        ELSE:
+                          return [0.0, 0.0, 0.3333333333333333, 0.6666666666666666]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  IF cell 9 box <= 0.5:
+                    IF cell 27 box <= 0.5:
+                      IF cell 28 wall <= 0.5:
+                        IF cell 22 box <= 0.5:
+                          return [0.0, 0.0, 0.0, 1.0]
+                        ELSE:
+                          return [0.0, 0.0, 0.25, 0.75]
+                      ELSE:
+                        IF cell 8 box <= 0.5:
+                          return [0.0, 0.0, 0.0, 1.0]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 15 box <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 15 box <= 0.5:
+                  IF cell 20 box <= 0.5:
+                    IF cell 13 box <= 0.5:
+                      IF cell 16 goal <= 0.5:
+                        IF cell 22 goal <= 0.5:
+                          return [0.0, 0.0, 0.7575757575757576, 0.24242424242424243]
+                        ELSE:
+                          return [0.0, 0.0, 0.3333333333333333, 0.6666666666666666]
+                      ELSE:
+                        IF cell 9 box <= 0.5:
+                          return [0.0, 0.0, 0.1, 0.9]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    IF cell 15 wall <= 0.5:
+                      return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      IF cell 21 goal <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                ELSE:
+                  IF cell 9 goal <= 0.5:
+                    return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 0.0, 1.0, 0.0]
+            ELSE:
+              IF cell 15 box <= 0.5:
+                return [0.0, 0.0, 0.0, 1.0]
+              ELSE:
+                IF cell 20 box <= 0.5:
+                  IF cell 21 box <= 0.5:
+                    IF cell 27 box <= 0.5:
+                      return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  return [0.0, 0.0, 1.0, 0.0]
+          ELSE:
+            IF cell 27 box <= 0.5:
+              IF cell 22 box <= 0.5:
+                IF cell 19 wall <= 0.5:
+                  IF cell 27 wall <= 0.5:
+                    IF cell 13 box <= 0.5:
+                      IF cell 28 box <= 0.5:
+                        IF cell 26 box <= 0.5:
+                          return [0.0, 0.0, 0.022727272727272728, 0.9772727272727273]
+                        ELSE:
+                          return [0.0, 0.0, 0.15384615384615385, 0.8461538461538461]
+                      ELSE:
+                        IF cell 20 box <= 0.5:
+                          return [0.0, 0.0, 0.16666666666666666, 0.8333333333333334]
+                        ELSE:
+                          return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 21 box <= 0.5:
+                        IF cell 20 box <= 0.5:
+                          return [0.0, 0.0, 0.0, 1.0]
+                        ELSE:
+                          return [0.0, 0.0, 0.5, 0.5]
+                      ELSE:
+                        return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    IF cell 19 box <= 0.5:
+                      IF cell 13 box <= 0.5:
+                        IF cell 20 box <= 0.5:
+                          return [0.0, 0.0, 0.2727272727272727, 0.7272727272727273]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                      ELSE:
+                        IF cell 14 box <= 0.5:
+                          return [0.0, 0.0, 1.0, 0.0]
+                        ELSE:
+                          return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  IF cell 8 box <= 0.5:
+                    IF cell 14 box <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      IF cell 15 box <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 0.0, 0.0, 1.0]
+              ELSE:
+                IF cell 21 wall <= 0.5:
+                  IF cell 9 box <= 0.5:
+                    IF cell 15 box <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 0.0, 0.0, 1.0]
+                ELSE:
+                  return [0.0, 0.0, 0.0, 1.0]
+            ELSE:
+              IF cell 9 box <= 0.5:
+                IF cell 20 box <= 0.5:
+                  IF cell 15 box <= 0.5:
+                    IF cell 8 box <= 0.5:
+                      return [0.0, 0.0, 1.0, 0.0]
+                    ELSE:
+                      return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 0.0, 0.0, 1.0]
+                ELSE:
+                  return [0.0, 0.0, 0.0, 1.0]
+              ELSE:
+                return [0.0, 0.0, 0.0, 1.0]
+        ELSE:
+          IF cell 16 goal <= 0.5:
+            IF cell 27 wall <= 0.5:
+              return [0.0, 0.0, 1.0, 0.0]
+            ELSE:
+              return [0.0, 0.0, 0.0, 1.0]
+          ELSE:
+            IF cell 28 goal <= 0.5:
+              return [0.0, 0.0, 0.0, 1.0]
+            ELSE:
+              IF cell 14 box <= 0.5:
+                IF cell 15 box <= 0.5:
+                  return [0.0, 0.0, 0.0, 1.0]
+                ELSE:
+                  return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                return [0.0, 0.0, 1.0, 0.0]
+      ELSE:
+        IF cell 14 box <= 0.5:
+          IF cell 22 goal <= 0.5:
+            return [0.0, 0.0, 1.0, 0.0]
+          ELSE:
+            IF cell 20 box <= 0.5:
+              IF cell 26 box <= 0.5:
+                return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                IF cell 21 box <= 0.5:
+                  return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  IF cell 20 wall <= 0.5:
+                    return [0.0, 0.0, 1.0, 0.0]
+                  ELSE:
+                    return [0.0, 0.0, 0.0, 1.0]
+            ELSE:
+              IF cell 15 box <= 0.5:
+                IF cell 21 box <= 0.5:
+                  return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  return [0.0, 0.0, 0.0, 1.0]
+              ELSE:
+                return [0.0, 0.0, 0.0, 1.0]
+        ELSE:
+          IF cell 9 wall <= 0.5:
+            IF cell 16 box <= 0.5:
+              IF cell 20 wall <= 0.5:
+                IF cell 27 box <= 0.5:
+                  IF cell 22 box <= 0.5:
+                    IF cell 26 box <= 0.5:
+                      return [0.0, 0.0, 0.0, 1.0]
+                    ELSE:
+                      IF cell 22 goal <= 0.5:
+                        return [0.0, 0.0, 1.0, 0.0]
+                      ELSE:
+                        return [0.0, 0.0, 0.0, 1.0]
+                  ELSE:
+                    return [0.0, 0.0, 1.0, 0.0]
+                ELSE:
+                  return [0.0, 0.0, 1.0, 0.0]
+              ELSE:
+                return [0.0, 0.0, 0.0, 1.0]
+            ELSE:
+              return [0.0, 0.0, 1.0, 0.0]
+          ELSE:
+            return [0.0, 0.0, 1.0, 0.0]
+    ELSE:
+      return [0.0, 0.0, 0.0, 1.0]

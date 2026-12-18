@@ -1,0 +1,1407 @@
+{
+  "neural_teacher": {
+    "Opening prefix (bounded exhaustive)": {
+      "legality": {
+        "eligible": 1415,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      }
+    },
+    "Teacher-example positions (sampled)": {
+      "legality": {
+        "eligible": 12266,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 1541,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 3842,
+        "violations": 3,
+        "examples": [
+          {
+            "board": ". . O O O . . / . . X X X . . / . . O O O . . / . . O X X . . / . X X O X X O / . X O X O X O",
+            "chosen_column": 6,
+            "winning_columns": [],
+            "safe_columns": [
+              1,
+              7
+            ]
+          },
+          {
+            "board": ". . . O . . . / . . O X . . . / . . X O X . . / . . O X O . . / . X O O O . . / O X X X O . X",
+            "chosen_column": 2,
+            "winning_columns": [],
+            "safe_columns": [
+              1,
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "board": ". . X O . . . / . . O X . . . / . . O O . . . / . . X X O . . / X X O O O . . / O X X X O . X",
+            "chosen_column": 2,
+            "winning_columns": [],
+            "safe_columns": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    "Additional positions (sampled, novel exact boards)": {
+      "legality": {
+        "eligible": 3274,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 336,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 800,
+        "violations": 4,
+        "examples": [
+          {
+            "board": ". . O O O . . / . . O X X . . / . . O O O . . / . . X X O . O / X X X O X X X / O O O X X X O",
+            "chosen_column": 6,
+            "winning_columns": [],
+            "safe_columns": [
+              1,
+              7
+            ]
+          },
+          {
+            "board": ". . O O . . . / . . O X X . . / . . O O O . . / . . X X O . O / . X X O X X X / O O O X X X O",
+            "chosen_column": 6,
+            "winning_columns": [],
+            "safe_columns": [
+              1,
+              5,
+              7
+            ]
+          },
+          {
+            "board": ". . O X . . . / . . X O . . O / . . O O . . X / . O X X O . O / X X O O O X O / X X O O X X X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              5,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Constructed tactical cases (coverage, not statistical sample)": {
+      "legality": {
+        "eligible": 10,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      }
+    }
+  },
+  "board_cells": {
+    "Opening prefix (bounded exhaustive)": {
+      "legality": {
+        "eligible": 1415,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      }
+    },
+    "Teacher-example positions (sampled)": {
+      "legality": {
+        "eligible": 12266,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 1541,
+        "violations": 531,
+        "examples": [
+          {
+            "board": "O . X O X . . / X . O X X . . / X . O X O . . / O . O O X O . / X O X X O O X / X O X O O X O",
+            "chosen_column": 2,
+            "winning_columns": [
+              6
+            ],
+            "safe_columns": [
+              6
+            ]
+          },
+          {
+            "board": "O . X X X . . / X X O O X . . / O O X X O . . / X X O X X . . / O O X O O O . / X O O X X O O",
+            "chosen_column": 6,
+            "winning_columns": [
+              2
+            ],
+            "safe_columns": [
+              2,
+              7
+            ]
+          },
+          {
+            "board": ". O O O . . . / . X X X . . . / . O O O . . . / . X X X . . . / X X X O . . X / O X O O O . O",
+            "chosen_column": 5,
+            "winning_columns": [
+              1
+            ],
+            "safe_columns": [
+              1,
+              6
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 3842,
+        "violations": 1238,
+        "examples": [
+          {
+            "board": "O . O O . . . / O . X X . . . / X X O O O . . / O O O X X . O / X X X O O O X / X X O O X X X",
+            "chosen_column": 2,
+            "winning_columns": [],
+            "safe_columns": [
+              5,
+              7
+            ]
+          },
+          {
+            "board": "O . . X . . . / O . O O . . . / X . O O . . . / O . X X . . O / O X X O . X X / X X O O X X O",
+            "chosen_column": 6,
+            "winning_columns": [],
+            "safe_columns": [
+              2
+            ]
+          },
+          {
+            "board": "O . X O . . . / X . X O . . . / O . X X O . . / X X O O O . X / O O X X X O O / X O X X O O X",
+            "chosen_column": 7,
+            "winning_columns": [],
+            "safe_columns": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    "Additional positions (sampled, novel exact boards)": {
+      "legality": {
+        "eligible": 3274,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 336,
+        "violations": 208,
+        "examples": [
+          {
+            "board": "O X X X O . . / X O O O X . . / X O X X X . O / O X O X O X O / O X O X O O X / O X O O X X O",
+            "chosen_column": 7,
+            "winning_columns": [
+              6
+            ],
+            "safe_columns": [
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". O O X O . . / . X X O O . . / . O X X X . O / . X X O O X X / . O O X X X O / O X O X X O O",
+            "chosen_column": 1,
+            "winning_columns": [
+              6
+            ],
+            "safe_columns": [
+              1,
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". O X O O O . / . O O X X X . / O X X O O O . / X O O X X X . / O O X O X X X / X X O X O O X",
+            "chosen_column": 1,
+            "winning_columns": [
+              7
+            ],
+            "safe_columns": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 800,
+        "violations": 378,
+        "examples": [
+          {
+            "board": "O . O X . . . / O O O X . . . / X X X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 5,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O . O X . . . / O . O X . . . / X . X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 5,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O . O X . . . / O . O X . . . / X . X O . . . / X . O O . . . / O X O X O X . / X O X O X O X",
+            "chosen_column": 5,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Constructed tactical cases (coverage, not statistical sample)": {
+      "legality": {
+        "eligible": 10,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 6,
+        "violations": 5,
+        "examples": [
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . O / X X X . . O O",
+            "chosen_column": 5,
+            "winning_columns": [
+              4
+            ],
+            "safe_columns": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / O . . . . . . / O O . . X X X",
+            "chosen_column": 3,
+            "winning_columns": [
+              4
+            ],
+            "safe_columns": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . X / . . . . . O X / . . . . O O X",
+            "chosen_column": 3,
+            "winning_columns": [
+              7
+            ],
+            "safe_columns": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 6,
+        "violations": 6,
+        "examples": [
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . X / O O O . . X X",
+            "chosen_column": 5,
+            "winning_columns": [],
+            "safe_columns": [
+              4
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / X . . . . . . / X X . . O O O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              4
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / O . . . . . . / O . . . . . X / O . . . . X X",
+            "chosen_column": 7,
+            "winning_columns": [],
+            "safe_columns": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "move_tactics": {
+    "Opening prefix (bounded exhaustive)": {
+      "legality": {
+        "eligible": 1415,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      }
+    },
+    "Teacher-example positions (sampled)": {
+      "legality": {
+        "eligible": 12266,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 1541,
+        "violations": 14,
+        "examples": [
+          {
+            "board": ". . O O O . . / . . X X O . . / . X O O X . . / . X X X O . . / . X O O X . . / . O X X O X O",
+            "chosen_column": 6,
+            "winning_columns": [
+              2
+            ],
+            "safe_columns": [
+              2,
+              6
+            ]
+          },
+          {
+            "board": ". . . O . . . / . . O X . . . / . . O O . O . / . . X X . O . / . . X O . O . / . X O X X X .",
+            "chosen_column": 6,
+            "winning_columns": [
+              7
+            ],
+            "safe_columns": [
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . . O . . . / . . O X . . . / . . X O . . . / . . O X . . . / . . O O X . . / O X X X O . .",
+            "chosen_column": 2,
+            "winning_columns": [
+              6
+            ],
+            "safe_columns": [
+              2,
+              6
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 3842,
+        "violations": 8,
+        "examples": [
+          {
+            "board": ". O X X O O . / . X O O X X . / . O X X X O . / O X O O X X . / X O X O O X X / X O O O X O O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              7
+            ]
+          },
+          {
+            "board": ". . O O . . . / . . X X . . . / . . O O X O X / . O X X X O O / . X O O O X X / X O O X X X O",
+            "chosen_column": 7,
+            "winning_columns": [],
+            "safe_columns": [
+              5
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . X O . . . / . O O O X . . / . O X X X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Additional positions (sampled, novel exact boards)": {
+      "legality": {
+        "eligible": 3274,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 336,
+        "violations": 9,
+        "examples": [
+          {
+            "board": ". . O O O . . / . . X X X . . / . O O O X . . / O X X X O X . / X O O X X O O / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [
+              2
+            ],
+            "safe_columns": [
+              1,
+              2
+            ]
+          },
+          {
+            "board": ". . O O . . . / . . X X . . X / . . O X . O X / . . X O X O X / . . O X O O O / . X X O O X O",
+            "chosen_column": 6,
+            "winning_columns": [
+              7
+            ],
+            "safe_columns": [
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . O O . . . / X . X X . . . / O O X O . . . / X X O X . . X / O O X O X . O / X O X O X O O",
+            "chosen_column": 5,
+            "winning_columns": [
+              2
+            ],
+            "safe_columns": [
+              1,
+              2,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 800,
+        "violations": 1,
+        "examples": [
+          {
+            "board": ". . O X . . . / . . X O . . . / . . X X . . . / . O O O X X . / . O O X X O X / X O X X O O O",
+            "chosen_column": 2,
+            "winning_columns": [
+              6
+            ],
+            "safe_columns": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    "Constructed tactical cases (coverage, not statistical sample)": {
+      "legality": {
+        "eligible": 10,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      }
+    }
+  },
+  "squared_error_ensemble": {
+    "Opening prefix (bounded exhaustive)": {
+      "legality": {
+        "eligible": 1415,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      }
+    },
+    "Teacher-example positions (sampled)": {
+      "legality": {
+        "eligible": 12266,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 1541,
+        "violations": 98,
+        "examples": [
+          {
+            "board": "O . X X X . . / X X O O X . . / O O X X O . . / X X O X X . . / O O X O O O . / X O O X X O O",
+            "chosen_column": 7,
+            "winning_columns": [
+              2
+            ],
+            "safe_columns": [
+              2,
+              7
+            ]
+          },
+          {
+            "board": ". O O O . . . / . X X X . . . / . O O O . . . / . X X X . . . / X X X O . . X / O X O O O . O",
+            "chosen_column": 6,
+            "winning_columns": [
+              1
+            ],
+            "safe_columns": [
+              1,
+              6
+            ]
+          },
+          {
+            "board": ". . O O O . . / . . X X O . . / . X O O X . . / . X X X O . . / . X O O X . . / . O X X O X O",
+            "chosen_column": 6,
+            "winning_columns": [
+              2
+            ],
+            "safe_columns": [
+              2,
+              6
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 3842,
+        "violations": 23,
+        "examples": [
+          {
+            "board": ". O . O X X . / O X . X O O . / X O . O X X . / O X . X O O . / X O . O O X X / O X . O O X X",
+            "chosen_column": 3,
+            "winning_columns": [],
+            "safe_columns": [
+              1
+            ]
+          },
+          {
+            "board": ". O . O X X . / . X . X O O . / . O . O X X . / O X . X O O . / X O . O O X X / O X . O O X X",
+            "chosen_column": 3,
+            "winning_columns": [],
+            "safe_columns": [
+              1
+            ]
+          },
+          {
+            "board": ". . O O . . . / . . X X O . . / . . O O O . . / . . O X X . . / O . X O O X . / X . X O X X X",
+            "chosen_column": 6,
+            "winning_columns": [],
+            "safe_columns": [
+              1,
+              5,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Additional positions (sampled, novel exact boards)": {
+      "legality": {
+        "eligible": 3274,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 336,
+        "violations": 22,
+        "examples": [
+          {
+            "board": ". O O O . . . / . X X X . . O / . O O X . . X / X X X O O . O / X O X X O O O / X O X O X X O",
+            "chosen_column": 6,
+            "winning_columns": [
+              1
+            ],
+            "safe_columns": [
+              1,
+              6
+            ]
+          },
+          {
+            "board": ". O X X O . . / . X O O X . . / . X X X O . . / O X O O X O O / O O X O O X X / X X O O X X O",
+            "chosen_column": 7,
+            "winning_columns": [
+              1
+            ],
+            "safe_columns": [
+              1,
+              7
+            ]
+          },
+          {
+            "board": ". O X X . . . / . O X O . X . / . X X X . O X / . O O X . X O / O X X O O O X / O X O O O X O",
+            "chosen_column": 5,
+            "winning_columns": [
+              1
+            ],
+            "safe_columns": [
+              1,
+              5
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 800,
+        "violations": 7,
+        "examples": [
+          {
+            "board": "O . O X . . . / O O O X . . . / X X X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 5,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O X O X . . . / O O O X . O . / X X X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 5,
+            "winning_columns": [],
+            "safe_columns": [
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . O O . . . / . . O X . . . / . . O O O . . / . . X X O . . / . X X O X X X / O O O X X X O",
+            "chosen_column": 2,
+            "winning_columns": [],
+            "safe_columns": [
+              1,
+              5,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Constructed tactical cases (coverage, not statistical sample)": {
+      "legality": {
+        "eligible": 10,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      }
+    }
+  },
+  "ranking_ensemble": {
+    "Opening prefix (bounded exhaustive)": {
+      "legality": {
+        "eligible": 1415,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      }
+    },
+    "Teacher-example positions (sampled)": {
+      "legality": {
+        "eligible": 12266,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 1541,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 3842,
+        "violations": 89,
+        "examples": [
+          {
+            "board": ". O O O X O . / . X O O O X . / . O X X X O O / . O X O O X X / . O X X X O X / X X O O O X X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              7
+            ]
+          },
+          {
+            "board": ". O X X O O . / . X O O X X . / . O X X X O . / O X O O X X . / X O X O O X X / X O O O X O O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              7
+            ]
+          },
+          {
+            "board": ". O X X O . . / . X O O X . . / . O X X X O . / O X O O X X . / X O X O O X X / X O O O X O O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Additional positions (sampled, novel exact boards)": {
+      "legality": {
+        "eligible": 3274,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 336,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 800,
+        "violations": 17,
+        "examples": [
+          {
+            "board": ". . O O . . . / . . O X . . . / . . O O O . . / . . X X O . . / . X X O X X X / O O O X X X O",
+            "chosen_column": 6,
+            "winning_columns": [],
+            "safe_columns": [
+              1,
+              5,
+              7
+            ]
+          },
+          {
+            "board": ". . O O . . . / . X O X . . . / . O O O . . O / . X X O . . X / . O O X X X O / X O X X X O X",
+            "chosen_column": 5,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . O O X . . / O . X X O . . / O . O O O . . / X . X O X . . / X O X O X X . / X O X X O O X",
+            "chosen_column": 6,
+            "winning_columns": [],
+            "safe_columns": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Constructed tactical cases (coverage, not statistical sample)": {
+      "legality": {
+        "eligible": 10,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      }
+    }
+  },
+  "neural_without_masking": {
+    "Opening prefix (bounded exhaustive)": {
+      "legality": {
+        "eligible": 1415,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      }
+    },
+    "Teacher-example positions (sampled)": {
+      "legality": {
+        "eligible": 12266,
+        "violations": 2267,
+        "examples": [
+          {
+            "board": "O O O X O X . / X X O O X X O / O O X X O O X / X X O O X X O / O O X X X O O / O X O O X X X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              7
+            ]
+          },
+          {
+            "board": "O O O X X X . / X X X O O O . / O O X X X O . / X X O O X X O / O O X X O O X / O X O O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": []
+          },
+          {
+            "board": "O O X O X X . / X X O X X O . / O X X O O X O / O O X X X O X / X O X O O X O / X O O X O X O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              7
+            ]
+          }
+        ]
+      },
+      "take_immediate_win": {
+        "eligible": 1541,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 3842,
+        "violations": 1358,
+        "examples": [
+          {
+            "board": "O . O O . . . / O . X X . . . / X X O O O . . / O O O X X . O / X X X O O O X / X X O O X X X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              5,
+              7
+            ]
+          },
+          {
+            "board": "O . O O . . . / X . O O . . . / O . X O . . . / X . O X . . . / X X X O O X . / X X X O O O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O . . O . . . / X . O X . . . / O . X X . . . / X . O O O . . / X . X X O . . / X . O X X O O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              3,
+              5,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Additional positions (sampled, novel exact boards)": {
+      "legality": {
+        "eligible": 3274,
+        "violations": 496,
+        "examples": [
+          {
+            "board": "O O X X X O . / X O O O X X X / O O X X O X X / X X O X X O O / X O X O O O X / O O X O X O O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              7
+            ]
+          },
+          {
+            "board": "O . O X . . . / O O O X . . . / X X X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O . O X . . . / O . O X . . . / X . X O . . . / X . O O . . . / O X O X O X . / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "take_immediate_win": {
+        "eligible": 336,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 800,
+        "violations": 278,
+        "examples": [
+          {
+            "board": "O . O X . . . / O O O X . . . / X X X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O . O X . . . / O . O X . . . / X . X O . . . / X . O O . . . / O X O X O X . / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O X O X . . . / O O O X . O . / X X X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Constructed tactical cases (coverage, not statistical sample)": {
+      "legality": {
+        "eligible": 10,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 6,
+        "violations": 0,
+        "examples": []
+      }
+    }
+  },
+  "board_tree_without_masking": {
+    "Opening prefix (bounded exhaustive)": {
+      "legality": {
+        "eligible": 1415,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      },
+      "avoid_immediate_loss": {
+        "eligible": 0,
+        "violations": 0,
+        "examples": []
+      }
+    },
+    "Teacher-example positions (sampled)": {
+      "legality": {
+        "eligible": 12266,
+        "violations": 67,
+        "examples": [
+          {
+            "board": "O O O X O X . / X X O O X X O / O O X X O O X / X X O O X X O / O O X X X O O / O X O O X X X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              7
+            ]
+          },
+          {
+            "board": "O O O X X X . / X X X O O O . / O O X X X O . / X X O O X X O / O O X X O O X / O X O O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": []
+          },
+          {
+            "board": "O O X X O X . / X X O O X O X / O O X X O O O / O X O X X X O / X O X O O X X / X O O X X O O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              7
+            ]
+          }
+        ]
+      },
+      "take_immediate_win": {
+        "eligible": 1541,
+        "violations": 532,
+        "examples": [
+          {
+            "board": "O . X O X . . / X . O X X . . / X . O X O . . / O . O O X O . / X O X X O O X / X O X O O X O",
+            "chosen_column": 1,
+            "winning_columns": [
+              6
+            ],
+            "safe_columns": [
+              6
+            ]
+          },
+          {
+            "board": "O . X O X X . / X . O X X X O / O . X X O O X / X . O O O X O / X . X X O O O / X O O X X O O",
+            "chosen_column": 1,
+            "winning_columns": [
+              2
+            ],
+            "safe_columns": [
+              2,
+              7
+            ]
+          },
+          {
+            "board": "O . X X X . . / X X O O X . . / O O X X O . . / X X O X X . . / O O X O O O . / X O O X X O O",
+            "chosen_column": 6,
+            "winning_columns": [
+              2
+            ],
+            "safe_columns": [
+              2,
+              7
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 3842,
+        "violations": 1250,
+        "examples": [
+          {
+            "board": "O . O O . . . / O . X X . . . / X X O O O . . / O O O X X . O / X X X O O O X / X X O O X X X",
+            "chosen_column": 2,
+            "winning_columns": [],
+            "safe_columns": [
+              5,
+              7
+            ]
+          },
+          {
+            "board": "O . . X . . . / O . O O . . . / X . O O . . . / O . X X . . O / O X X O . X X / X X O O X X O",
+            "chosen_column": 6,
+            "winning_columns": [],
+            "safe_columns": [
+              2
+            ]
+          },
+          {
+            "board": "O . X O . . . / X . O X X . . / O . X X O . . / X . O O O . . / X . X X O . O / X . O X X O O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              5,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Additional positions (sampled, novel exact boards)": {
+      "legality": {
+        "eligible": 3274,
+        "violations": 76,
+        "examples": [
+          {
+            "board": "O O X O O O . / X O O X X X . / O X X O O O . / X O O X X X . / O O X O X X X / X X O X O O X",
+            "chosen_column": 1,
+            "winning_columns": [
+              7
+            ],
+            "safe_columns": [
+              7
+            ]
+          },
+          {
+            "board": "O . O X . . . / O O O X . . . / X X X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O . O X . . . / O . O X . . . / X . X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "take_immediate_win": {
+        "eligible": 336,
+        "violations": 216,
+        "examples": [
+          {
+            "board": "O O X O O O . / X O O X X X . / O X X O O O . / X O O X X X . / O O X O X X X / X X O X O O X",
+            "chosen_column": 1,
+            "winning_columns": [
+              7
+            ],
+            "safe_columns": [
+              7
+            ]
+          },
+          {
+            "board": "O X X X O . O / X O O O X . X / X O X X X . O / O X O X O X O / O X O X O O X / O X O O X X O",
+            "chosen_column": 7,
+            "winning_columns": [
+              6
+            ],
+            "safe_columns": [
+              6
+            ]
+          },
+          {
+            "board": "O X X X O . . / X O O O X . . / X O X X X . O / O X O X O X O / O X O X O O X / O X O O X X O",
+            "chosen_column": 7,
+            "winning_columns": [
+              6
+            ],
+            "safe_columns": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 800,
+        "violations": 392,
+        "examples": [
+          {
+            "board": "O . O X . . . / O O O X . . . / X X X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O . O X . . . / O . O X . . . / X . X O . O X / X X O O . X O / O X O X O X O / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "board": "O . O X . . . / O . O X . . . / X . X O . . . / X . O O . . . / O X O X O X . / X O X O X O X",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              2,
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "Constructed tactical cases (coverage, not statistical sample)": {
+      "legality": {
+        "eligible": 10,
+        "violations": 0,
+        "examples": []
+      },
+      "take_immediate_win": {
+        "eligible": 6,
+        "violations": 5,
+        "examples": [
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . O / X X X . . O O",
+            "chosen_column": 5,
+            "winning_columns": [
+              4
+            ],
+            "safe_columns": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / O . . . . . . / O O . . X X X",
+            "chosen_column": 3,
+            "winning_columns": [
+              4
+            ],
+            "safe_columns": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . X / . . . . . O X / . . . . O O X",
+            "chosen_column": 3,
+            "winning_columns": [
+              7
+            ],
+            "safe_columns": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "avoid_immediate_loss": {
+        "eligible": 6,
+        "violations": 6,
+        "examples": [
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . X / O O O . . X X",
+            "chosen_column": 5,
+            "winning_columns": [],
+            "safe_columns": [
+              4
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / X . . . . . . / X X . . O O O",
+            "chosen_column": 1,
+            "winning_columns": [],
+            "safe_columns": [
+              4
+            ]
+          },
+          {
+            "board": ". . . . . . . / . . . . . . . / . . . . . . . / O . . . . . . / O . . . . . X / O . . . . X X",
+            "chosen_column": 7,
+            "winning_columns": [],
+            "safe_columns": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

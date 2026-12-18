@@ -1,0 +1,14 @@
+{
+  "passed": false,
+  "device": "mps",
+  "bounded_values": true,
+  "algorithm": "Double DQN",
+  "winning_board_errors": 0,
+  "blocking_board_errors": 3,
+  "terminal_mean_absolute_error": 0.002300357191186202,
+  "terminal_transitions": 95,
+  "training_boards": 24,
+  "transitions": 130,
+  "steps": 2000,
+  "scope": "Memorization/plumbing check on a tiny training set, not a generalization or teacher-quality result."
+}

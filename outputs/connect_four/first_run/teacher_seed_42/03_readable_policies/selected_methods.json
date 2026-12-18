@@ -1,0 +1,30 @@
+{
+  "board_cells": {
+    "candidate": "depth_12",
+    "depth": 12,
+    "trees": 1,
+    "nodes": 2603,
+    "validation_agreement": 0.5261293179805138
+  },
+  "move_tactics": {
+    "candidate": "depth_4",
+    "depth": 4,
+    "trees": 1,
+    "nodes": 31,
+    "validation_agreement": 0.39459698848538527
+  },
+  "squared_error_ensemble": {
+    "candidate": "depth_2_trees_5",
+    "depth": 2,
+    "trees": 5,
+    "nodes": 35,
+    "validation_agreement": 0.3870682019486271
+  },
+  "ranking_ensemble": {
+    "candidate": "depth_3_trees_10",
+    "depth": 3,
+    "trees": 10,
+    "nodes": 150,
+    "validation_agreement": 0.4021257750221435
+  }
+}

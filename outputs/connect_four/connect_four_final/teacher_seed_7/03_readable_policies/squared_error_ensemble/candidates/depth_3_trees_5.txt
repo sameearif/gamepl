@@ -1,0 +1,121 @@
+Squared-error move ensemble
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 0.5 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Occupies an opponent winning column <= 0.5:
+        IF Wins immediately <= 0.5:
+            IF Our open three-disc lines after move <= 0.5:
+                score = 0.053082
+            ELSE:
+                score = 0.207856
+        ELSE:
+            IF Distance from center column <= 2.5:
+                score = 0.866197
+            ELSE:
+                score = 0.563877
+    ELSE:
+        IF Opponent winning columns after move <= 0.5:
+            IF Our winning columns after move <= 0.5:
+                score = 0.995587
+            ELSE:
+                score = 0.572383
+        ELSE:
+            IF Opponent winning columns after move <= 1.5:
+                score = 0.304189
+            ELSE:
+                score = 0.072165
+Tree 2
+    IF Opponent winning columns after move <= 0.5:
+        IF Distance from center column <= 1.5:
+            IF Landing row (zero at top) <= 3.5:
+                score = 0.115677
+            ELSE:
+                score = 0.353239
+        ELSE:
+            IF Occupies an opponent winning column <= 0.5:
+                score = 0.053743
+            ELSE:
+                score = 0.424082
+    ELSE:
+        IF Occupies an opponent winning column <= 0.5:
+            IF Our open three-disc lines after move <= 0.5:
+                score = -0.022938
+            ELSE:
+                score = -0.086619
+        ELSE:
+            IF Our winning columns after move <= 0.5:
+                score = 0.077150
+            ELSE:
+                score = 0.218447
+Tree 3
+    IF Wins immediately <= 0.5:
+        IF Our open three-disc lines after move <= 0.5:
+            IF Occupies an opponent winning column <= 0.5:
+                score = -0.021473
+            ELSE:
+                score = 0.272972
+        ELSE:
+            IF Opponent winning columns after move <= 0.5:
+                score = 0.121398
+            ELSE:
+                score = -0.036535
+    ELSE:
+        IF Our open three-disc lines after move <= 1.5:
+            IF Our open three-disc lines after move <= 0.5:
+                score = 0.527310
+            ELSE:
+                score = 0.392391
+        ELSE:
+            IF Distance from center column <= 1.5:
+                score = 0.408640
+            ELSE:
+                score = 0.210275
+Tree 4
+    IF Distance from center column <= 2.5:
+        IF Our open three-disc lines after move <= 1.5:
+            IF Landing row (zero at top) <= 2.5:
+                score = -0.047826
+            ELSE:
+                score = 0.042562
+        ELSE:
+            IF Opponent winning columns after move <= 0.5:
+                score = 0.163016
+            ELSE:
+                score = -0.015410
+    ELSE:
+        IF Opponent open three-disc lines after move <= 1.5:
+            IF Wins immediately <= 0.5:
+                score = -0.038931
+            ELSE:
+                score = 0.100887
+        ELSE:
+            IF Landing row (zero at top) <= 3.5:
+                score = 0.062030
+            ELSE:
+                score = -0.015239
+Tree 5
+    IF Distance from center column <= 1.5:
+        IF Landing row (zero at top) <= 4.5:
+            IF Our open three-disc lines after move <= 0.5:
+                score = -0.030218
+            ELSE:
+                score = 0.062310
+        ELSE:
+            IF Opponent winning columns after move <= 0.5:
+                score = 0.179465
+            ELSE:
+                score = -0.023357
+    ELSE:
+        IF Wins immediately <= 0.5:
+            IF Occupies an opponent winning column <= 0.5:
+                score = -0.012612
+            ELSE:
+                score = 0.073532
+        ELSE:
+            IF Our open three-disc lines after move <= 1.5:
+                score = 0.185751
+            ELSE:
+                score = 0.034095

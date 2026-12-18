@@ -1,0 +1,17 @@
+{
+  "passed": false,
+  "device": "cpu",
+  "bounded_values": true,
+  "algorithm": "Double DQN",
+  "winning_board_errors": 1,
+  "blocking_board_errors": 0,
+  "terminal_mean_absolute_error": 0.00895807191808807,
+  "terminal_transitions": 235,
+  "training_boards": 24,
+  "transitions": 623,
+  "steps": 10000,
+  "root_transitions": 130,
+  "continuation_transitions": 493,
+  "continuation_rollouts": 4,
+  "scope": "Memorization/plumbing check on a tiny training set, not a generalization or teacher-quality result."
+}

@@ -1,0 +1,22 @@
+{
+  "teacher_sha256": "d632b5f42f7120586133b089fe00b06261916e225bae99f9e4b36fb68933e764",
+  "split_seed": 42,
+  "device": "mps",
+  "splits": {
+    "training": {
+      "boards": 3160,
+      "groups": 438,
+      "sha256": "d6efd6bcf6c1bfd5f69116b4bb965e57ec4ca331c057f601225bbde9a86279fc"
+    },
+    "validation": {
+      "boards": 683,
+      "groups": 94,
+      "sha256": "d8a3541bae4cb359ec01433ee0cecedec74951b9fd10d195635920bb1df2ce58"
+    },
+    "test": {
+      "boards": 677,
+      "groups": 95,
+      "sha256": "c709bd657303d4c4ff5f1036483d1cebd64af88ab33cc86307606317d9b35b46"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+Squared-error move ensemble
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 0.5 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Distance from center column <= 2.5:
+        IF Distance from center column <= 0.5:
+            IF Landing row (zero at top) <= 1.5:
+                score = 0.325784
+            ELSE:
+                score = 0.529104
+        ELSE:
+            IF Our open three-disc lines after move <= 0.5:
+                score = 0.185137
+            ELSE:
+                score = 0.235698
+    ELSE:
+        IF Landing row (zero at top) <= 2.5:
+            IF Occupies an opponent winning column <= 0.5:
+                score = 0.107265
+            ELSE:
+                score = 0.279330
+        ELSE:
+            IF Opponent open three-disc lines after move <= 1.5:
+                score = 0.034288
+            ELSE:
+                score = 0.068226
+Tree 2
+    IF Distance from center column <= 2.5:
+        IF Distance from center column <= 0.5:
+            IF Landing row (zero at top) <= 3.5:
+                score = 0.189616
+            ELSE:
+                score = 0.368278
+        ELSE:
+            IF Opponent open three-disc lines after move <= 1.5:
+                score = 0.097280
+            ELSE:
+                score = 0.153377
+    ELSE:
+        IF Landing row (zero at top) <= 1.5:
+            IF Our winning columns after move <= 3.5:
+                score = 0.083405
+            ELSE:
+                score = 0.946368
+        ELSE:
+            IF Landing row (zero at top) <= 4.5:
+                score = 0.028588
+            ELSE:
+                score = 0.009746
+Tree 3
+    IF Distance from center column <= 2.5:
+        IF Distance from center column <= 0.5:
+            IF Landing row (zero at top) <= 0.5:
+                score = 0.020512
+            ELSE:
+                score = 0.137187
+        ELSE:
+            IF Our open three-disc lines after move <= 2.5:
+                score = 0.047591
+            ELSE:
+                score = 0.100837
+    ELSE:
+        IF Landing row (zero at top) <= 2.5:
+            IF Occupies an opponent winning column <= 0.5:
+                score = 0.028519
+            ELSE:
+                score = 0.118021
+        ELSE:
+            IF Our open three-disc lines after move <= 2.5:
+                score = 0.007063
+            ELSE:
+                score = 0.044500
+Tree 4
+    IF Occupies an opponent winning column <= 0.5:
+        IF Distance from center column <= 2.5:
+            IF Our open three-disc lines after move <= 4.5:
+                score = 0.024434
+            ELSE:
+                score = 0.109019
+        ELSE:
+            IF Opponent open three-disc lines after move <= 0.5:
+                score = 0.000355
+            ELSE:
+                score = 0.013733
+    ELSE:
+        IF Distance from center column <= 0.5:
+            IF Creates at least two immediate threats <= 0.5:
+                score = 0.199905
+            ELSE:
+                score = 0.673706
+        ELSE:
+            IF Landing row (zero at top) <= 2.5:
+                score = 0.100983
+            ELSE:
+                score = 0.051804
+Tree 5
+    IF Landing row (zero at top) <= 3.5:
+        IF Distance from center column <= 1.5:
+            IF Opponent open three-disc lines after move <= 1.5:
+                score = 0.018466
+            ELSE:
+                score = -0.069050
+        ELSE:
+            IF Distance from center column <= 2.5:
+                score = 0.052402
+            ELSE:
+                score = 0.009331
+    ELSE:
+        IF Distance from center column <= 0.5:
+            IF Landing row (zero at top) <= 4.5:
+                score = 0.047880
+            ELSE:
+                score = 0.249335
+        ELSE:
+            IF Opponent open three-disc lines after move <= 2.5:
+                score = 0.001622
+            ELSE:
+                score = 0.051077

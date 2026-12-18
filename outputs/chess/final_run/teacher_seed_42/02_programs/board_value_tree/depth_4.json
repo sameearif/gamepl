@@ -1,0 +1,117 @@
+{
+  "language_version": 1,
+  "game": "chess_krk_value",
+  "method": "board_value_tree",
+  "input": "board",
+  "rate": 1.0,
+  "trees": [
+    {
+      "feature": 192,
+      "threshold": 0.5,
+      "left": {
+        "feature": 128,
+        "threshold": 0.5,
+        "left": {
+          "feature": 136,
+          "threshold": 0.5,
+          "left": {
+            "feature": 19,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.6222604711038217
+            },
+            "right": {
+              "value": 0.469950789494979
+            }
+          },
+          "right": {
+            "feature": 10,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.14352072636656305
+            },
+            "right": {
+              "value": 0.05559853547149234
+            }
+          }
+        },
+        "right": {
+          "feature": 10,
+          "threshold": 0.5,
+          "left": {
+            "feature": 2,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.11980446510844761
+            },
+            "right": {
+              "value": 0.05930336175317114
+            }
+          },
+          "right": {
+            "feature": 76,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.030346882119774817
+            },
+            "right": {
+              "value": 0.07606681436300278
+            }
+          }
+        }
+      },
+      "right": {
+        "feature": 128,
+        "threshold": 0.5,
+        "left": {
+          "feature": 19,
+          "threshold": 0.5,
+          "left": {
+            "feature": 27,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.8363874979745981
+            },
+            "right": {
+              "value": 0.651677078611794
+            }
+          },
+          "right": {
+            "feature": 131,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.6912254396878811
+            },
+            "right": {
+              "value": 0.1589420989833095
+            }
+          }
+        },
+        "right": {
+          "feature": 65,
+          "threshold": 0.5,
+          "left": {
+            "feature": 73,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.2910034431635968
+            },
+            "right": {
+              "value": 1.4550729592641194
+            }
+          },
+          "right": {
+            "feature": 2,
+            "threshold": 0.5,
+            "left": {
+              "value": 1.456121027469635
+            },
+            "right": {
+              "value": 0.4560692310333252
+            }
+          }
+        }
+      }
+    }
+  ]
+}

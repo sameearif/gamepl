@@ -1,0 +1,1091 @@
+[
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 16.9375
+  },
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 12.0625
+  },
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 175,
+    "certificate_tie_decisions": 90,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 125,
+    "certificate_tie_decisions": 65,
+    "mean_plies": 10.875
+  },
+  {
+    "seed": 42,
+    "policy": "board_value_tree",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 15,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 17,
+      "checkmate": 15
+    },
+    "first_move_teacher_agreement": 0.21875,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 66.03125
+  },
+  {
+    "seed": 42,
+    "policy": "board_value_tree",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 31,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 1,
+      "checkmate": 31
+    },
+    "first_move_teacher_agreement": 0.21875,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 28.71875
+  },
+  {
+    "seed": 42,
+    "policy": "board_value_tree",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.71875,
+    "certificate_singleton_decisions": 174,
+    "certificate_tie_decisions": 91,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 42,
+    "policy": "board_value_tree",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.71875,
+    "certificate_singleton_decisions": 125,
+    "certificate_tie_decisions": 63,
+    "mean_plies": 10.75
+  },
+  {
+    "seed": 42,
+    "policy": "geometry_value_tree",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.75,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 18.9375
+  },
+  {
+    "seed": 42,
+    "policy": "geometry_value_tree",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.75,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 11.875
+  },
+  {
+    "seed": 42,
+    "policy": "geometry_value_tree",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.875,
+    "certificate_singleton_decisions": 174,
+    "certificate_tie_decisions": 91,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 42,
+    "policy": "geometry_value_tree",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.875,
+    "certificate_singleton_decisions": 126,
+    "certificate_tie_decisions": 67,
+    "mean_plies": 11.0625
+  },
+  {
+    "seed": 42,
+    "policy": "squared_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 23,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 9,
+      "checkmate": 23
+    },
+    "first_move_teacher_agreement": 0.53125,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 45.96875
+  },
+  {
+    "seed": 42,
+    "policy": "squared_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.53125,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 14.125
+  },
+  {
+    "seed": 42,
+    "policy": "squared_value_ensemble",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.78125,
+    "certificate_singleton_decisions": 183,
+    "certificate_tie_decisions": 82,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 42,
+    "policy": "squared_value_ensemble",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.78125,
+    "certificate_singleton_decisions": 137,
+    "certificate_tie_decisions": 55,
+    "mean_plies": 11.0
+  },
+  {
+    "seed": 42,
+    "policy": "absolute_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 10,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 22,
+      "checkmate": 10
+    },
+    "first_move_teacher_agreement": 0.59375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 77.3125
+  },
+  {
+    "seed": 42,
+    "policy": "absolute_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 31,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 1,
+      "checkmate": 31
+    },
+    "first_move_teacher_agreement": 0.59375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 25.90625
+  },
+  {
+    "seed": 42,
+    "policy": "absolute_value_ensemble",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.78125,
+    "certificate_singleton_decisions": 174,
+    "certificate_tie_decisions": 91,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 42,
+    "policy": "absolute_value_ensemble",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.78125,
+    "certificate_singleton_decisions": 137,
+    "certificate_tie_decisions": 56,
+    "mean_plies": 11.0625
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 17.875
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 11.5625
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 177,
+    "certificate_tie_decisions": 88,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 127,
+    "certificate_tie_decisions": 60,
+    "mean_plies": 10.6875
+  },
+  {
+    "seed": 7,
+    "policy": "board_value_tree",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 12,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 20,
+      "checkmate": 12
+    },
+    "first_move_teacher_agreement": 0.34375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 65.375
+  },
+  {
+    "seed": 7,
+    "policy": "board_value_tree",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.34375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 18.4375
+  },
+  {
+    "seed": 7,
+    "policy": "board_value_tree",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.8125,
+    "certificate_singleton_decisions": 178,
+    "certificate_tie_decisions": 87,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 7,
+    "policy": "board_value_tree",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.8125,
+    "certificate_singleton_decisions": 126,
+    "certificate_tie_decisions": 60,
+    "mean_plies": 10.625
+  },
+  {
+    "seed": 7,
+    "policy": "geometry_value_tree",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.75,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 18.875
+  },
+  {
+    "seed": 7,
+    "policy": "geometry_value_tree",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.75,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 11.0625
+  },
+  {
+    "seed": 7,
+    "policy": "geometry_value_tree",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.90625,
+    "certificate_singleton_decisions": 170,
+    "certificate_tie_decisions": 95,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 7,
+    "policy": "geometry_value_tree",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.90625,
+    "certificate_singleton_decisions": 129,
+    "certificate_tie_decisions": 61,
+    "mean_plies": 10.875
+  },
+  {
+    "seed": 7,
+    "policy": "squared_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 25,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 7,
+      "checkmate": 25
+    },
+    "first_move_teacher_agreement": 0.53125,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 48.84375
+  },
+  {
+    "seed": 7,
+    "policy": "squared_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.53125,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 25.0625
+  },
+  {
+    "seed": 7,
+    "policy": "squared_value_ensemble",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.84375,
+    "certificate_singleton_decisions": 180,
+    "certificate_tie_decisions": 85,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 7,
+    "policy": "squared_value_ensemble",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.84375,
+    "certificate_singleton_decisions": 134,
+    "certificate_tie_decisions": 53,
+    "mean_plies": 10.6875
+  },
+  {
+    "seed": 7,
+    "policy": "absolute_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 25,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 7,
+      "checkmate": 25
+    },
+    "first_move_teacher_agreement": 0.4375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 54.78125
+  },
+  {
+    "seed": 7,
+    "policy": "absolute_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.4375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 20.625
+  },
+  {
+    "seed": 7,
+    "policy": "absolute_value_ensemble",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.78125,
+    "certificate_singleton_decisions": 175,
+    "certificate_tie_decisions": 90,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 7,
+    "policy": "absolute_value_ensemble",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.78125,
+    "certificate_singleton_decisions": 137,
+    "certificate_tie_decisions": 57,
+    "mean_plies": 11.125
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 17.125
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 11.75
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 173,
+    "certificate_tie_decisions": 92,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 1.0,
+    "certificate_singleton_decisions": 135,
+    "certificate_tie_decisions": 57,
+    "mean_plies": 11.0
+  },
+  {
+    "seed": 123,
+    "policy": "board_value_tree",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 12,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 20,
+      "checkmate": 12
+    },
+    "first_move_teacher_agreement": 0.28125,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 67.375
+  },
+  {
+    "seed": 123,
+    "policy": "board_value_tree",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.28125,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 17.8125
+  },
+  {
+    "seed": 123,
+    "policy": "board_value_tree",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.78125,
+    "certificate_singleton_decisions": 178,
+    "certificate_tie_decisions": 87,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 123,
+    "policy": "board_value_tree",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.78125,
+    "certificate_singleton_decisions": 129,
+    "certificate_tie_decisions": 58,
+    "mean_plies": 10.6875
+  },
+  {
+    "seed": 123,
+    "policy": "geometry_value_tree",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.6875,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 18.9375
+  },
+  {
+    "seed": 123,
+    "policy": "geometry_value_tree",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.6875,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 10.75
+  },
+  {
+    "seed": 123,
+    "policy": "geometry_value_tree",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.84375,
+    "certificate_singleton_decisions": 174,
+    "certificate_tie_decisions": 91,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 123,
+    "policy": "geometry_value_tree",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.84375,
+    "certificate_singleton_decisions": 133,
+    "certificate_tie_decisions": 55,
+    "mean_plies": 10.75
+  },
+  {
+    "seed": 123,
+    "policy": "squared_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 24,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 8,
+      "checkmate": 24
+    },
+    "first_move_teacher_agreement": 0.59375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 48.0625
+  },
+  {
+    "seed": 123,
+    "policy": "squared_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.59375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 16.625
+  },
+  {
+    "seed": 123,
+    "policy": "squared_value_ensemble",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.8125,
+    "certificate_singleton_decisions": 178,
+    "certificate_tie_decisions": 87,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 123,
+    "policy": "squared_value_ensemble",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.8125,
+    "certificate_singleton_decisions": 136,
+    "certificate_tie_decisions": 61,
+    "mean_plies": 11.3125
+  },
+  {
+    "seed": 123,
+    "policy": "absolute_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 7,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 25,
+      "checkmate": 7
+    },
+    "first_move_teacher_agreement": 0.59375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 85.84375
+  },
+  {
+    "seed": 123,
+    "policy": "absolute_value_ensemble",
+    "mode": "unshielded",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.59375,
+    "certificate_singleton_decisions": 0,
+    "certificate_tie_decisions": 0,
+    "mean_plies": 33.6875
+  },
+  {
+    "seed": 123,
+    "policy": "absolute_value_ensemble",
+    "mode": "certified",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.875,
+    "certificate_singleton_decisions": 182,
+    "certificate_tie_decisions": 83,
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": 123,
+    "policy": "absolute_value_ensemble",
+    "mode": "certified",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "first_move_teacher_agreement": 0.875,
+    "certificate_singleton_decisions": 139,
+    "certificate_tie_decisions": 56,
+    "mean_plies": 11.1875
+  },
+  {
+    "seed": "reference",
+    "policy": "reference",
+    "mode": "reference",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "mean_plies": 15.5625
+  },
+  {
+    "seed": "reference",
+    "policy": "reference",
+    "mode": "reference",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 32,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "checkmate": 32
+    },
+    "mean_plies": 10.625
+  },
+  {
+    "seed": "reference",
+    "policy": "random",
+    "mode": "random",
+    "opponent": "optimal",
+    "cases": 32,
+    "checkmates": 0,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "insufficient_material": 32
+    },
+    "mean_plies": 19.125
+  },
+  {
+    "seed": "reference",
+    "policy": "random",
+    "mode": "random",
+    "opponent": "random",
+    "cases": 32,
+    "checkmates": 1,
+    "illegal": 0,
+    "progress_violations": 0,
+    "outcomes": {
+      "budget": 11,
+      "checkmate": 1,
+      "insufficient_material": 20
+    },
+    "mean_plies": 61.71875
+  }
+]

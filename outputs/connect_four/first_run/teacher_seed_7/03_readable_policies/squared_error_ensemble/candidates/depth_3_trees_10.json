@@ -1,0 +1,523 @@
+{
+  "language_version": 1,
+  "game": "connect_four",
+  "name": "Squared-error move ensemble",
+  "method": "squared_error_ensemble",
+  "kind": "move_scores",
+  "rate": 0.5,
+  "trees": [
+    {
+      "feature": 5,
+      "threshold": 2.5,
+      "left": {
+        "feature": 5,
+        "threshold": 0.5,
+        "left": {
+          "feature": 6,
+          "threshold": 1.5,
+          "left": {
+            "score": 0.32578397212543553
+          },
+          "right": {
+            "score": 0.5291036088474971
+          }
+        },
+        "right": {
+          "feature": 7,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.1851372216964686
+          },
+          "right": {
+            "score": 0.23569806723154454
+          }
+        }
+      },
+      "right": {
+        "feature": 6,
+        "threshold": 2.5,
+        "left": {
+          "feature": 1,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.10726495726495726
+          },
+          "right": {
+            "score": 0.27932960893854747
+          }
+        },
+        "right": {
+          "feature": 8,
+          "threshold": 1.5,
+          "left": {
+            "score": 0.034288277895276546
+          },
+          "right": {
+            "score": 0.0682261208576998
+          }
+        }
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 2.5,
+      "left": {
+        "feature": 5,
+        "threshold": 0.5,
+        "left": {
+          "feature": 6,
+          "threshold": 3.5,
+          "left": {
+            "score": 0.18961621949888435
+          },
+          "right": {
+            "score": 0.36827756922636135
+          }
+        },
+        "right": {
+          "feature": 8,
+          "threshold": 1.5,
+          "left": {
+            "score": 0.09727960402805198
+          },
+          "right": {
+            "score": 0.15337678335855387
+          }
+        }
+      },
+      "right": {
+        "feature": 6,
+        "threshold": 1.5,
+        "left": {
+          "feature": 3,
+          "threshold": 3.5,
+          "left": {
+            "score": 0.08340464006891708
+          },
+          "right": {
+            "score": 0.9463675213675213
+          }
+        },
+        "right": {
+          "feature": 6,
+          "threshold": 4.5,
+          "left": {
+            "score": 0.02858777838488518
+          },
+          "right": {
+            "score": 0.00974628717187428
+          }
+        }
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 2.5,
+      "left": {
+        "feature": 5,
+        "threshold": 0.5,
+        "left": {
+          "feature": 6,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.020512194690631917
+          },
+          "right": {
+            "score": 0.1371872635567374
+          }
+        },
+        "right": {
+          "feature": 7,
+          "threshold": 2.5,
+          "left": {
+            "score": 0.0475906425264482
+          },
+          "right": {
+            "score": 0.10083696836842942
+          }
+        }
+      },
+      "right": {
+        "feature": 6,
+        "threshold": 2.5,
+        "left": {
+          "feature": 1,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.028518787454906633
+          },
+          "right": {
+            "score": 0.1180211684588604
+          }
+        },
+        "right": {
+          "feature": 7,
+          "threshold": 2.5,
+          "left": {
+            "score": 0.007062635414107251
+          },
+          "right": {
+            "score": 0.044499982392441864
+          }
+        }
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "feature": 5,
+        "threshold": 2.5,
+        "left": {
+          "feature": 7,
+          "threshold": 4.5,
+          "left": {
+            "score": 0.024434048251880097
+          },
+          "right": {
+            "score": 0.10901865388660208
+          }
+        },
+        "right": {
+          "feature": 8,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.00035450867678534995
+          },
+          "right": {
+            "score": 0.013733138938903001
+          }
+        }
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.5,
+        "left": {
+          "feature": 4,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.19990474760974786
+          },
+          "right": {
+            "score": 0.6737062724094713
+          }
+        },
+        "right": {
+          "feature": 6,
+          "threshold": 2.5,
+          "left": {
+            "score": 0.10098274070199982
+          },
+          "right": {
+            "score": 0.05180418397522236
+          }
+        }
+      }
+    },
+    {
+      "feature": 6,
+      "threshold": 3.5,
+      "left": {
+        "feature": 5,
+        "threshold": 1.5,
+        "left": {
+          "feature": 8,
+          "threshold": 1.5,
+          "left": {
+            "score": 0.018466320767162047
+          },
+          "right": {
+            "score": -0.06904982393237154
+          }
+        },
+        "right": {
+          "feature": 5,
+          "threshold": 2.5,
+          "left": {
+            "score": 0.05240244496160066
+          },
+          "right": {
+            "score": 0.009330745706508568
+          }
+        }
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.5,
+        "left": {
+          "feature": 6,
+          "threshold": 4.5,
+          "left": {
+            "score": 0.04787970743971443
+          },
+          "right": {
+            "score": 0.2493354845888496
+          }
+        },
+        "right": {
+          "feature": 8,
+          "threshold": 2.5,
+          "left": {
+            "score": 0.0016222204983429012
+          },
+          "right": {
+            "score": 0.051077439019853794
+          }
+        }
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "feature": 8,
+        "threshold": 0.5,
+        "left": {
+          "feature": 5,
+          "threshold": 1.5,
+          "left": {
+            "score": 0.014310014861523463
+          },
+          "right": {
+            "score": -0.008105849932969563
+          }
+        },
+        "right": {
+          "feature": 5,
+          "threshold": 1.5,
+          "left": {
+            "score": -0.009594104189493354
+          },
+          "right": {
+            "score": 0.01989100035509994
+          }
+        }
+      },
+      "right": {
+        "feature": 7,
+        "threshold": 0.5,
+        "left": {
+          "feature": 6,
+          "threshold": 3.5,
+          "left": {
+            "score": 0.11404458550778725
+          },
+          "right": {
+            "score": 0.017431145257041158
+          }
+        },
+        "right": {
+          "feature": 5,
+          "threshold": 1.5,
+          "left": {
+            "score": -0.03371303866976151
+          },
+          "right": {
+            "score": 0.04174254922592007
+          }
+        }
+      }
+    },
+    {
+      "feature": 3,
+      "threshold": 2.5,
+      "left": {
+        "feature": 7,
+        "threshold": 3.5,
+        "left": {
+          "feature": 6,
+          "threshold": 0.5,
+          "left": {
+            "score": -0.018237045745274964
+          },
+          "right": {
+            "score": 0.002923120156096695
+          }
+        },
+        "right": {
+          "feature": 8,
+          "threshold": 6.5,
+          "left": {
+            "score": 0.029842329821107964
+          },
+          "right": {
+            "score": 0.43369904722249436
+          }
+        }
+      },
+      "right": {
+        "feature": 2,
+        "threshold": 2.5,
+        "left": {
+          "feature": 7,
+          "threshold": 9.5,
+          "left": {
+            "score": -0.08220417284066926
+          },
+          "right": {
+            "score": 0.6797930961622548
+          }
+        },
+        "right": {
+          "score": 0.7398567276383675
+        }
+      }
+    },
+    {
+      "feature": 5,
+      "threshold": 0.5,
+      "left": {
+        "feature": 8,
+        "threshold": 1.5,
+        "left": {
+          "feature": 7,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.02912484990123027
+          },
+          "right": {
+            "score": -0.022717985546073263
+          }
+        },
+        "right": {
+          "feature": 6,
+          "threshold": 3.5,
+          "left": {
+            "score": -0.09558180574148796
+          },
+          "right": {
+            "score": -0.5501056066443968
+          }
+        }
+      },
+      "right": {
+        "feature": 7,
+        "threshold": 1.5,
+        "left": {
+          "feature": 8,
+          "threshold": 1.5,
+          "left": {
+            "score": -0.0033077179106753064
+          },
+          "right": {
+            "score": 0.01233355808943305
+          }
+        },
+        "right": {
+          "feature": 5,
+          "threshold": 1.5,
+          "left": {
+            "score": -0.008470705493069806
+          },
+          "right": {
+            "score": 0.017205155027185805
+          }
+        }
+      }
+    },
+    {
+      "feature": 2,
+      "threshold": 0.5,
+      "left": {
+        "feature": 8,
+        "threshold": 0.5,
+        "left": {
+          "feature": 5,
+          "threshold": 1.5,
+          "left": {
+            "score": 0.0078283359076649
+          },
+          "right": {
+            "score": -0.004745356175995558
+          }
+        },
+        "right": {
+          "feature": 5,
+          "threshold": 2.5,
+          "left": {
+            "score": 0.027232789193468866
+          },
+          "right": {
+            "score": -0.012766660686167988
+          }
+        }
+      },
+      "right": {
+        "feature": 8,
+        "threshold": 3.5,
+        "left": {
+          "feature": 6,
+          "threshold": 3.5,
+          "left": {
+            "score": -0.0009251643167911461
+          },
+          "right": {
+            "score": -0.01856849808224934
+          }
+        },
+        "right": {
+          "feature": 6,
+          "threshold": 4.5,
+          "left": {
+            "score": 0.0037432316288024676
+          },
+          "right": {
+            "score": 0.1044509177579528
+          }
+        }
+      }
+    },
+    {
+      "feature": 6,
+      "threshold": 0.5,
+      "left": {
+        "feature": 5,
+        "threshold": 1.5,
+        "left": {
+          "feature": 0,
+          "threshold": 0.5,
+          "left": {
+            "score": -0.04696618073932269
+          },
+          "right": {
+            "score": 0.16652346494736484
+          }
+        },
+        "right": {
+          "feature": 7,
+          "threshold": 0.5,
+          "left": {
+            "score": 0.09657453628609872
+          },
+          "right": {
+            "score": 0.02202548286612173
+          }
+        }
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.5,
+        "left": {
+          "feature": 6,
+          "threshold": 4.5,
+          "left": {
+            "score": 0.011681222800422065
+          },
+          "right": {
+            "score": 0.10041977308536645
+          }
+        },
+        "right": {
+          "feature": 8,
+          "threshold": 5.5,
+          "left": {
+            "score": 0.0002710974335261223
+          },
+          "right": {
+            "score": 0.056414495534741364
+          }
+        }
+      }
+    }
+  ]
+}

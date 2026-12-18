@@ -1,0 +1,707 @@
+squared_value_ensemble
+
+This is a state-value heuristic used by the following planner:
+1. Start a priority queue with the initial state, g=0, priority=g+h.
+2. Pop the least priority, then g, then insertion-order entry.
+3. Discard already-expanded states and outdated g entries.
+4. If all boxes are on goals, reconstruct and return the whole action path.
+5. Fail explicitly if the expansion budget has been reached.
+6. Expand once; generate legal U,R,D,L successors and keep improving g paths.
+7. Set h = clip(32 * value(state), 0, 64), and push with priority=g+h.
+8. Repeat. Empty queue means no solution. No oracle or fallback is used.
+The default budget is 2000 expansions; learned heuristics are not guaranteed admissible.
+value(state) = rate * sum(tree leaves). Static feature code and this search are outside tree-node counts.
+rate = 0.1
+
+Tree 1
+  return 11.283083801897009
+Tree 2
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.0625:
+      IF boxes on goals <= 0.75:
+        return 0.75281673487201184
+      ELSE:
+        return -0.94333700909620555
+    ELSE:
+      IF minimum assignment wall distance <= 0.097222223877906799:
+        return -0.82834469746627626
+      ELSE:
+        return -0.51093464142410361
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.83283250043411305
+      ELSE:
+        return 0.39360300248546998
+    ELSE:
+      IF box-wall adjacencies <= 0.3125:
+        return 0.85289486469592513
+      ELSE:
+        return 0.86312977935816182
+Tree 3
+  IF boxes on static dead squares <= 0.25:
+    IF nearest push position distance <= 0.5972222238779068:
+      IF reachable push positions <= 0.4375:
+        return -0.51056928544505631
+      ELSE:
+        return -0.77745321859870842
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.013888888992369175:
+        return -0.84900330818657999
+      ELSE:
+        return 0.67753506138482067
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.74954925039069775
+      ELSE:
+        return 0.354242702236923
+    ELSE:
+      IF box-wall adjacencies <= 0.3125:
+        return 0.76760537822635777
+      ELSE:
+        return 0.77681680142237208
+Tree 4
+  IF boxes on static dead squares <= 0.25:
+    IF nearest push position distance <= 0.1527777835726738:
+      IF minimum assignment Manhattan distance <= 0.069444445893168449:
+        return -0.73473606524087687
+      ELSE:
+        return -0.48954598417915285
+    ELSE:
+      IF minimum assignment wall distance <= 0.013888888992369175:
+        return -0.76678227204622473
+      ELSE:
+        return 0.57857082315482422
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.67459432535161878
+      ELSE:
+        return 0.31881843201323079
+    ELSE:
+      IF box-wall adjacencies <= 0.3125:
+        return 0.69084484040374161
+      ELSE:
+        return 0.69913512128012245
+Tree 5
+  IF boxes on static dead squares <= 0.25:
+    IF nearest push position distance <= 0.5972222238779068:
+      IF reachable push positions <= 0.4375:
+        return -0.39795327858773721
+      ELSE:
+        return -0.63884248445081637
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.013888888992369175:
+        return -0.68742475016330007
+      ELSE:
+        return 0.55192447293084879
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF reachable floor fraction <= 0.86190477013587952:
+        return 0.59550301701959041
+      ELSE:
+        return 0.62826783237161932
+    ELSE:
+      IF reachable push positions <= 0.4375:
+        return 0.62888766759464421
+      ELSE:
+        return 0.62081062987766855
+Tree 6
+  IF boxes on static dead squares <= 0.25:
+    IF nearest push position distance <= 0.5972222238779068:
+      IF minimum assignment wall distance <= 0.097222223877906799:
+        return -0.55720841176199543
+      ELSE:
+        return -0.28920873896028293
+    ELSE:
+      IF minimum assignment wall distance <= 0.013888888992369175:
+        return -0.61868227514697283
+      ELSE:
+        return 0.49673202563776631
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.097222223877906799:
+      IF reachable floor fraction <= 0.86190477013587952:
+        return 0.54596972423923962
+      ELSE:
+        return 0.56772698989852888
+    ELSE:
+      IF reachable push positions <= 0.6875:
+        return 0.5662422557000959
+      ELSE:
+        return 0.55233066775453421
+Tree 7
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.1875:
+      IF minimum assignment wall distance <= 0.041666666977107525:
+        return -0.47864068892060974
+      ELSE:
+        return 0.23570316556478083
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.069444445893168449:
+        return -0.56018991220463155
+      ELSE:
+        return -0.36255906393592652
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.49116425729280938
+      ELSE:
+        return 0.17278931468602488
+    ELSE:
+      IF box-wall adjacencies <= 0.3125:
+        return 0.50313642576895723
+      ELSE:
+        return 0.51004254038970076
+Tree 8
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.4375:
+      IF minimum assignment Manhattan distance <= 0.069444445893168449:
+        return -0.4051281817286651
+      ELSE:
+        return -0.0013410796266447008
+    ELSE:
+      IF boxes on goals <= 0.25:
+        return -0.41772482733089406
+      ELSE:
+        return -0.56310264655120201
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.097222223877906799:
+      IF reachable floor fraction <= 0.86190477013587952:
+        return 0.44121184167043898
+      ELSE:
+        return 0.46082311867031106
+    ELSE:
+      IF reachable push positions <= 0.6875:
+        return 0.45882788328449198
+      ELSE:
+        return 0.44678395840218205
+Tree 9
+  IF boxes on static dead squares <= 0.25:
+    IF nearest push position distance <= 0.5972222238779068:
+      IF reachable floor fraction <= 0.82932692766189575:
+        return -0.20772423990281935
+      ELSE:
+        return -0.42012384481696313
+    ELSE:
+      IF boxes on goals <= 0.75:
+        return 0.44335328665222601
+      ELSE:
+        return -0.46843716056734558
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.3972707948542078
+      ELSE:
+        return 0.11138919905037836
+    ELSE:
+      IF box-wall adjacencies <= 0.4375:
+        return 0.40948291398185188
+      ELSE:
+        return 0.41642163866659265
+Tree 10
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.4375:
+      IF minimum assignment wall distance <= 0.041666666977107525:
+        return -0.43999127206524974
+      ELSE:
+        return -0.050495935996870529
+    ELSE:
+      IF boxes on goals <= 0.25:
+        return -0.33600688035177667
+      ELSE:
+        return -0.46714418931829116
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.097222223877906799:
+      IF reachable floor fraction <= 0.86190477013587952:
+        return 0.35648186566198603
+      ELSE:
+        return 0.3741514488742908
+    ELSE:
+      IF reachable push positions <= 0.6875:
+        return 0.37180439351991301
+      ELSE:
+        return 0.36115727116377921
+Tree 11
+  IF boxes on static dead squares <= 0.25:
+    IF nearest push position distance <= 0.1527777835726738:
+      IF minimum assignment Manhattan distance <= 0.097222223877906799:
+        return -0.34264077425464928
+      ELSE:
+        return -0.13933998877622561
+    ELSE:
+      IF boxes on goals <= 0.75:
+        return 0.38964363995790358
+      ELSE:
+        return -0.38155681112006218
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.32130461159351453
+      ELSE:
+        return 0.064602092579141956
+    ELSE:
+      IF reachable push positions <= 0.4375:
+        return 0.33493940259011307
+      ELSE:
+        return 0.32860122798137448
+Tree 12
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.4375:
+      IF minimum assignment Manhattan distance <= 0.069444445893168449:
+        return -0.27853898528004783
+      ELSE:
+        return 0.040469133125156154
+    ELSE:
+      IF boxes on goals <= 0.25:
+        return -0.27509030244596561
+      ELSE:
+        return -0.38709833169951224
+  ELSE:
+    IF boxes on static dead squares <= 0.75:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.29672567475051426
+      ELSE:
+        return 0.17150403244505694
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.1527777835726738:
+        return 0.30675914568138207
+      ELSE:
+        return 0.30069037513112573
+Tree 13
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.0625:
+      IF minimum assignment wall distance <= 0.013888888992369175:
+        return -0.3115847376640753
+      ELSE:
+        return 0.37516320381400259
+    ELSE:
+      IF minimum assignment wall distance <= 0.1250000037252903:
+        return -0.26296778119056924
+      ELSE:
+        return 0.033118875389242595
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.097222223877906799:
+      IF legal actions <= 0.375:
+        return 0.23806762159422845
+      ELSE:
+        return 0.2658895068318306
+    ELSE:
+      IF nearest push position distance <= 0.069444445893168449:
+        return 0.26958399379619463
+      ELSE:
+        return 0.27302803866210612
+Tree 14
+  IF boxes on static dead squares <= 0.25:
+    IF box-wall adjacencies <= 0.1875:
+      IF reachable floor fraction <= 0.85164836049079895:
+        return -0.21793955630321668
+      ELSE:
+        return -0.32572047062542508
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.069444445893168449:
+        return -0.24099358810982313
+      ELSE:
+        return 0.057723900694970839
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF reachable floor fraction <= 0.86190477013587952:
+        return 0.22490966055298034
+      ELSE:
+        return 0.24801858343828542
+    ELSE:
+      IF box-wall adjacencies <= 0.4375:
+        return 0.24156778470541787
+      ELSE:
+        return 0.24719616524983384
+Tree 15
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.1875:
+      IF minimum assignment wall distance <= 0.041666666977107525:
+        return -0.21733969441133283
+      ELSE:
+        return 0.21503794200273127
+    ELSE:
+      IF minimum assignment wall distance <= 0.1250000037252903:
+        return -0.22356410820572958
+      ELSE:
+        return 0.022140165052127903
+  ELSE:
+    IF nearest push position distance <= 0.069444445893168449:
+      IF minimum assignment Manhattan distance <= 0.097222223877906799:
+        return 0.20782794590481454
+      ELSE:
+        return 0.2184060635922728
+    ELSE:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.22163427116195134
+      ELSE:
+        return 0.15439479661450012
+Tree 16
+  IF boxes on static dead squares <= 0.25:
+    IF box-wall adjacencies <= 0.1875:
+      IF reachable floor fraction <= 0.85164836049079895:
+        return -0.17798822854078208
+      ELSE:
+        return -0.27308600552624407
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.069444445893168449:
+        return -0.19668657964558336
+      ELSE:
+        return 0.063466072941582463
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF player to nearest box wall distance <= 0.069444445893168449:
+        return 0.18113367732504315
+      ELSE:
+        return 0.20407814704909491
+    ELSE:
+      IF box-wall adjacencies <= 0.3125:
+        return 0.19382081661633527
+      ELSE:
+        return 0.19850641439876929
+Tree 17
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.4375:
+      IF minimum assignment wall distance <= 0.041666666977107525:
+        return -0.2439071651816789
+      ELSE:
+        return 0.027664420683957327
+    ELSE:
+      IF boxes on goals <= 0.25:
+        return -0.16518655134044444
+      ELSE:
+        return -0.25633369567837866
+  ELSE:
+    IF legal actions <= 0.375:
+      IF player on goal <= 0.5:
+        return 0.17593137111189028
+      ELSE:
+        return 0.13672135053405077
+    ELSE:
+      IF nearest push position distance <= 0.069444445893168449:
+        return 0.17542715147265725
+      ELSE:
+        return 0.18017070972963906
+Tree 18
+  IF boxes on static dead squares <= 0.25:
+    IF nearest push position distance <= 0.5972222238779068:
+      IF reachable floor fraction <= 0.82932692766189575:
+        return -0.043799393331667824
+      ELSE:
+        return -0.18304675191945705
+    ELSE:
+      IF minimum assignment wall distance <= 0.013888888992369175:
+        return -0.19053356116282685
+      ELSE:
+        return 0.32643703748886727
+  ELSE:
+    IF boxes on static dead squares <= 0.75:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.15730887771323185
+      ELSE:
+        return 0.050844911129672987
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.097222223877906799:
+        return 0.17226816679547308
+      ELSE:
+        return 0.16159833857294986
+Tree 19
+  IF boxes on static dead squares <= 0.25:
+    IF box-wall adjacencies <= 0.1875:
+      IF box-wall adjacencies <= 0.0625:
+        return -0.26226693115669991
+      ELSE:
+        return -0.16779619410563085
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.097222223877906799:
+        return -0.11118635061031575
+      ELSE:
+        return 0.17166462563413229
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.097222223877906799:
+      IF reachable floor fraction <= 0.86190477013587952:
+        return 0.13398589006872691
+      ELSE:
+        return 0.14906152426696689
+    ELSE:
+      IF reachable floor fraction <= 0.82932692766189575:
+        return 0.14800403487930724
+      ELSE:
+        return 0.14353181335329601
+Tree 20
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.0625:
+      IF minimum assignment wall distance <= 0.013888888992369175:
+        return -0.16036156998551229
+      ELSE:
+        return 0.29322189831874002
+    ELSE:
+      IF minimum assignment wall distance <= 0.1250000037252903:
+        return -0.13473983368210421
+      ELSE:
+        return 0.078881774304475377
+  ELSE:
+    IF legal actions <= 0.375:
+      IF player on goal <= 0.5:
+        return 0.12824122535848201
+      ELSE:
+        return 0.092881321830843605
+    ELSE:
+      IF nearest push position distance <= 0.041666666977107525:
+        return 0.12696384877592967
+      ELSE:
+        return 0.13109907783357688
+Tree 21
+  IF boxes on static dead squares <= 0.25:
+    IF box-wall adjacencies <= 0.1875:
+      IF box-wall adjacencies <= 0.0625:
+        return -0.2249111693426859
+      ELSE:
+        return -0.13930276723666565
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.041666666977107525:
+        return -0.18644751232040321
+      ELSE:
+        return 0.025265807243224157
+  ELSE:
+    IF minimum assignment Manhattan distance <= 0.069444445893168449:
+      IF legal actions <= 0.375:
+        return 0.077973013860755752
+      ELSE:
+        return 0.11182800893187433
+    ELSE:
+      IF box-wall adjacencies <= 0.4375:
+        return 0.11539892362801618
+      ELSE:
+        return 0.11962059595307886
+Tree 22
+  IF boxes on static dead squares <= 0.25:
+    IF nearest push position distance <= 0.069444445893168449:
+      IF reachable floor fraction <= 0.82932692766189575:
+        return -0.021806340259475164
+      ELSE:
+        return -0.13797607758757122
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.041666666977107525:
+        return -0.10978756605761265
+      ELSE:
+        return 0.12911688436234012
+  ELSE:
+    IF legal actions <= 0.625:
+      IF minimum assignment wall distance <= 0.097222223877906799:
+        return 0.093999051256785593
+      ELSE:
+        return 0.10490816419778305
+    ELSE:
+      IF reachable floor fraction <= 0.82932692766189575:
+        return 0.11134000596607219
+      ELSE:
+        return 0.10525398201767051
+Tree 23
+  IF boxes on static dead squares <= 0.25:
+    IF box-wall adjacencies <= 0.1875:
+      IF minimum assignment wall distance <= 0.1527777835726738:
+        return -0.13844135291183668
+      ELSE:
+        return 0.10982122940832149
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.069444445893168449:
+        return -0.10452848248334122
+      ELSE:
+        return 0.080904664177770896
+  ELSE:
+    IF nearest push position distance <= 0.069444445893168449:
+      IF legal actions <= 0.375:
+        return 0.075325975300190626
+      ELSE:
+        return 0.092940944163177872
+    ELSE:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.096618955521695707
+      ELSE:
+        return 0.044847953849766128
+Tree 24
+  IF boxes on static dead squares <= 0.25:
+    IF minimum assignment wall distance <= 0.1250000037252903:
+      IF reachable push positions <= 0.0625:
+        return 0.1327828607514587
+      ELSE:
+        return -0.093418047893795944
+    ELSE:
+      IF box-wall adjacencies <= 0.1875:
+        return -0.058993919927485511
+      ELSE:
+        return 0.29683959929113496
+  ELSE:
+    IF nearest push position distance <= 0.069444445893168449:
+      IF minimum assignment Manhattan distance <= 0.069444445893168449:
+        return 0.070829525549023178
+      ELSE:
+        return 0.083948429142272421
+    ELSE:
+      IF player to nearest box wall distance <= 0.180555559694767:
+        return 0.086683548633764082
+      ELSE:
+        return 0.17714990161902733
+Tree 25
+  IF boxes on static dead squares <= 0.25:
+    IF reachable push positions <= 0.4375:
+      IF minimum assignment Manhattan distance <= 0.097222223877906799:
+        return -0.056250908541002342
+      ELSE:
+        return 0.15351507981246265
+    ELSE:
+      IF boxes on goals <= 0.25:
+        return -0.068210084263403525
+      ELSE:
+        return -0.14363050920721585
+  ELSE:
+    IF legal actions <= 0.625:
+      IF minimum assignment wall distance <= 0.097222223877906799:
+        return 0.066982342272516565
+      ELSE:
+        return 0.076561367153232515
+    ELSE:
+      IF reachable floor fraction <= 0.82932692766189575:
+        return 0.082425006540174858
+      ELSE:
+        return 0.076878765266982604
+Tree 26
+  IF boxes on static dead squares <= 0.25:
+    IF box-wall adjacencies <= 0.1875:
+      IF box-wall adjacencies <= 0.0625:
+        return -0.15992747293823156
+      ELSE:
+        return -0.087370013153778736
+    ELSE:
+      IF minimum assignment wall distance <= 0.041666666977107525:
+        return -0.13072505274090904
+      ELSE:
+        return 0.037209256518670658
+  ELSE:
+    IF player to nearest box wall distance <= 0.1527777835726738:
+      IF nearest push position distance <= 0.069444445893168449:
+        return 0.06683388589200015
+      ELSE:
+        return 0.070719260291162531
+    ELSE:
+      IF reachable push positions <= 0.1875:
+        return 0.06947799278124285
+      ELSE:
+        return -0.60094330596886092
+Tree 27
+  IF boxes on static dead squares <= 0.25:
+    IF nearest push position distance <= 0.041666666977107525:
+      IF boxes on goals <= 0.25:
+        return -0.049341528133470272
+      ELSE:
+        return -0.12202598650812879
+    ELSE:
+      IF reachable push positions <= 0.1875:
+        return 0.1370274436233602
+      ELSE:
+        return -0.024074020101763332
+  ELSE:
+    IF legal actions <= 0.625:
+      IF minimum assignment wall distance <= 0.097222223877906799:
+        return 0.053488224490877943
+      ELSE:
+        return 0.062040403156212849
+    ELSE:
+      IF reachable floor fraction <= 0.82932692766189575:
+        return 0.067390730966201115
+      ELSE:
+        return 0.062359773323969123
+Tree 28
+  IF boxes on static dead squares <= 0.25:
+    IF reachable floor fraction <= 0.82932692766189575:
+      IF minimum assignment Manhattan distance <= 0.097222223877906799:
+        return -0.03540138589795825
+      ELSE:
+        return 0.20192764927264167
+    ELSE:
+      IF reachable push positions <= 0.125:
+        return 0.12962304145819867
+      ELSE:
+        return -0.080428987864857485
+  ELSE:
+    IF player to nearest box wall distance <= 0.180555559694767:
+      IF player to nearest box wall distance <= 0.1527777835726738:
+        return 0.055428731381396278
+      ELSE:
+        return -0.036942344946389483
+    ELSE:
+      IF minimum assignment wall distance <= 0.097222225740551949:
+        return 0.32539510242593273
+      ELSE:
+        return 0.076975252840298339
+Tree 29
+  IF boxes on static dead squares <= 0.25:
+    IF player to nearest box wall distance <= 0.069444445893168449:
+      IF minimum assignment wall distance <= 0.1250000037252903:
+        return -0.070637947820729213
+      ELSE:
+        return 0.057400736060311666
+    ELSE:
+      IF minimum assignment wall distance <= 0.069444445893168449:
+        return -0.031764414256890493
+      ELSE:
+        return 0.10639076884130853
+  ELSE:
+    IF legal actions <= 0.375:
+      IF player on goal <= 0.5:
+        return 0.050751761959418384
+      ELSE:
+        return 0.01906360199375768
+    ELSE:
+      IF box-wall adjacencies <= 0.3125:
+        return 0.048102937954632913
+      ELSE:
+        return 0.051502179028229941
+Tree 30
+  IF boxes on static dead squares <= 0.25:
+    IF box-wall adjacencies <= 0.1875:
+      IF box-wall adjacencies <= 0.0625:
+        return -0.12796688926189406
+      ELSE:
+        return -0.062905408710896227
+    ELSE:
+      IF minimum assignment Manhattan distance <= 0.041666666977107525:
+        return -0.10129099875219176
+      ELSE:
+        return 0.043570122024229836
+  ELSE:
+    IF reachable floor fraction <= 0.82932692766189575:
+      IF reachable push positions <= 0.1875:
+        return 0.042072062810679038
+      ELSE:
+        return 0.054318274666808962
+    ELSE:
+      IF box-wall adjacencies <= 0.3125:
+        return 0.038493878859041347
+      ELSE:
+        return 0.046308869391652414
+Tree 31
+  IF boxes on static dead squares <= 0.25:
+    IF reachable floor fraction <= 0.82932692766189575:
+      IF minimum assignment wall distance <= 0.069444445893168449:
+        return -0.061475556815622862
+      ELSE:
+        return 0.12055058026380383
+    ELSE:
+      IF reachable push positions <= 0.125:
+        return 0.11848462149143246
+      ELSE:
+        return -0.063974863549529748
+  ELSE:
+    IF reachable floor fraction <= 0.13809524476528168:
+      IF minimum assignment wall distance <= 0.097222223877906799:
+        return 0.072944750632432109
+      ELSE:
+        return 0.047904190022628995
+    ELSE:
+      IF reachable floor fraction <= 0.17692308127880096:
+        return -0.0029670937070775394
+      ELSE:
+        return 0.040337442136685005

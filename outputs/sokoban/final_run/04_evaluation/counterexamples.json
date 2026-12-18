@@ -1,0 +1,903 @@
+[
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#   $#\n#  . #\n######",
+    "chosen_action": "down",
+    "shortest_distance": 12,
+    "next_distance": 13,
+    "optimal_actions": [
+      "right"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n# @ ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 5,
+    "next_distance": 6,
+    "optimal_actions": [
+      "left"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n# @ ##\n# $ *#\n#    #\n#  . #\n######",
+    "chosen_action": "left",
+    "shortest_distance": 5,
+    "next_distance": 6,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n# @ ##\n# $ .#\n#   $#\n#  . #\n######",
+    "chosen_action": "left",
+    "shortest_distance": 11,
+    "next_distance": 12,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n# @ ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 8,
+    "optimal_actions": [
+      "down",
+      "left"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n# @ ##\n#  $.#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n#   .#\n# $$ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 10,
+    "next_distance": 11,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "level": 0,
+    "initial": "######\n# @ ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 5,
+    "next_distance": 6,
+    "optimal_actions": [
+      "left"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $*#\n#    #\n#  . #\n######",
+    "chosen_action": "down",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "right"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "board_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#   *#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "move_tree",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#  $ #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 4,
+    "next_distance": 5,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 8,
+    "next_distance": 9,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n# $ .#\n#    #\n#  * #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 3,
+    "next_distance": 4,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n# $  #\n#  . #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 6,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "level": 0,
+    "initial": "######\n#@  ##\n#  $.#\n#    #\n# $. #\n######",
+    "chosen_action": "right",
+    "shortest_distance": 7,
+    "next_distance": 7,
+    "optimal_actions": [
+      "down"
+    ]
+  }
+]

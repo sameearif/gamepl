@@ -1,0 +1,84 @@
+{
+  "plan": {
+    "teacher_seeds": [
+      42,
+      7,
+      123
+    ],
+    "episodes": 10000,
+    "device": "cpu",
+    "games": 200,
+    "search_depth": 3,
+    "collection_games": 1000,
+    "verification_plies": 4,
+    "collection_seed": 121212,
+    "split_seed": 343434,
+    "evaluation_seed": 95959,
+    "fresh_check_seed": 96969,
+    "hidden_units": 64,
+    "batch_size": 128,
+    "discount": 0.99,
+    "learning_rate": 0.001,
+    "replay_capacity": 50000,
+    "target_sync_updates": 250,
+    "updates_per_episode": 2,
+    "opponents": "30% random, 40% randomized safe tactical, 30% randomized depth-2 search",
+    "methods": [
+      "board_cells",
+      "move_tactics",
+      "squared_error_ensemble",
+      "ranking_ensemble"
+    ],
+    "board_depths": [
+      4,
+      8,
+      12
+    ],
+    "move_depths": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "ensemble_depths": [
+      1,
+      2,
+      3
+    ],
+    "ensemble_stages": [
+      5,
+      10,
+      20
+    ],
+    "boosting_rate": 0.5,
+    "source_sha256": "1159b37a588c4b9b4c188a077958b616d2ed5511b489292a8ab19f48347d6fd3",
+    "software": {
+      "Python": "3.11.15",
+      "Platform": "macOS-26.5.1-arm64-arm-64bit",
+      "pygame": "2.6.1",
+      "torch": "2.15.0",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.9.1",
+      "matplotlib": "3.11.2"
+    },
+    "training_profile": "shared_tactical",
+    "algorithm": "Double DQN",
+    "bounded_values": true,
+    "architecture": "shared_tactical",
+    "tactical_ranking_weight": 1.0,
+    "sanity_sha256": "c8a2bdbbda0fcc2b3651e74133bb47d03e6e81814c5142d3738aba63434be159",
+    "prepared_benchmark": true,
+    "benchmark_plan_sha256": "df44a41ef971ce41265570a75b72ef81cfe75a731b5cff896e32ac91550305d0",
+    "baseline_run": "robust_run",
+    "quality_thresholds": {
+      "max_missed_win_rate": 0.15,
+      "max_unsafe_rate": 0.15,
+      "min_random_win_rate": 0.8,
+      "constructed_tactical_violations": 0
+    },
+    "training_search_depth": 2,
+    "tactical_restart_probability": 0.4,
+    "restart_mix": "60% empty board, 20% immediate-win positions, 20% blockable-threat positions"
+  },
+  "seed": 42
+}

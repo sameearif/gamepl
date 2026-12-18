@@ -1,0 +1,391 @@
+{
+  "boards": 4520,
+  "oracle_disagreements": 0,
+  "policies": [
+    {
+      "path": "seed_42/uniform/depth_2.json",
+      "outcome_errors": 1176,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/uniform/depth_4.json",
+      "outcome_errors": 997,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/uniform/depth_6.json",
+      "outcome_errors": 842,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/uniform/depth_8.json",
+      "outcome_errors": 730,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/uniform/depth_10.json",
+      "outcome_errors": 568,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/neural_q_spread/depth_2.json",
+      "outcome_errors": 1155,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/neural_q_spread/depth_4.json",
+      "outcome_errors": 1009,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/neural_q_spread/depth_6.json",
+      "outcome_errors": 900,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/neural_q_spread/depth_8.json",
+      "outcome_errors": 732,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/neural_q_spread/depth_10.json",
+      "outcome_errors": 563,
+      "worst_case_outcome_X_O": [
+        0,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/exact_value_spread_privileged/depth_2.json",
+      "outcome_errors": 1184,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/exact_value_spread_privileged/depth_4.json",
+      "outcome_errors": 1032,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/exact_value_spread_privileged/depth_6.json",
+      "outcome_errors": 921,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/exact_value_spread_privileged/depth_8.json",
+      "outcome_errors": 719,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/exact_value_spread_privileged/depth_10.json",
+      "outcome_errors": 554,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/uniform/depth_2.json",
+      "outcome_errors": 1190,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/uniform/depth_4.json",
+      "outcome_errors": 1001,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/uniform/depth_6.json",
+      "outcome_errors": 933,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/uniform/depth_8.json",
+      "outcome_errors": 751,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/uniform/depth_10.json",
+      "outcome_errors": 598,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/neural_q_spread/depth_2.json",
+      "outcome_errors": 1157,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/neural_q_spread/depth_4.json",
+      "outcome_errors": 1004,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/neural_q_spread/depth_6.json",
+      "outcome_errors": 892,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/neural_q_spread/depth_8.json",
+      "outcome_errors": 720,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/neural_q_spread/depth_10.json",
+      "outcome_errors": 550,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/exact_value_spread_privileged/depth_2.json",
+      "outcome_errors": 1190,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/exact_value_spread_privileged/depth_4.json",
+      "outcome_errors": 1028,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/exact_value_spread_privileged/depth_6.json",
+      "outcome_errors": 912,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/exact_value_spread_privileged/depth_8.json",
+      "outcome_errors": 755,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_7/exact_value_spread_privileged/depth_10.json",
+      "outcome_errors": 587,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/uniform/depth_2.json",
+      "outcome_errors": 1169,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/uniform/depth_4.json",
+      "outcome_errors": 973,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/uniform/depth_6.json",
+      "outcome_errors": 859,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/uniform/depth_8.json",
+      "outcome_errors": 687,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/uniform/depth_10.json",
+      "outcome_errors": 594,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/neural_q_spread/depth_2.json",
+      "outcome_errors": 1160,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/neural_q_spread/depth_4.json",
+      "outcome_errors": 967,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/neural_q_spread/depth_6.json",
+      "outcome_errors": 860,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/neural_q_spread/depth_8.json",
+      "outcome_errors": 695,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/neural_q_spread/depth_10.json",
+      "outcome_errors": 584,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/exact_value_spread_privileged/depth_2.json",
+      "outcome_errors": 1200,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/exact_value_spread_privileged/depth_4.json",
+      "outcome_errors": 1034,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/exact_value_spread_privileged/depth_6.json",
+      "outcome_errors": 939,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/exact_value_spread_privileged/depth_8.json",
+      "outcome_errors": 755,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_123/exact_value_spread_privileged/depth_10.json",
+      "outcome_errors": 617,
+      "worst_case_outcome_X_O": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "path": "seed_42/repaired.json",
+      "outcome_errors": 0,
+      "worst_case_outcome_X_O": [
+        0,
+        0
+      ]
+    },
+    {
+      "path": "seed_7/repaired.json",
+      "outcome_errors": 0,
+      "worst_case_outcome_X_O": [
+        0,
+        0
+      ]
+    },
+    {
+      "path": "seed_123/repaired.json",
+      "outcome_errors": 0,
+      "worst_case_outcome_X_O": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Exhaustive game graph from both initial seats; shared rules, independent bottom-up minimax evaluation"
+}

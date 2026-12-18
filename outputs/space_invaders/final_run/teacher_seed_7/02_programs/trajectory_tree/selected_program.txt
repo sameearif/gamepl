@@ -1,0 +1,160 @@
+trajectory_tree
+
+Joint actions: left, left+fire, stay, stay+fire, right, right+fire.
+Sum all vector leaf scores, multiply by rate, choose largest; lowest action index breaks ties.
+rate = 1.0. No reference-action override or search fallback is applied.
+Trajectory/clearance features are hand-designed; their computation is excluded from node counts.
+The supervised reference holds fire; these programs do not learn strategic fire timing.
+
+Tree 1
+  IF predicted aim error <= 0.0082804784178733826:
+    IF predicted aim error <= -0.0082928691990673542:
+      IF left threat clearance <= 0.0013309017522260547:
+        IF stay threat clearance <= -0.032110897824168205:
+          IF predicted aim error <= -0.034214706160128117:
+            IF fleet y <= 0.18129663914442062:
+              return [0.0, 1.0, 0.0, 0.0, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+          ELSE:
+            IF right threat clearance <= 0.81375107169151306:
+              return [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+            ELSE:
+              return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+        ELSE:
+          IF stay threat clearance <= -0.0111156334169209:
+            IF alive fraction <= 0.53333334624767303:
+              return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+            ELSE:
+              return [0.0, 1.0, 0.0, 0.0, 0.0, 0.0]
+          ELSE:
+            IF nearest alien x <= 0.16977106779813766:
+              return [0.0, 0.16666666666666666, 0.0, 0.8333333333333334, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+      ELSE:
+        IF predicted aim error <= -0.0084101036190986633:
+          IF predicted aim error <= -0.0086496616713702679:
+            IF left threat clearance <= 0.032759364694356918:
+              return [0.0, 0.847457627118644, 0.0, 0.15254237288135594, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.99679658302189, 0.0, 0.003203416978109984, 0.0, 0.0]
+          ELSE:
+            IF nearest threat x error <= 0.063986662775278091:
+              return [0.0, 0.948905109489051, 0.0, 0.051094890510948905, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.5909090909090909, 0.0, 0.4090909090909091, 0.0, 0.0]
+        ELSE:
+          IF alive fraction <= 0.96666666865348816:
+            IF fleet origin x <= 0.17225177586078644:
+              return [0.0, 0.4166666666666667, 0.0, 0.5833333333333334, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.8333333333333334, 0.0, 0.16666666666666666, 0.0, 0.0]
+          ELSE:
+            IF predicted aim error <= -0.0084023545496165752:
+              return [0.0, 0.5, 0.0, 0.5, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+    ELSE:
+      IF stay threat clearance <= 0.020146806724369526:
+        IF predicted aim error <= -0.00011778480984503403:
+          IF left threat clearance <= 0.0063854380277916789:
+            IF right threat clearance <= -0.027712204027920961:
+              return [0.0, 0.6666666666666666, 0.0, 0.3333333333333333, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.025, 0.0, 0.075, 0.0, 0.9]
+          ELSE:
+            IF stay threat clearance <= -0.0062706132885068655:
+              return [0.0, 0.9604863221884499, 0.0, 0.00911854103343465, 0.0, 0.030395136778115502]
+            ELSE:
+              return [0.0, 0.56, 0.0, 0.44, 0.0, 0.0]
+        ELSE:
+          IF right threat clearance <= 0.015925204381346703:
+            IF left threat clearance <= 0.37430581450462341:
+              return [0.0, 0.9473684210526315, 0.0, 0.02631578947368421, 0.0, 0.02631578947368421]
+            ELSE:
+              return [0.0, 0.4166666666666667, 0.0, 0.5833333333333334, 0.0, 0.0]
+          ELSE:
+            IF stay threat clearance <= -0.025198251940310001:
+              return [0.0, 0.012658227848101266, 0.0, 0.0, 0.0, 0.9873417721518988]
+            ELSE:
+              return [0.0, 0.0, 0.0, 0.22950819672131148, 0.0, 0.7704918032786885]
+      ELSE:
+        IF predicted aim error <= 0.0079886638559401035:
+          IF predicted aim error <= -0.0081401541829109192:
+            IF fleet direction <= 0:
+              return [0.0, 0.0967741935483871, 0.0, 0.9032258064516129, 0.0, 0.0]
+            ELSE:
+              return [0.0, 0.7407407407407407, 0.0, 0.25925925925925924, 0.0, 0.0]
+          ELSE:
+            IF stay threat clearance <= 0.063713803887367249:
+              return [0.0, 0.08280254777070063, 0.0, 0.7961783439490446, 0.0, 0.12101910828025478]
+            ELSE:
+              return [0.0, 0.0008658008658008658, 0.0, 0.9981240981240981, 0.0, 0.00101010101010101]
+        ELSE:
+          IF fleet direction <= 0:
+            IF enemy shot speed <= 0.53115376830101013:
+              return [0.0, 0.0, 0.0, 0.4583333333333333, 0.0, 0.5416666666666666]
+            ELSE:
+              return [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+          ELSE:
+            IF alive fraction <= 0.4305555522441864:
+              return [0.0, 0.0, 0.0, 0.7169811320754716, 0.0, 0.2830188679245283]
+            ELSE:
+              return [0.0, 0.0, 0.0, 0.9850746268656716, 0.0, 0.014925373134328358]
+  ELSE:
+    IF right threat clearance <= -0.0016308051199303009:
+      IF stay threat clearance <= 0.015677676419727504:
+        IF left threat clearance <= 0.29103562235832214:
+          IF predicted aim error <= 0.05257965624332428:
+            return [0.0, 1.0, 0.0, 0.0, 0.0, 0.0]
+          ELSE:
+            return [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+        ELSE:
+          IF nearest alien x <= 0.80906170606613159:
+            return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+          ELSE:
+            return [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+      ELSE:
+        return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+    ELSE:
+      IF predicted aim error <= 0.0084105818532407284:
+        IF nearest threat x error <= -0.12147171795368195:
+          IF lowest alien y <= 0.23197927325963974:
+            return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+          ELSE:
+            IF left threat clearance <= 0.83819440007209778:
+              return [0.0, 0.0, 0.0, 0.2, 0.0, 0.8]
+            ELSE:
+              return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+        ELSE:
+          IF alive fraction <= 0.97222220897674561:
+            IF enemy shot speed <= 0.5943571925163269:
+              return [0.0, 0.0, 0.0, 0.10909090909090909, 0.0, 0.8909090909090909]
+            ELSE:
+              return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+          ELSE:
+            IF nearest alien x <= 0.49894089996814728:
+              return [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+            ELSE:
+              return [0.0, 0.0, 0.0, 0.8571428571428571, 0.0, 0.14285714285714285]
+      ELSE:
+        IF right threat clearance <= 0.029831826686859131:
+          IF stay threat clearance <= 0.20185339450836182:
+            IF nearest alien x <= 0.79379439353942871:
+              return [0.0, 0.2222222222222222, 0.0, 0.2222222222222222, 0.0, 0.5555555555555556]
+            ELSE:
+              return [0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+          ELSE:
+            return [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+        ELSE:
+          IF predicted aim error <= 0.0089712576009333134:
+            IF nearest threat x error <= -0.07520773634314537:
+              return [0.0, 0.0, 0.0, 0.32558139534883723, 0.0, 0.6744186046511628]
+            ELSE:
+              return [0.0, 0.0, 0.0, 0.015105740181268883, 0.0, 0.9848942598187311]
+          ELSE:
+            IF left threat clearance <= -0.10036467760801315:
+              return [0.0, 0.0, 0.0, 0.03773584905660377, 0.0, 0.9622641509433962]
+            ELSE:
+              return [0.0, 0.0, 0.0, 0.0008488964346349745, 0.0, 0.9991511035653651]

@@ -1,0 +1,420 @@
+{
+  "neural_teacher": [
+    {
+      "learner_starts": true,
+      "reward": -1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . .",
+          "column": 4,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . . X . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . X X O . .",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / X O X X O . .",
+          "column": 7,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / X O X X O . X",
+          "column": 2,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . X O O . . . / X O X X O . X",
+          "column": 4,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . X . . . / . . O O . . . / . X O O . . . / X O X X O . X",
+          "column": 7,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . X . . . / . . O O . . . / . X O O O . X / X O X X O . X",
+          "column": 7,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . X . . O / . . O O . . X / . X O O O . X / X O X X O . X",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . O X . . O / . . O O . . X / X X O O O . X / X O X X O . X",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": -1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . X O . . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / . . X O X . .",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O O . . / X . X O X . .",
+          "column": 4,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . X . . . / O . O O O . . / X . X O X . .",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / X . O X . . . / O . O O O . . / X . X O X . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / O . . . . . . / X . O X X . . / O . O O O . . / X . X O X . .",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / X . . . . . . / O . . . . . . / X . O X X . . / O . O O O . . / X O X O X . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        }
+      ]
+    }
+  ],
+  "board_cells": [
+    {
+      "learner_starts": true,
+      "reward": -1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O . . . . / . . X . . . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O . . . . / . . X O X . .",
+          "column": 7,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / . . X O X . X",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . O O X . . / . . X O X . X",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": true
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": -1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . X O . . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / . . X O X . .",
+          "column": 7,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O O . . / . . X O X . X",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . X . . / . . O O O . . / . O X O X . X",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": true
+        }
+      ]
+    }
+  ],
+  "move_tactics": [
+    {
+      "learner_starts": true,
+      "reward": 1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O . . . . / . . X . . . .",
+          "column": 4,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / . . X X . . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . O O . . . / . . X X X . .",
+          "column": 2,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": -1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . X O . . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / . . X O X . .",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O O . . / X . X O X . .",
+          "column": 7,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O O . . / X O X O X . X",
+          "column": 2,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . X O O O . . / X O X O X . X",
+          "column": 4,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . X . . . / . . O O . . . / . X O O O . . / X O X O X . X",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . O X . . . / . . O O . . . / X X O O O . . / X O X O X . X",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        }
+      ]
+    }
+  ],
+  "squared_error_ensemble": [
+    {
+      "learner_starts": true,
+      "reward": 1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O . . . . / . . X . . . .",
+          "column": 4,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / . . X X . . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . O O . . . / . . X X X . .",
+          "column": 2,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": -1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . X O . . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / . . X O X . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . X O . . . / . . O O . . . / . . X O X . .",
+          "column": 4,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . X . . . / . . X O . . . / . . O O O . . / . . X O X . .",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . O X . . . / . . X O . . . / . . O O O . . / X . X O X . .",
+          "column": 6,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        }
+      ]
+    }
+  ],
+  "ranking_ensemble": [
+    {
+      "learner_starts": true,
+      "reward": 1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O . . . . / . . X . . . .",
+          "column": 4,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / . . X X . . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . O O . . . / . . X X X . .",
+          "column": 2,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": -1.0,
+      "decisions": [
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . .",
+          "column": 3,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / . . X O . . .",
+          "column": 5,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O . . . / . . X O X . .",
+          "column": 1,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": false
+        },
+        {
+          "board": ". . . . . . . / . . . . . . . / . . . . . . . / . . . . . . . / . . O O O . . / X . X O X . .",
+          "column": 2,
+          "missed_immediate_win": false,
+          "allowed_avoidable_immediate_loss": true
+        }
+      ]
+    }
+  ]
+}

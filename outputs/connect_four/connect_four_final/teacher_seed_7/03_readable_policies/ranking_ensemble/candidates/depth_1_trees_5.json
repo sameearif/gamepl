@@ -1,0 +1,60 @@
+{
+  "language_version": 1,
+  "game": "connect_four",
+  "name": "Ranking move ensemble (comparison)",
+  "method": "ranking_ensemble",
+  "kind": "move_scores",
+  "rate": 0.5,
+  "trees": [
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.023909405821412273
+      },
+      "right": {
+        "score": 0.5136658972386136
+      }
+    },
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.0175484772903667
+      },
+      "right": {
+        "score": 0.6326537574608664
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.022002267646983948
+      },
+      "right": {
+        "score": 0.4726932420064913
+      }
+    },
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.016188188874786045
+      },
+      "right": {
+        "score": 0.5836129453660698
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.020044834518508373
+      },
+      "right": {
+        "score": 0.4306400579276981
+      }
+    }
+  ]
+}

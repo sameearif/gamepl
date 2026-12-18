@@ -1,0 +1,10 @@
+Player,Random opponent: wins,Random opponent: draws,Random opponent: losses,Perfect opponent: wins,Perfect opponent: draws,Perfect opponent: losses,Descriptive test agreement
+Random Reference,406,146,448,0,95,905,Not applicable
+Perfect Reference,913,87,0,0,1000,0,Not applicable
+Neural Teacher,913,40,47,0,1000,0,Not applicable
+Board tree: cell values,849,49,102,0,500,500,65.29%
+Board tree: tactical features,880,104,16,0,1000,0,63.81%
+Move-scoring tree: basic tactics,907,86,7,0,1000,0,70.75%
+Move-scoring tree: after-move threats,907,83,10,0,500,500,70.31%
+Tree ensemble: squared-error objective,897,97,6,0,1000,0,70.46%
+Tree ensemble: ranking objective,909,66,25,0,500,500,70.75%

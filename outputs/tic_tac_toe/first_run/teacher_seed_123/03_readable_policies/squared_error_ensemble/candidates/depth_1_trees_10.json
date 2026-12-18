@@ -1,0 +1,110 @@
+{
+  "language_version": 1,
+  "name": "Tree ensemble: squared-error objective",
+  "method": "squared_error_ensemble",
+  "kind": "move_scoring_program",
+  "features": "move_after_effects",
+  "learning_rate": 0.5,
+  "trees": [
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.1871502367628067
+      },
+      "right": {
+        "score": 0.725
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.05275061036348846
+      },
+      "right": {
+        "score": 0.3846651905081777
+      }
+    },
+    {
+      "feature": 7,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.16477363868758577
+      },
+      "right": {
+        "score": -0.04386027945218584
+      }
+    },
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.003775979363971607
+      },
+      "right": {
+        "score": 0.18362938762756922
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.018841666151799455
+      },
+      "right": {
+        "score": 0.11894649923853852
+      }
+    },
+    {
+      "feature": 4,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.010509105509618541
+      },
+      "right": {
+        "score": 0.15094807841466767
+      }
+    },
+    {
+      "feature": 6,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.03725702425461498
+      },
+      "right": {
+        "score": -0.03791391820735898
+      }
+    },
+    {
+      "feature": 7,
+      "threshold": 0.5,
+      "left": {
+        "score": 0.029272493529713742
+      },
+      "right": {
+        "score": -0.030469976508786356
+      }
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.013124764657973997
+      },
+      "right": {
+        "score": 0.040718977580090306
+      }
+    },
+    {
+      "feature": 4,
+      "threshold": 0.5,
+      "left": {
+        "score": -0.006045220228424746
+      },
+      "right": {
+        "score": 0.049157676356576474
+      }
+    }
+  ]
+}

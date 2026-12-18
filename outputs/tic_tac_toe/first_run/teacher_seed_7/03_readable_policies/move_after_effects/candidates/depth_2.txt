@@ -1,0 +1,22 @@
+Move-scoring tree: after-move threats
+=====================================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+For each legal move, evaluate every score tree below.
+Final move score = 1 x sum of tree scores.
+Choose the legal move with the largest final score.
+
+Tree 1
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            score = 0.123394
+        ELSE:
+            score = 0.461903
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            score = 0.650841
+        ELSE:
+            score = 0.862628

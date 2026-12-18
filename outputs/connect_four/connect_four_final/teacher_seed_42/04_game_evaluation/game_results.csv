@@ -1,0 +1,28 @@
+Player,Opponent,Wins,Draws,Losses,Losses when playing first,Losses when playing second,Illegal forfeits
+Neural teacher,random,200,0,0,0,0,0
+Neural teacher,tactical,100,0,100,0,100,0
+Neural teacher,bounded_search,0,0,200,100,100,0
+Neural teacher,randomized_tactical,110,15,75,25,50,0
+Neural teacher,randomized_search,0,0,200,100,100,0
+Board-cell tree (control),random,143,0,57,30,27,0
+Board-cell tree (control),tactical,0,0,200,100,100,0
+Board-cell tree (control),bounded_search,0,0,200,100,100,0
+Board-cell tree (control),randomized_tactical,3,0,197,99,98,0
+Board-cell tree (control),randomized_search,0,0,200,100,100,0
+Shared tactical move tree,random,195,0,5,3,2,0
+Shared tactical move tree,tactical,0,100,100,0,100,0
+Shared tactical move tree,bounded_search,100,0,100,0,100,0
+Shared tactical move tree,randomized_tactical,50,9,141,56,85,0
+Shared tactical move tree,randomized_search,51,0,149,49,100,0
+Squared-error move ensemble,random,199,0,1,0,1,0
+Squared-error move ensemble,tactical,0,0,200,100,100,0
+Squared-error move ensemble,bounded_search,100,0,100,0,100,0
+Squared-error move ensemble,randomized_tactical,115,17,68,23,45,0
+Squared-error move ensemble,randomized_search,44,0,156,56,100,0
+Ranking move ensemble (comparison),random,194,0,6,2,4,0
+Ranking move ensemble (comparison),tactical,0,0,200,100,100,0
+Ranking move ensemble (comparison),bounded_search,100,0,100,0,100,0
+Ranking move ensemble (comparison),randomized_tactical,48,7,145,64,81,0
+Ranking move ensemble (comparison),randomized_search,51,0,149,49,100,0
+Board-cell tree WITHOUT masking,random,120,0,80,38,42,65
+Board-cell tree WITHOUT masking,bounded_search,0,0,200,100,100,0

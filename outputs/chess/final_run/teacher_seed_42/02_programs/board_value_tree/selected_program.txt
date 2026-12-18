@@ -1,0 +1,1198 @@
+board_value_tree
+
+value = rate * sum(scalar tree leaves), interpreted as distance/32.
+rate = 1.0
+Features are computed after D4 canonicalization; no reference distances are features.
+Terminal checkmate gets value 0; stalemate/KK get 48. Nonterminal estimates are clipped to [.01,47.99] plies.
+Generate legal moves and two-ply replies; White minimizes worst-case distance, Black maximizes best-case distance.
+Actual position repetition adds +48 for White or -48 for Black. Fixed piece/destination order breaks ties.
+CERTIFIED MODE FIRST restricts candidates to exact tablebase-optimal moves. It requires runtime oracle access.
+UNSHIELDED MODE uses no tablebase. Both modes use this full two-ply/history wrapper, outside tree-node counts.
+
+Tree 1
+  IF black to move <= 0.5:
+    IF black king at square 0 <= 0.5:
+      IF black king at square 8 <= 0.5:
+        IF white king at square 19 <= 0.5:
+          IF white king at square 27 <= 0.5:
+            IF black king at square 16 <= 0.5:
+              IF black king at square 1 <= 0.5:
+                IF black king at square 7 <= 0.5:
+                  IF black king at square 6 <= 0.5:
+                    IF black king at square 5 <= 0.5:
+                      IF white king at square 18 <= 0.5:
+                        IF black king at square 15 <= 0.5:
+                          return 0.67464931950065632
+                        ELSE:
+                          return 0.44000616057642866
+                      ELSE:
+                        IF black king at square 2 <= 0.5:
+                          return 0.55916244574448359
+                        ELSE:
+                          return 0.058677234553865025
+                    ELSE:
+                      IF white king at square 0 <= 0.5:
+                        IF white king at square 11 <= 0.5:
+                          return 0.4112397359477149
+                        ELSE:
+                          return 0.25904405241211254
+                      ELSE:
+                        IF white rook at square 10 <= 0.5:
+                          return 0.59372226595878597
+                        ELSE:
+                          return 0.38295125961303711
+                  ELSE:
+                    IF white king at square 3 <= 0.5:
+                      IF white king at square 11 <= 0.5:
+                        IF white king at square 2 <= 0.5:
+                          return 0.46608733938586328
+                        ELSE:
+                          return 0.37509165883064272
+                      ELSE:
+                        IF white rook at square 55 <= 0.5:
+                          return 0.28606555101118591
+                        ELSE:
+                          return 0.38433727622032166
+                    ELSE:
+                      IF white rook at square 55 <= 0.5:
+                        IF white rook at square 31 <= 0.5:
+                          return 0.27592217094368404
+                        ELSE:
+                          return 0.37912052869796753
+                      ELSE:
+                        return 0.4068324863910675
+                ELSE:
+                  IF white king at square 0 <= 0.5:
+                    IF white king at square 11 <= 0.5:
+                      IF white king at square 3 <= 0.5:
+                        IF white king at square 1 <= 0.5:
+                          return 0.37624106879504221
+                        ELSE:
+                          return 0.43012588620185854
+                      ELSE:
+                        IF white rook at square 30 <= 0.5:
+                          return 0.2780890149228713
+                        ELSE:
+                          return 0.22975502908229828
+                    ELSE:
+                      IF white rook at square 54 <= 0.5:
+                        IF white rook at square 10 <= 0.5:
+                          return 0.27526229970595417
+                        ELSE:
+                          return 0.21093150973320007
+                      ELSE:
+                        return 0.19934263825416565
+                  ELSE:
+                    IF white rook at square 12 <= 0.5:
+                      IF white rook at square 9 <= 0.5:
+                        IF white rook at square 27 <= 0.5:
+                          return 0.55917207002639768
+                        ELSE:
+                          return 0.4973834753036499
+                      ELSE:
+                        return 0.42287370562553406
+                    ELSE:
+                      return 0.419168621301651
+              ELSE:
+                IF white king at square 3 <= 0.5:
+                  IF white king at square 18 <= 0.5:
+                    IF white rook at square 50 <= 0.5:
+                      IF white rook at square 18 <= 0.5:
+                        IF white rook at square 26 <= 0.5:
+                          return 0.15546799451112747
+                        ELSE:
+                          return 0.22999212145805359
+                      ELSE:
+                        return 0.23982225358486176
+                    ELSE:
+                      return 0.24534478783607483
+                  ELSE:
+                    IF white rook at square 19 <= 0.5:
+                      IF white rook at square 14 <= 0.5:
+                        IF white rook at square 15 <= 0.5:
+                          return 0.10152189540011543
+                        ELSE:
+                          return 0.14440740644931793
+                      ELSE:
+                        return 0.14956209063529968
+                    ELSE:
+                      return 0.15117731690406799
+                ELSE:
+                  IF white rook at square 50 <= 0.5:
+                    IF white rook at square 42 <= 0.5:
+                      IF white rook at square 40 <= 0.5:
+                        IF white rook at square 58 <= 0.5:
+                          return 0.22882435865261974
+                        ELSE:
+                          return 0.3346523642539978
+                      ELSE:
+                        return 0.34737417101860046
+                    ELSE:
+                      return 0.35267612338066101
+                  ELSE:
+                    return 0.35678043961524963
+            ELSE:
+              IF white king at square 10 <= 0.5:
+                IF white king at square 18 <= 0.5:
+                  IF white king at square 11 <= 0.5:
+                    IF white rook at square 26 <= 0.5:
+                      IF white king at square 3 <= 0.5:
+                        IF white king at square 2 <= 0.5:
+                          return 0.5096201250950495
+                        ELSE:
+                          return 0.38227597344666719
+                      ELSE:
+                        IF white rook at square 30 <= 0.5:
+                          return 0.37327779128270988
+                        ELSE:
+                          return 0.098170965909957886
+                    ELSE:
+                      IF white king at square 1 <= 0.5:
+                        return 0.10809890180826187
+                      ELSE:
+                        return 0.10066647082567215
+                  ELSE:
+                    IF white rook at square 49 <= 0.5:
+                      IF white rook at square 9 <= 0.5:
+                        IF white rook at square 2 <= 0.5:
+                          return 0.14814446006829923
+                        ELSE:
+                          return 0.35213789343833923
+                      ELSE:
+                        return 0.39906498789787292
+                    ELSE:
+                      return 0.41091623902320862
+                ELSE:
+                  IF white rook at square 23 <= 0.5:
+                    IF white rook at square 19 <= 0.5:
+                      IF white rook at square 22 <= 0.5:
+                        IF white rook at square 20 <= 0.5:
+                          return 0.045276521572044919
+                        ELSE:
+                          return 0.081247992813587189
+                      ELSE:
+                        return 0.094448968768119812
+                    ELSE:
+                      return 0.099198944866657257
+                  ELSE:
+                    return 0.1094571053981781
+              ELSE:
+                IF white rook at square 1 <= 0.5:
+                  IF white rook at square 41 <= 0.5:
+                    IF white rook at square 30 <= 0.5:
+                      IF white rook at square 15 <= 0.5:
+                        IF white rook at square 13 <= 0.5:
+                          return 0.10674440729267456
+                        ELSE:
+                          return 0.13144028186798096
+                      ELSE:
+                        return 0.1425575315952301
+                    ELSE:
+                      return 0.039211072027683258
+                  ELSE:
+                    return 0.33889144659042358
+                ELSE:
+                  return 0.3633255660533905
+          ELSE:
+            IF black king at square 24 <= 0.5:
+              IF black king at square 16 <= 0.5:
+                IF black king at square 1 <= 0.5:
+                  IF black king at square 2 <= 0.5:
+                    IF black king at square 32 <= 0.5:
+                      IF black king at square 37 <= 0.5:
+                        IF black king at square 3 <= 0.5:
+                          return 0.46160569958719594
+                        ELSE:
+                          return 0.19861149255718505
+                      ELSE:
+                        IF white rook at square 46 <= 0.5:
+                          return 0.67234015006285452
+                        ELSE:
+                          return 0.70996242761611938
+                    ELSE:
+                      IF white rook at square 2 <= 0.5:
+                        IF white rook at square 10 <= 0.5:
+                          return 0.16432179936340877
+                        ELSE:
+                          return 0.2517160177230835
+                      ELSE:
+                        return 0.25369915366172791
+                  ELSE:
+                    IF white rook at square 9 <= 0.5:
+                      IF white rook at square 21 <= 0.5:
+                        IF white rook at square 19 <= 0.5:
+                          return 0.17806527391076088
+                        ELSE:
+                          return 0.23108558356761932
+                      ELSE:
+                        return 0.23911149799823761
+                    ELSE:
+                      return 0.30462560057640076
+                ELSE:
+                  IF white rook at square 18 <= 0.5:
+                    IF white rook at square 28 <= 0.5:
+                      IF white rook at square 39 <= 0.5:
+                        IF white rook at square 15 <= 0.5:
+                          return 0.18441179394721985
+                        ELSE:
+                          return 0.16098587214946747
+                      ELSE:
+                        return 0.15724606812000275
+                    ELSE:
+                      return 0.15397903323173523
+                  ELSE:
+                    return 0.30962377786636353
+              ELSE:
+                IF white rook at square 1 <= 0.5:
+                  IF white rook at square 13 <= 0.5:
+                    IF white rook at square 14 <= 0.5:
+                      IF white rook at square 3 <= 0.5:
+                        IF white rook at square 4 <= 0.5:
+                          return 0.14395362138748169
+                        ELSE:
+                          return 0.1354084312915802
+                      ELSE:
+                        return 0.15251696109771729
+                    ELSE:
+                      return 0.11325503140687943
+                  ELSE:
+                    return 0.098354935646057129
+                ELSE:
+                  return 0.24326638877391815
+            ELSE:
+              IF white rook at square 1 <= 0.5:
+                IF white rook at square 37 <= 0.5:
+                  IF white rook at square 39 <= 0.5:
+                    IF white rook at square 22 <= 0.5:
+                      IF white rook at square 46 <= 0.5:
+                        IF white rook at square 14 <= 0.5:
+                          return 0.15093868332249777
+                        ELSE:
+                          return 0.17102263867855072
+                      ELSE:
+                        return 0.11584199219942093
+                    ELSE:
+                      return 0.11332574486732483
+                  ELSE:
+                    return 0.093827232718467712
+                ELSE:
+                  return 0.071973338723182678
+              ELSE:
+                return 0.27173799276351929
+        ELSE:
+          IF black king at square 3 <= 0.5:
+            IF black king at square 2 <= 0.5:
+              IF black king at square 4 <= 0.5:
+                IF black king at square 16 <= 0.5:
+                  IF black king at square 24 <= 0.5:
+                    IF black king at square 1 <= 0.5:
+                      IF black king at square 9 <= 0.5:
+                        IF black king at square 7 <= 0.5:
+                          return 0.52506067721555783
+                        ELSE:
+                          return 0.27268396897448433
+                      ELSE:
+                        IF white rook at square 6 <= 0.5:
+                          return 0.27505513197845882
+                        ELSE:
+                          return 0.32425364851951599
+                    ELSE:
+                      IF white rook at square 50 <= 0.5:
+                        IF white rook at square 8 <= 0.5:
+                          return 0.16460655416761125
+                        ELSE:
+                          return 0.21145607531070709
+                      ELSE:
+                        return 0.21894128620624542
+                  ELSE:
+                    IF white rook at square 10 <= 0.5:
+                      IF white rook at square 57 <= 0.5:
+                        IF white rook at square 33 <= 0.5:
+                          return 0.15780203122841685
+                        ELSE:
+                          return 0.31243172287940979
+                      ELSE:
+                        return 0.36588382720947266
+                    ELSE:
+                      return 0.37359210848808289
+                ELSE:
+                  IF white rook at square 2 <= 0.5:
+                    IF white rook at square 1 <= 0.5:
+                      IF white rook at square 26 <= 0.5:
+                        IF white rook at square 27 <= 0.5:
+                          return 0.15946953429987556
+                        ELSE:
+                          return 0.092349454760551453
+                      ELSE:
+                        return 0.083176828920841217
+                    ELSE:
+                      return 0.2795962393283844
+                  ELSE:
+                    return 0.31873971223831177
+              ELSE:
+                IF white rook at square 15 <= 0.5:
+                  IF white rook at square 14 <= 0.5:
+                    IF white rook at square 16 <= 0.5:
+                      IF white rook at square 9 <= 0.5:
+                        IF white rook at square 23 <= 0.5:
+                          return 0.092132162768393755
+                        ELSE:
+                          return 0.1465098112821579
+                      ELSE:
+                        return 0.21064142882823944
+                    ELSE:
+                      return 0.22152708470821381
+                  ELSE:
+                    return 0.24965883791446686
+                ELSE:
+                  return 0.29574713110923767
+            ELSE:
+              IF white rook at square 22 <= 0.5:
+                IF white rook at square 15 <= 0.5:
+                  IF white rook at square 21 <= 0.5:
+                    IF white rook at square 17 <= 0.5:
+                      IF white rook at square 30 <= 0.5:
+                        IF white rook at square 27 <= 0.5:
+                          return 0.10334740097031873
+                        ELSE:
+                          return 0.12476386874914169
+                      ELSE:
+                        return 0.074302248656749725
+                    ELSE:
+                      return 0.067779622972011566
+                  ELSE:
+                    return 0.17482922971248627
+                ELSE:
+                  return 0.17579738795757294
+              ELSE:
+                return 0.18153125047683716
+          ELSE:
+            IF white rook at square 10 <= 0.5:
+              IF white rook at square 18 <= 0.5:
+                IF white rook at square 9 <= 0.5:
+                  IF white rook at square 15 <= 0.5:
+                    IF white rook at square 35 <= 0.5:
+                      IF white rook at square 24 <= 0.5:
+                        IF white rook at square 56 <= 0.5:
+                          return 0.030281288859744866
+                        ELSE:
+                          return 0.040278069674968719
+                      ELSE:
+                        return 0.052827104926109314
+                    ELSE:
+                      return 0.062177393585443497
+                  ELSE:
+                    return 0.068272389471530914
+                ELSE:
+                  return 0.077440090477466583
+              ELSE:
+                return 0.081413909792900085
+            ELSE:
+              return 0.16244761645793915
+      ELSE:
+        IF white king at square 10 <= 0.5:
+          IF white rook at square 57 <= 0.5:
+            IF white rook at square 49 <= 0.5:
+              IF white king at square 18 <= 0.5:
+                IF white king at square 2 <= 0.5:
+                  IF white rook at square 41 <= 0.5:
+                    IF white rook at square 1 <= 0.5:
+                      IF white rook at square 4 <= 0.5:
+                        IF white rook at square 17 <= 0.5:
+                          return 0.14968220439429084
+                        ELSE:
+                          return 0.12094169855117798
+                      ELSE:
+                        return 0.10069753229618073
+                    ELSE:
+                      return 0.25642383098602295
+                  ELSE:
+                    IF white king at square 3 <= 0.5:
+                      IF white king at square 11 <= 0.5:
+                        return 0.13827961683273315
+                      ELSE:
+                        return 0.13950711488723755
+                    ELSE:
+                      return 0.39957189559936523
+                ELSE:
+                  IF white rook at square 33 <= 0.5:
+                    IF white rook at square 18 <= 0.5:
+                      IF white rook at square 21 <= 0.5:
+                        IF white rook at square 19 <= 0.5:
+                          return 0.097748773501199829
+                        ELSE:
+                          return 0.054534316062927246
+                      ELSE:
+                        return 0.050820372998714447
+                    ELSE:
+                      return 0.039306506514549255
+                  ELSE:
+                    return 0.29291659593582153
+              ELSE:
+                IF white rook at square 1 <= 0.5:
+                  IF white rook at square 19 <= 0.5:
+                    IF white rook at square 20 <= 0.5:
+                      IF white rook at square 21 <= 0.5:
+                        IF white rook at square 23 <= 0.5:
+                          return 0.065222583178962984
+                        ELSE:
+                          return 0.08986644446849823
+                      ELSE:
+                        return 0.096856109797954559
+                    ELSE:
+                      return 0.10756886005401611
+                  ELSE:
+                    return 0.11289986222982407
+                ELSE:
+                  return 0.11877354234457016
+            ELSE:
+              IF white king at square 19 <= 0.5:
+                IF white king at square 3 <= 0.5:
+                  return 0.40297526121139526
+                ELSE:
+                  return 0.40718120336532593
+              ELSE:
+                return 0.14668534696102142
+          ELSE:
+            IF white king at square 19 <= 0.5:
+              IF white king at square 3 <= 0.5:
+                return 0.41831144690513611
+              ELSE:
+                return 0.40759238600730896
+            ELSE:
+              return 0.1652635931968689
+        ELSE:
+          IF white rook at square 2 <= 0.5:
+            IF white rook at square 33 <= 0.5:
+              IF white rook at square 49 <= 0.5:
+                IF white rook at square 15 <= 0.5:
+                  IF white rook at square 52 <= 0.5:
+                    IF white rook at square 43 <= 0.5:
+                      IF white rook at square 36 <= 0.5:
+                        IF white rook at square 21 <= 0.5:
+                          return 0.052814268556080367
+                        ELSE:
+                          return 0.038184534758329391
+                      ELSE:
+                        return 0.037861697375774384
+                    ELSE:
+                      return 0.037535924464464188
+                  ELSE:
+                    return 0.035601656883955002
+                ELSE:
+                  return 0.068524472415447235
+              ELSE:
+                return 0.079970903694629669
+            ELSE:
+              return 0.086001969873905182
+          ELSE:
+            return 0.11400819569826126
+    ELSE:
+      IF white king at square 10 <= 0.5:
+        IF white king at square 2 <= 0.5:
+          IF white king at square 27 <= 0.5:
+            IF white king at square 18 <= 0.5:
+              IF white rook at square 11 <= 0.5:
+                IF white rook at square 14 <= 0.5:
+                  IF white rook at square 10 <= 0.5:
+                    IF white rook at square 6 <= 0.5:
+                      IF white rook at square 15 <= 0.5:
+                        IF white rook at square 13 <= 0.5:
+                          return 0.10890765171101753
+                        ELSE:
+                          return 0.14210677891969681
+                      ELSE:
+                        IF white king at square 11 <= 0.5:
+                          return 0.11906128376722336
+                        ELSE:
+                          return 0.16551050543785095
+                    ELSE:
+                      return 0.16165681183338165
+                  ELSE:
+                    IF white king at square 11 <= 0.5:
+                      return 0.19465093314647675
+                    ELSE:
+                      return 0.12315566837787628
+                ELSE:
+                  IF white king at square 11 <= 0.5:
+                    IF white king at square 19 <= 0.5:
+                      return 0.14627896249294281
+                    ELSE:
+                      return 0.14237494766712189
+                  ELSE:
+                    return 0.1705913245677948
+              ELSE:
+                IF white king at square 19 <= 0.5:
+                  return 0.15390917658805847
+                ELSE:
+                  return 0.19533075392246246
+            ELSE:
+              IF white rook at square 11 <= 0.5:
+                IF white rook at square 14 <= 0.5:
+                  IF white rook at square 21 <= 0.5:
+                    IF white rook at square 22 <= 0.5:
+                      IF white rook at square 20 <= 0.5:
+                        IF white rook at square 28 <= 0.5:
+                          return 0.067586560547351834
+                        ELSE:
+                          return 0.087253034114837646
+                      ELSE:
+                        return 0.091247722506523132
+                    ELSE:
+                      return 0.098086327314376831
+                  ELSE:
+                    return 0.10473663359880447
+                ELSE:
+                  return 0.10713057219982147
+              ELSE:
+                return 0.11311059445142746
+          ELSE:
+            IF white rook at square 21 <= 0.5:
+              IF white rook at square 31 <= 0.5:
+                IF white rook at square 54 <= 0.5:
+                  IF white rook at square 46 <= 0.5:
+                    IF white rook at square 15 <= 0.5:
+                      IF white rook at square 37 <= 0.5:
+                        IF white rook at square 28 <= 0.5:
+                          return 0.15259196981787682
+                        ELSE:
+                          return 0.16066966950893402
+                      ELSE:
+                        return 0.17152734100818634
+                    ELSE:
+                      return 0.17307750880718231
+                  ELSE:
+                    return 0.13566377758979797
+                ELSE:
+                  return 0.13405559957027435
+              ELSE:
+                return 0.17937514185905457
+            ELSE:
+              return 0.22453351318836212
+        ELSE:
+          IF white rook at square 9 <= 0.5:
+            IF white rook at square 12 <= 0.5:
+              IF white rook at square 14 <= 0.5:
+                IF white rook at square 13 <= 0.5:
+                  IF white rook at square 6 <= 0.5:
+                    IF white rook at square 11 <= 0.5:
+                      IF white rook at square 4 <= 0.5:
+                        IF white rook at square 7 <= 0.5:
+                          return 0.039666633531451223
+                        ELSE:
+                          return 0.063852772116661072
+                      ELSE:
+                        return 0.073176845908164978
+                    ELSE:
+                      return 0.084332175552845001
+                  ELSE:
+                    return 0.10277537256479263
+                ELSE:
+                  return 0.13285619020462036
+              ELSE:
+                return 0.1560160219669342
+            ELSE:
+              return 0.1738675981760025
+          ELSE:
+            return 0.17846812307834625
+      ELSE:
+        IF white rook at square 12 <= 0.5:
+          IF white rook at square 11 <= 0.5:
+            IF white rook at square 14 <= 0.5:
+              IF white rook at square 9 <= 0.5:
+                IF white rook at square 22 <= 0.5:
+                  IF white rook at square 31 <= 0.5:
+                    IF white rook at square 47 <= 0.5:
+                      IF white rook at square 23 <= 0.5:
+                        IF white rook at square 21 <= 0.5:
+                          return 0.023681301514015478
+                        ELSE:
+                          return 0.034738704562187195
+                      ELSE:
+                        return 0.035478230565786362
+                    ELSE:
+                      return 0.036713823676109314
+                  ELSE:
+                    return 0.037326119840145111
+                ELSE:
+                  return 0.040716327726840973
+              ELSE:
+                return 0.05135238915681839
+            ELSE:
+              return 0.059037216007709503
+          ELSE:
+            return 0.060727115720510483
+        ELSE:
+          return 0.076066814363002777
+  ELSE:
+    IF black king at square 0 <= 0.5:
+      IF white king at square 19 <= 0.5:
+        IF white king at square 27 <= 0.5:
+          IF black king at square 8 <= 0.5:
+            IF black king at square 7 <= 0.5:
+              IF black king at square 1 <= 0.5:
+                IF black king at square 6 <= 0.5:
+                  IF white king at square 18 <= 0.5:
+                    IF white king at square 11 <= 0.5:
+                      IF white king at square 10 <= 0.5:
+                        IF black king at square 5 <= 0.5:
+                          return 0.89627792467754697
+                        ELSE:
+                          return 0.70059409560543473
+                      ELSE:
+                        IF black king at square 16 <= 0.5:
+                          return 0.81965063133522709
+                        ELSE:
+                          return 0.57389162480831146
+                    ELSE:
+                      IF black king at square 5 <= 0.5:
+                        IF black king at square 9 <= 0.5:
+                          return 0.80208773910999298
+                        ELSE:
+                          return 0.49897444960863696
+                      ELSE:
+                        IF white rook at square 13 <= 0.5:
+                          return 0.409806067192996
+                        ELSE:
+                          return 1.4848413467407227
+                  ELSE:
+                    IF black king at square 16 <= 0.5:
+                      IF black king at square 2 <= 0.5:
+                        IF black king at square 30 <= 0.5:
+                          return 0.76205056471756416
+                        ELSE:
+                          return 1.0278781606600835
+                      ELSE:
+                        IF white rook at square 14 <= 0.5:
+                          return 0.16671052885552248
+                        ELSE:
+                          return 0.38112285733222961
+                    ELSE:
+                      IF white rook at square 22 <= 0.5:
+                        IF white rook at square 28 <= 0.5:
+                          return 0.12040834377209346
+                        ELSE:
+                          return 0.070174306631088257
+                      ELSE:
+                        return 0.17552806437015533
+                ELSE:
+                  IF white rook at square 15 <= 0.5:
+                    IF white rook at square 14 <= 0.5:
+                      IF white rook at square 13 <= 0.5:
+                        IF white rook at square 5 <= 0.5:
+                          return 0.52989595673150491
+                        ELSE:
+                          return 1.500084360440572
+                      ELSE:
+                        IF white king at square 10 <= 0.5:
+                          return 1.5073978900909424
+                        ELSE:
+                          return 1.4901623725891113
+                    ELSE:
+                      IF white king at square 2 <= 0.5:
+                        IF white king at square 1 <= 0.5:
+                          return 1.4989160895347595
+                        ELSE:
+                          return 1.5291693210601807
+                      ELSE:
+                        return 1.5461612939834595
+                  ELSE:
+                    IF white king at square 10 <= 0.5:
+                      IF white king at square 11 <= 0.5:
+                        IF white king at square 1 <= 0.5:
+                          return 1.5461134910583496
+                        ELSE:
+                          return 1.5416989326477051
+                      ELSE:
+                        return 1.5097662210464478
+                    ELSE:
+                      return 1.495980978012085
+              ELSE:
+                IF white rook at square 0 <= 0.5:
+                  IF white rook at square 8 <= 0.5:
+                    IF white rook at square 2 <= 0.5:
+                      IF white king at square 18 <= 0.5:
+                        IF white rook at square 32 <= 0.5:
+                          return 0.28365910088732127
+                        ELSE:
+                          return 0.44862440228462219
+                      ELSE:
+                        IF white rook at square 9 <= 0.5:
+                          return 0.14181500859558582
+                        ELSE:
+                          return 0.19792561233043671
+                    ELSE:
+                      IF white king at square 18 <= 0.5:
+                        return 0.33879432082176208
+                      ELSE:
+                        return 1.4794663190841675
+                  ELSE:
+                    return 1.5049049854278564
+                ELSE:
+                  return 1.5346295833587646
+            ELSE:
+              IF white rook at square 14 <= 0.5:
+                IF white rook at square 15 <= 0.5:
+                  IF white king at square 0 <= 0.5:
+                    IF white king at square 11 <= 0.5:
+                      IF white king at square 3 <= 0.5:
+                        IF white rook at square 47 <= 0.5:
+                          return 0.52167045588445182
+                        ELSE:
+                          return 0.73075560728708899
+                      ELSE:
+                        IF white rook at square 55 <= 0.5:
+                          return 0.38691745556536172
+                        ELSE:
+                          return 0.64142709970474243
+                    ELSE:
+                      IF white rook at square 63 <= 0.5:
+                        IF white rook at square 13 <= 0.5:
+                          return 0.36394618645958277
+                        ELSE:
+                          return 0.24508754909038544
+                      ELSE:
+                        return 0.51589345932006836
+                  ELSE:
+                    IF white rook at square 18 <= 0.5:
+                      IF white rook at square 19 <= 0.5:
+                        IF white rook at square 55 <= 0.5:
+                          return 0.71455289308841408
+                        ELSE:
+                          return 0.8355252742767334
+                      ELSE:
+                        return 0.57219552993774414
+                    ELSE:
+                      return 0.55553913116455078
+                ELSE:
+                  IF white king at square 2 <= 0.5:
+                    IF white king at square 0 <= 0.5:
+                      IF white king at square 1 <= 0.5:
+                        return 1.4819092750549316
+                      ELSE:
+                        return 1.4805744886398315
+                    ELSE:
+                      return 1.4774670600891113
+                  ELSE:
+                    return 1.4893976449966431
+              ELSE:
+                IF white king at square 10 <= 0.5:
+                  IF white king at square 3 <= 0.5:
+                    IF white king at square 0 <= 0.5:
+                      IF white king at square 18 <= 0.5:
+                        return 1.448096752166748
+                      ELSE:
+                        return 1.4434324502944946
+                    ELSE:
+                      return 1.4327529668807983
+                  ELSE:
+                    return 1.4198482036590576
+                ELSE:
+                  return 1.4089828729629517
+          ELSE:
+            IF white rook at square 0 <= 0.5:
+              IF white king at square 10 <= 0.5:
+                IF white rook at square 16 <= 0.5:
+                  IF white rook at square 1 <= 0.5:
+                    IF white king at square 18 <= 0.5:
+                      IF white rook at square 17 <= 0.5:
+                        IF white rook at square 9 <= 0.5:
+                          return 0.47170271618025644
+                        ELSE:
+                          return 0.96961204707622528
+                      ELSE:
+                        return 1.49455726146698
+                    ELSE:
+                      IF white rook at square 29 <= 0.5:
+                        IF white rook at square 7 <= 0.5:
+                          return 0.16353526711463928
+                        ELSE:
+                          return 0.10140041261911392
+                      ELSE:
+                        return 0.089995145797729492
+                  ELSE:
+                    IF white king at square 2 <= 0.5:
+                      IF white king at square 3 <= 0.5:
+                        IF white king at square 11 <= 0.5:
+                          return 1.4715596437454224
+                        ELSE:
+                          return 1.4798378944396973
+                      ELSE:
+                        return 1.4954394102096558
+                    ELSE:
+                      return 0.42503631114959717
+                ELSE:
+                  IF white king at square 2 <= 0.5:
+                    return 1.5422236919403076
+                  ELSE:
+                    return 1.5448975563049316
+              ELSE:
+                IF white rook at square 9 <= 0.5:
+                  IF white rook at square 33 <= 0.5:
+                    IF white rook at square 26 <= 0.5:
+                      IF white rook at square 24 <= 0.5:
+                        IF white rook at square 48 <= 0.5:
+                          return 0.11549897099796094
+                        ELSE:
+                          return 0.071078352630138397
+                      ELSE:
+                        return 0.049650195986032486
+                    ELSE:
+                      return 0.048696279525756836
+                  ELSE:
+                    return 0.21083676815032959
+                ELSE:
+                  return 0.42336708307266235
+            ELSE:
+              IF white king at square 2 <= 0.5:
+                IF white king at square 3 <= 0.5:
+                  return 1.53209388256073
+                ELSE:
+                  return 1.531174898147583
+              ELSE:
+                return 1.519041895866394
+        ELSE:
+          IF black king at square 38 <= 0.5:
+            IF black king at square 22 <= 0.5:
+              IF black king at square 56 <= 0.5:
+                IF black king at square 55 <= 0.5:
+                  IF black king at square 45 <= 0.5:
+                    IF black king at square 30 <= 0.5:
+                      IF black king at square 21 <= 0.5:
+                        IF black king at square 14 <= 0.5:
+                          return 0.61877465894812922
+                        ELSE:
+                          return 0.80381477673848467
+                      ELSE:
+                        IF white rook at square 30 <= 0.5:
+                          return 0.78169822267123634
+                        ELSE:
+                          return 1.5116335153579712
+                    ELSE:
+                      IF white rook at square 21 <= 0.5:
+                        IF white rook at square 22 <= 0.5:
+                          return 0.74984830076044251
+                        ELSE:
+                          return 1.5098748207092285
+                      ELSE:
+                        return 1.5121268033981323
+                  ELSE:
+                    IF white rook at square 46 <= 0.5:
+                      IF white rook at square 37 <= 0.5:
+                        IF white rook at square 38 <= 0.5:
+                          return 0.70694190263748169
+                        ELSE:
+                          return 1.4573453664779663
+                      ELSE:
+                        return 1.4915968179702759
+                    ELSE:
+                      return 1.5061100721359253
+                ELSE:
+                  IF white rook at square 63 <= 0.5:
+                    IF white rook at square 47 <= 0.5:
+                      IF white rook at square 54 <= 0.5:
+                        IF white rook at square 46 <= 0.5:
+                          return 0.56516580283641815
+                        ELSE:
+                          return 1.4847671985626221
+                      ELSE:
+                        return 1.4872562885284424
+                    ELSE:
+                      return 1.5132204294204712
+                  ELSE:
+                    return 1.520173192024231
+              ELSE:
+                IF white rook at square 1 <= 0.5:
+                  IF white rook at square 55 <= 0.5:
+                    IF white rook at square 19 <= 0.5:
+                      IF white rook at square 3 <= 0.5:
+                        IF white rook at square 31 <= 0.5:
+                          return 0.44786468999726431
+                        ELSE:
+                          return 0.4805271327495575
+                      ELSE:
+                        return 0.40814590454101562
+                    ELSE:
+                      return 0.40063342452049255
+                  ELSE:
+                    return 0.32323098182678223
+                ELSE:
+                  return 0.30663800239562988
+            ELSE:
+              IF white rook at square 30 <= 0.5:
+                IF white rook at square 15 <= 0.5:
+                  IF white rook at square 31 <= 0.5:
+                    IF white rook at square 29 <= 0.5:
+                      IF white rook at square 21 <= 0.5:
+                        IF white rook at square 37 <= 0.5:
+                          return 0.63290506601333618
+                        ELSE:
+                          return 0.54966753721237183
+                      ELSE:
+                        return 1.4769618511199951
+                    ELSE:
+                      return 1.4836775064468384
+                  ELSE:
+                    return 1.4849318265914917
+                ELSE:
+                  return 1.5002865791320801
+              ELSE:
+                return 1.500887393951416
+          ELSE:
+            IF white rook at square 46 <= 0.5:
+              IF white rook at square 31 <= 0.5:
+                IF white rook at square 47 <= 0.5:
+                  IF white rook at square 39 <= 0.5:
+                    IF white rook at square 37 <= 0.5:
+                      IF white rook at square 55 <= 0.5:
+                        IF white rook at square 6 <= 0.5:
+                          return 0.67666779458522797
+                        ELSE:
+                          return 0.71383130550384521
+                      ELSE:
+                        return 0.77945935726165771
+                    ELSE:
+                      return 1.4880795478820801
+                  ELSE:
+                    return 1.5010091066360474
+                ELSE:
+                  return 1.5023957490921021
+              ELSE:
+                return 1.5093891620635986
+            ELSE:
+              return 1.5120693445205688
+      ELSE:
+        IF black king at square 3 <= 0.5:
+          IF black king at square 2 <= 0.5:
+            IF black king at square 7 <= 0.5:
+              IF black king at square 4 <= 0.5:
+                IF black king at square 1 <= 0.5:
+                  IF black king at square 8 <= 0.5:
+                    IF black king at square 16 <= 0.5:
+                      IF black king at square 5 <= 0.5:
+                        IF black king at square 15 <= 0.5:
+                          return 0.73528744409113755
+                        ELSE:
+                          return 0.54009358478443958
+                      ELSE:
+                        IF white rook at square 13 <= 0.5:
+                          return 0.42156553410348441
+                        ELSE:
+                          return 1.4878431558609009
+                    ELSE:
+                      IF white rook at square 17 <= 0.5:
+                        IF white rook at square 0 <= 0.5:
+                          return 0.45173817987625414
+                        ELSE:
+                          return 0.62997299432754517
+                      ELSE:
+                        return 1.5089561939239502
+                  ELSE:
+                    IF white rook at square 16 <= 0.5:
+                      IF white rook at square 9 <= 0.5:
+                        IF white rook at square 41 <= 0.5:
+                          return 0.36844363063573837
+                        ELSE:
+                          return 0.21369993686676025
+                      ELSE:
+                        return 1.4875184297561646
+                    ELSE:
+                      return 1.5698872804641724
+                ELSE:
+                  IF white rook at square 0 <= 0.5:
+                    IF white rook at square 8 <= 0.5:
+                      IF white rook at square 13 <= 0.5:
+                        IF white rook at square 21 <= 0.5:
+                          return 0.32143347200594452
+                        ELSE:
+                          return 0.25012880563735962
+                      ELSE:
+                        return 0.21621084213256836
+                    ELSE:
+                      return 1.5121378898620605
+                  ELSE:
+                    return 1.5306512117385864
+              ELSE:
+                IF white rook at square 13 <= 0.5:
+                  IF white rook at square 53 <= 0.5:
+                    IF white rook at square 61 <= 0.5:
+                      IF white rook at square 29 <= 0.5:
+                        IF white rook at square 21 <= 0.5:
+                          return 0.43129226565361023
+                        ELSE:
+                          return 0.16457872092723846
+                      ELSE:
+                        return 0.13746720552444458
+                    ELSE:
+                      return 0.13210831582546234
+                  ELSE:
+                    return 0.12210482358932495
+                ELSE:
+                  return 1.4971195459365845
+            ELSE:
+              IF white rook at square 55 <= 0.5:
+                IF white rook at square 5 <= 0.5:
+                  IF white rook at square 45 <= 0.5:
+                    IF white rook at square 62 <= 0.5:
+                      IF white rook at square 12 <= 0.5:
+                        IF white rook at square 9 <= 0.5:
+                          return 0.36288046836853027
+                        ELSE:
+                          return 0.29904723167419434
+                      ELSE:
+                        return 0.29458093643188477
+                    ELSE:
+                      return 0.2912217378616333
+                  ELSE:
+                    return 0.43009868264198303
+                ELSE:
+                  return 0.43146735429763794
+              ELSE:
+                return 0.48798766732215881
+          ELSE:
+            IF white rook at square 9 <= 0.5:
+              IF white rook at square 3 <= 0.5:
+                IF white rook at square 1 <= 0.5:
+                  IF white rook at square 17 <= 0.5:
+                    IF white rook at square 33 <= 0.5:
+                      IF white rook at square 41 <= 0.5:
+                        IF white rook at square 49 <= 0.5:
+                          return 0.31157475371252408
+                        ELSE:
+                          return 0.11664797365665436
+                      ELSE:
+                        return 0.10375618934631348
+                    ELSE:
+                      return 0.098728716373443604
+                  ELSE:
+                    return 0.095113635063171387
+                ELSE:
+                  return 1.4677114486694336
+              ELSE:
+                return 1.5058867931365967
+            ELSE:
+              return 1.53229820728302
+        ELSE:
+          IF white rook at square 11 <= 0.5:
+            IF white rook at square 14 <= 0.5:
+              IF white rook at square 10 <= 0.5:
+                IF white rook at square 15 <= 0.5:
+                  IF white rook at square 23 <= 0.5:
+                    IF white rook at square 0 <= 0.5:
+                      IF white rook at square 6 <= 0.5:
+                        IF white rook at square 7 <= 0.5:
+                          return 0.1316710492329938
+                        ELSE:
+                          return 0.081616409122943878
+                      ELSE:
+                        return 0.076136715710163116
+                    ELSE:
+                      return 0.063210830092430115
+                  ELSE:
+                    return 0.24305441975593567
+                ELSE:
+                  return 0.28802701830863953
+              ELSE:
+                return 0.29034048318862915
+            ELSE:
+              return 0.3029346764087677
+          ELSE:
+            return 0.30801093578338623
+    ELSE:
+      IF white rook at square 1 <= 0.5:
+        IF white rook at square 9 <= 0.5:
+          IF white rook at square 8 <= 0.5:
+            IF white king at square 10 <= 0.5:
+              IF white rook at square 12 <= 0.5:
+                IF white rook at square 15 <= 0.5:
+                  IF white rook at square 10 <= 0.5:
+                    IF white rook at square 13 <= 0.5:
+                      IF white king at square 2 <= 0.5:
+                        IF white king at square 18 <= 0.5:
+                          return 0.32559507279548533
+                        ELSE:
+                          return 0.13644745262960592
+                      ELSE:
+                        IF white rook at square 49 <= 0.5:
+                          return 0.12957200083521106
+                        ELSE:
+                          return 0.42172849178314209
+                    ELSE:
+                      IF white king at square 2 <= 0.5:
+                        IF white king at square 27 <= 0.5:
+                          return 0.1896694153547287
+                        ELSE:
+                          return 0.22850172221660614
+                      ELSE:
+                        return 1.4656391143798828
+                  ELSE:
+                    IF white king at square 2 <= 0.5:
+                      IF white king at square 3 <= 0.5:
+                        IF white king at square 19 <= 0.5:
+                          return 0.27533075213432312
+                        ELSE:
+                          return 0.27676653861999512
+                      ELSE:
+                        return 0.30768740177154541
+                    ELSE:
+                      return 1.4768627882003784
+                ELSE:
+                  IF white king at square 2 <= 0.5:
+                    return 0.2794339656829834
+                  ELSE:
+                    return 1.4808255434036255
+              ELSE:
+                IF white king at square 2 <= 0.5:
+                  return 0.26128992438316345
+                ELSE:
+                  return 1.517748236656189
+            ELSE:
+              IF white rook at square 2 <= 0.5:
+                IF white rook at square 7 <= 0.5:
+                  IF white rook at square 15 <= 0.5:
+                    IF white rook at square 5 <= 0.5:
+                      IF white rook at square 57 <= 0.5:
+                        IF white rook at square 24 <= 0.5:
+                          return 0.060244331852747843
+                        ELSE:
+                          return 0.037132024765014648
+                      ELSE:
+                        return 0.0856766477227211
+                    ELSE:
+                      return 0.09617401659488678
+                  ELSE:
+                    return 0.10377003252506256
+                ELSE:
+                  return 0.10618113726377487
+              ELSE:
+                return 0.11136174201965332
+          ELSE:
+            IF white king at square 2 <= 0.5:
+              IF white king at square 19 <= 0.5:
+                return 1.4110685586929321
+              ELSE:
+                return 1.4175348281860352
+            ELSE:
+              return 1.4447243213653564
+        ELSE:
+          IF white king at square 11 <= 0.5:
+            IF white king at square 27 <= 0.5:
+              return 1.4368401765823364
+            ELSE:
+              return 1.4446814060211182
+          ELSE:
+            return 1.4836972951889038
+      ELSE:
+        IF white king at square 2 <= 0.5:
+          IF white king at square 19 <= 0.5:
+            IF white king at square 3 <= 0.5:
+              IF white king at square 11 <= 0.5:
+                return 1.4623219966888428
+              ELSE:
+                return 1.4653912782669067
+            ELSE:
+              return 1.4684925079345703
+          ELSE:
+            return 1.4282783269882202
+        ELSE:
+          return 0.4560692310333252

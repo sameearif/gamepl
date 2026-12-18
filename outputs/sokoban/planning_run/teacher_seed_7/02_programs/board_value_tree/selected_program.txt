@@ -1,0 +1,3671 @@
+board_value_tree
+
+This is a state-value heuristic used by the following planner:
+1. Start a priority queue with the initial state, g=0, priority=g+h.
+2. Pop the least priority, then g, then insertion-order entry.
+3. Discard already-expanded states and outdated g entries.
+4. If all boxes are on goals, reconstruct and return the whole action path.
+5. Fail explicitly if the expansion budget has been reached.
+6. Expand once; generate legal U,R,D,L successors and keep improving g paths.
+7. Set h = clip(32 * value(state), 0, 64), and push with priority=g+h.
+8. Repeat. Empty queue means no solution. No oracle or fallback is used.
+The default budget is 2000 expansions; learned heuristics are not guaranteed admissible.
+value(state) = rate * sum(tree leaves). Static feature code and this search are outside tree-node counts.
+rate = 1.0
+
+Tree 1
+  IF cell 15 box <= 0.5:
+    IF cell 21 box <= 0.5:
+      IF cell 20 box <= 0.5:
+        IF cell 14 box <= 0.5:
+          IF cell 15 goal <= 0.5:
+            IF cell 20 goal <= 0.5:
+              IF cell 14 goal <= 0.5:
+                IF cell 21 goal <= 0.5:
+                  IF cell 28 box <= 0.5:
+                    IF cell 7 box <= 0.5:
+                      IF cell 10 box <= 0.5:
+                        IF cell 25 box <= 0.5:
+                          return 1.3435918121628283
+                        ELSE:
+                          return 1.6428300171562782
+                      ELSE:
+                        IF cell 10 goal <= 0.5:
+                          return 1.9963906690625861
+                        ELSE:
+                          return 1.1385906352499737
+                    ELSE:
+                      IF cell 7 goal <= 0.5:
+                        IF cell 13 goal <= 0.5:
+                          return 1.9978263284802704
+                        ELSE:
+                          return 1.9908665615258758
+                      ELSE:
+                        IF cell 8 box <= 0.5:
+                          return 1.0067449940857247
+                        ELSE:
+                          return 1.9940864086151122
+                  ELSE:
+                    IF cell 28 goal <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 8 box <= 0.5:
+                          return 1.994879435277038
+                        ELSE:
+                          return 2.0008313461791638
+                      ELSE:
+                        IF cell 8 wall <= 0.5:
+                          return 1.9979960407529558
+                        ELSE:
+                          return 2.0055423974990845
+                    ELSE:
+                      IF cell 8 box <= 0.5:
+                        IF cell 25 goal <= 0.5:
+                          return 1.2858902637394114
+                        ELSE:
+                          return 0.81465241489441775
+                      ELSE:
+                        IF cell 22 player <= 0.5:
+                          return 0.15492337094619871
+                        ELSE:
+                          return 1.2722383439540863
+                ELSE:
+                  IF cell 20 wall <= 0.5:
+                    IF cell 19 player <= 0.5:
+                      IF cell 9 box <= 0.5:
+                        IF cell 27 wall <= 0.5:
+                          return 1.9962213874801875
+                        ELSE:
+                          return 1.9916507742621683
+                      ELSE:
+                        IF cell 9 goal <= 0.5:
+                          return 2.0024865617354712
+                        ELSE:
+                          return 1.9910430113474529
+                    ELSE:
+                      IF cell 7 goal <= 0.5:
+                        IF cell 9 wall <= 0.5:
+                          return 1.9986747205257416
+                        ELSE:
+                          return 1.9250718355178833
+                      ELSE:
+                        IF cell 7 box <= 0.5:
+                          return 1.9904358386993408
+                        ELSE:
+                          return 1.6394286155700684
+                  ELSE:
+                    IF cell 9 player <= 0.5:
+                      IF cell 13 box <= 0.5:
+                        IF cell 9 box <= 0.5:
+                          return 1.9907110140357218
+                        ELSE:
+                          return 2.0046811878681181
+                      ELSE:
+                        IF cell 19 player <= 0.5:
+                          return 1.9697928639019238
+                        ELSE:
+                          return 1.8493856191635132
+                    ELSE:
+                      IF cell 25 box <= 0.5:
+                        IF cell 22 box <= 0.5:
+                          return 2.0013664364814758
+                        ELSE:
+                          return 1.955216646194458
+                      ELSE:
+                        IF cell 19 box <= 0.5:
+                          return 1.546399712562561
+                        ELSE:
+                          return 1.9706106185913086
+              ELSE:
+                IF cell 28 goal <= 0.5:
+                  IF cell 10 player <= 0.5:
+                    IF cell 26 wall <= 0.5:
+                      IF cell 19 box <= 0.5:
+                        IF cell 19 wall <= 0.5:
+                          return 2.0010861275559764
+                        ELSE:
+                          return 1.9943176801388081
+                      ELSE:
+                        IF cell 9 player <= 0.5:
+                          return 1.9967686212979829
+                        ELSE:
+                          return 1.922616720199585
+                    ELSE:
+                      IF cell 8 box <= 0.5:
+                        IF cell 27 box <= 0.5:
+                          return 1.9932226538658142
+                        ELSE:
+                          return 2.0008256977254693
+                      ELSE:
+                        IF cell 20 player <= 0.5:
+                          return 1.9340376853942871
+                        ELSE:
+                          return 1.8186414241790771
+                  ELSE:
+                    IF cell 9 box <= 0.5:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 27 goal <= 0.5:
+                          return 2.0025720670819283
+                        ELSE:
+                          return 1.9926757216453552
+                      ELSE:
+                        IF cell 9 goal <= 0.5:
+                          return 1.9797018766403198
+                        ELSE:
+                          return 1.9962373971939087
+                    ELSE:
+                      IF cell 7 wall <= 0.5:
+                        IF cell 22 wall <= 0.5:
+                          return 2.0129615465799966
+                        ELSE:
+                          return 1.9933784008026123
+                      ELSE:
+                        IF cell 26 box <= 0.5:
+                          return 1.9848551750183105
+                        ELSE:
+                          return 1.2834157943725586
+                ELSE:
+                  IF cell 7 player <= 0.5:
+                    IF cell 22 box <= 0.5:
+                      IF cell 19 box <= 0.5:
+                        IF cell 10 player <= 0.5:
+                          return 1.9951522041250158
+                        ELSE:
+                          return 2.0162361860275269
+                      ELSE:
+                        IF cell 9 wall <= 0.5:
+                          return 2.012891101837158
+                        ELSE:
+                          return 2.0047280788421631
+                    ELSE:
+                      IF cell 15 player <= 0.5:
+                        IF cell 28 player <= 0.5:
+                          return 1.995747447013855
+                        ELSE:
+                          return 1.826340913772583
+                      ELSE:
+                        return 1.5836169719696045
+                  ELSE:
+                    IF cell 28 box <= 0.5:
+                      IF cell 8 box <= 0.5:
+                        IF cell 26 box <= 0.5:
+                          return 2.0167770385742188
+                        ELSE:
+                          return 2.015174388885498
+                      ELSE:
+                        return 1.9172452688217163
+                    ELSE:
+                      return 1.3165984153747559
+            ELSE:
+              IF cell 28 goal <= 0.5:
+                IF cell 25 player <= 0.5:
+                  IF cell 15 player <= 0.5:
+                    IF cell 28 wall <= 0.5:
+                      IF cell 16 player <= 0.5:
+                        IF cell 10 player <= 0.5:
+                          return 1.9971370341929984
+                        ELSE:
+                          return 1.9820439141729604
+                      ELSE:
+                        IF cell 7 goal <= 0.5:
+                          return 1.9964009069261097
+                        ELSE:
+                          return 1.8094983100891113
+                    ELSE:
+                      IF cell 13 box <= 0.5:
+                        IF cell 21 player <= 0.5:
+                          return 1.9908993652888707
+                        ELSE:
+                          return 1.9418778181076051
+                      ELSE:
+                        IF cell 9 player <= 0.5:
+                          return 1.8958935737609863
+                        ELSE:
+                          return 1.8101508617401123
+                  ELSE:
+                    IF cell 13 box <= 0.5:
+                      IF cell 26 goal <= 0.5:
+                        IF cell 9 box <= 0.5:
+                          return 1.9913616037368775
+                        ELSE:
+                          return 2.001325249671936
+                      ELSE:
+                        IF cell 9 box <= 0.5:
+                          return 1.9996655782063801
+                        ELSE:
+                          return 1.6860471963882446
+                    ELSE:
+                      IF cell 22 goal <= 0.5:
+                        IF cell 7 wall <= 0.5:
+                          return 1.986585259437561
+                        ELSE:
+                          return 2.0054382085800171
+                      ELSE:
+                        return 1.668987512588501
+                ELSE:
+                  IF cell 9 box <= 0.5:
+                    IF cell 28 box <= 0.5:
+                      IF cell 21 wall <= 0.5:
+                        IF cell 27 goal <= 0.5:
+                          return 1.9909295354570662
+                        ELSE:
+                          return 1.9849769473075867
+                      ELSE:
+                        return 2.0004379749298096
+                    ELSE:
+                      IF cell 19 box <= 0.5:
+                        IF cell 8 box <= 0.5:
+                          return 2.0032956361770631
+                        ELSE:
+                          return 1.9955820639928181
+                      ELSE:
+                        IF cell 13 wall <= 0.5:
+                          return 1.9956690073013306
+                        ELSE:
+                          return 1.979668140411377
+                  ELSE:
+                    IF cell 22 goal <= 0.5:
+                      IF cell 27 box <= 0.5:
+                        return 1.99468994140625
+                      ELSE:
+                        return 2.0052647590637207
+                    ELSE:
+                      return 1.5007698535919189
+              ELSE:
+                IF cell 28 box <= 0.5:
+                  IF cell 7 box <= 0.5:
+                    IF cell 9 box <= 0.5:
+                      IF cell 27 box <= 0.5:
+                        IF cell 10 box <= 0.5:
+                          return 2.0009998281796775
+                        ELSE:
+                          return 2.0114984909693399
+                      ELSE:
+                        IF cell 16 box <= 0.5:
+                          return 2.0180263085798784
+                        ELSE:
+                          return 1.9980947176615398
+                    ELSE:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 16 player <= 0.5:
+                          return 2.0134929418563843
+                        ELSE:
+                          return 2.0050166845321655
+                      ELSE:
+                        IF cell 16 box <= 0.5:
+                          return 2.0175894697507224
+                        ELSE:
+                          return 2.0074774026870728
+                  ELSE:
+                    IF cell 8 box <= 0.5:
+                      IF cell 26 box <= 0.5:
+                        IF cell 26 wall <= 0.5:
+                          return 1.9944867789745331
+                        ELSE:
+                          return 1.998275488615036
+                      ELSE:
+                        return 1.9879833459854126
+                    ELSE:
+                      IF cell 26 wall <= 0.5:
+                        return 1.9900810718536377
+                      ELSE:
+                        IF cell 21 player <= 0.5:
+                          return 1.9864087104797363
+                        ELSE:
+                          return 1.9874553680419922
+                ELSE:
+                  IF cell 9 box <= 0.5:
+                    IF cell 27 box <= 0.5:
+                      IF cell 21 wall <= 0.5:
+                        IF cell 21 player <= 0.5:
+                          return 1.9933972656726837
+                        ELSE:
+                          return 2.0022215843200684
+                      ELSE:
+                        IF cell 19 box <= 0.5:
+                          return 2.0031588077545166
+                        ELSE:
+                          return 1.9971662759780884
+                    ELSE:
+                      return 2.007514476776123
+                  ELSE:
+                    IF cell 7 player <= 0.5:
+                      return 1.9336796998977661
+                    ELSE:
+                      return 1.960809588432312
+          ELSE:
+            IF cell 7 player <= 0.5:
+              IF cell 21 wall <= 0.5:
+                IF cell 13 player <= 0.5:
+                  IF cell 25 player <= 0.5:
+                    IF cell 25 box <= 0.5:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 10 goal <= 0.5:
+                          return 1.9958546261774899
+                        ELSE:
+                          return 2.0029105366887272
+                      ELSE:
+                        IF cell 16 box <= 0.5:
+                          return 2.0029028745797963
+                        ELSE:
+                          return 2.0143553733825685
+                    ELSE:
+                      IF cell 28 wall <= 0.5:
+                        IF cell 16 goal <= 0.5:
+                          return 1.9951537911956374
+                        ELSE:
+                          return 1.9870104278836931
+                      ELSE:
+                        IF cell 27 goal <= 0.5:
+                          return 1.9828654272215707
+                        ELSE:
+                          return 1.9948119322458904
+                  ELSE:
+                    IF cell 7 goal <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 19 box <= 0.5:
+                          return 1.9930541672204669
+                        ELSE:
+                          return 1.9834090073903401
+                      ELSE:
+                        IF cell 9 box <= 0.5:
+                          return 2.0058441162109375
+                        ELSE:
+                          return 1.9196598529815674
+                    ELSE:
+                      return 1.8570693731307983
+                ELSE:
+                  IF cell 10 goal <= 0.5:
+                    IF cell 7 goal <= 0.5:
+                      IF cell 22 goal <= 0.5:
+                        IF cell 7 box <= 0.5:
+                          return 1.9930370996395748
+                        ELSE:
+                          return 2.0022384405136107
+                      ELSE:
+                        IF cell 26 wall <= 0.5:
+                          return 1.9943619966506958
+                        ELSE:
+                          return 2.0221893787384033
+                    ELSE:
+                      IF cell 10 box <= 0.5:
+                        IF cell 25 box <= 0.5:
+                          return 1.8676022291183472
+                        ELSE:
+                          return 1.981020450592041
+                      ELSE:
+                        IF cell 19 box <= 0.5:
+                          return 1.9994468688964844
+                        ELSE:
+                          return 2.005742073059082
+                  ELSE:
+                    IF cell 22 box <= 0.5:
+                      IF cell 28 box <= 0.5:
+                        return 1.9862585067749023
+                      ELSE:
+                        return 1.992092490196228
+                    ELSE:
+                      return 1.5646202564239502
+              ELSE:
+                IF cell 15 player <= 0.5:
+                  IF cell 26 box <= 0.5:
+                    IF cell 9 box <= 0.5:
+                      IF cell 25 box <= 0.5:
+                        IF cell 7 box <= 0.5:
+                          return 1.9983800924741304
+                        ELSE:
+                          return 2.0038828134536741
+                      ELSE:
+                        IF cell 8 player <= 0.5:
+                          return 1.9924501180648804
+                        ELSE:
+                          return 1.9955916404724121
+                    ELSE:
+                      IF cell 13 box <= 0.5:
+                        IF cell 8 box <= 0.5:
+                          return 2.0095107555389404
+                        ELSE:
+                          return 2.0126926898956299
+                      ELSE:
+                        return 2.005608081817627
+                  ELSE:
+                    IF cell 10 box <= 0.5:
+                      IF cell 16 box <= 0.5:
+                        IF cell 9 box <= 0.5:
+                          return 1.9859104156494141
+                        ELSE:
+                          return 1.9887200593948364
+                      ELSE:
+                        return 1.9947572946548462
+                    ELSE:
+                      IF cell 9 player <= 0.5:
+                        return 1.9989074468612671
+                      ELSE:
+                        return 1.9977151155471802
+                ELSE:
+                  return 0.95147716999053955
+            ELSE:
+              IF cell 22 wall <= 0.5:
+                IF cell 13 box <= 0.5:
+                  IF cell 19 box <= 0.5:
+                    IF cell 20 wall <= 0.5:
+                      IF cell 16 wall <= 0.5:
+                        IF cell 9 box <= 0.5:
+                          return 1.9970894098281859
+                        ELSE:
+                          return 1.9997032284736633
+                      ELSE:
+                        IF cell 8 box <= 0.5:
+                          return 1.9906412363052368
+                        ELSE:
+                          return 1.9937847852706909
+                    ELSE:
+                      IF cell 26 box <= 0.5:
+                        IF cell 21 wall <= 0.5:
+                          return 1.9894951979319255
+                        ELSE:
+                          return 1.9929628372192383
+                      ELSE:
+                        IF cell 25 box <= 0.5:
+                          return 2.0003781914710999
+                        ELSE:
+                          return 1.9935542345046997
+                  ELSE:
+                    IF cell 9 goal <= 0.5:
+                      IF cell 21 wall <= 0.5:
+                        IF cell 16 goal <= 0.5:
+                          return 2.0021213293075562
+                        ELSE:
+                          return 1.9938417673110962
+                      ELSE:
+                        return 1.9903652667999268
+                    ELSE:
+                      return 2.010115385055542
+                ELSE:
+                  return 1.9789749383926392
+              ELSE:
+                IF cell 19 box <= 0.5:
+                  IF cell 13 box <= 0.5:
+                    IF cell 28 box <= 0.5:
+                      IF cell 9 box <= 0.5:
+                        IF cell 26 box <= 0.5:
+                          return 1.9842154383659363
+                        ELSE:
+                          return 1.997745156288147
+                      ELSE:
+                        return 2.0067353248596191
+                    ELSE:
+                      return 2.0108704566955566
+                  ELSE:
+                    IF cell 10 wall <= 0.5:
+                      IF cell 16 box <= 0.5:
+                        return 1.9835728406906128
+                      ELSE:
+                        return 1.9898442029953003
+                    ELSE:
+                      return 1.6503589153289795
+                ELSE:
+                  return 1.1667298078536987
+        ELSE:
+          IF cell 7 box <= 0.5:
+            IF cell 28 box <= 0.5:
+              IF cell 25 box <= 0.5:
+                IF cell 10 box <= 0.5:
+                  IF cell 8 wall <= 0.5:
+                    IF cell 7 wall <= 0.5:
+                      IF cell 13 wall <= 0.5:
+                        IF cell 19 wall <= 0.5:
+                          return 0.64835608810991263
+                        ELSE:
+                          return 0.86520677478167052
+                      ELSE:
+                        IF cell 19 box <= 0.5:
+                          return 0.86795744629489491
+                        ELSE:
+                          return 1.9871770739555359
+                    ELSE:
+                      IF cell 22 box <= 0.5:
+                        IF cell 26 goal <= 0.5:
+                          return 1.0815664370323426
+                        ELSE:
+                          return 0.47758962941804417
+                      ELSE:
+                        IF cell 27 goal <= 0.5:
+                          return 0.43539760120817134
+                        ELSE:
+                          return 2.0027945995330811
+                  ELSE:
+                    IF cell 27 box <= 0.5:
+                      IF cell 14 goal <= 0.5:
+                        IF cell 26 box <= 0.5:
+                          return 1.3039853469601699
+                        ELSE:
+                          return 0.81516195340983333
+                      ELSE:
+                        IF cell 13 box <= 0.5:
+                          return 0.56863531547234114
+                        ELSE:
+                          return 1.9956581592559814
+                    ELSE:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 16 goal <= 0.5:
+                          return 0.29192299360320684
+                        ELSE:
+                          return 2.0095546245574951
+                      ELSE:
+                        IF cell 7 player <= 0.5:
+                          return 2.0184885263442993
+                        ELSE:
+                          return 2.0367448329925537
+                ELSE:
+                  IF cell 10 goal <= 0.5:
+                    IF cell 9 goal <= 0.5:
+                      IF cell 26 goal <= 0.5:
+                        IF cell 21 goal <= 0.5:
+                          return 2.0067987817305104
+                        ELSE:
+                          return 1.9972209930419922
+                      ELSE:
+                        IF cell 19 goal <= 0.5:
+                          return 1.9993796481026544
+                        ELSE:
+                          return 1.99031662940979
+                    ELSE:
+                      IF cell 7 goal <= 0.5:
+                        IF cell 15 goal <= 0.5:
+                          return 1.9942014950972338
+                        ELSE:
+                          return 1.9850455522537231
+                      ELSE:
+                        IF cell 26 player <= 0.5:
+                          return 2.0040838718414307
+                        ELSE:
+                          return 2.0053350925445557
+                  ELSE:
+                    IF cell 28 goal <= 0.5:
+                      IF cell 13 wall <= 0.5:
+                        IF cell 9 wall <= 0.5:
+                          return 0.119046837843668
+                        ELSE:
+                          return 0.34289030730724335
+                      ELSE:
+                        IF cell 9 goal <= 0.5:
+                          return 0.37244775039809092
+                        ELSE:
+                          return 0.73223203420639038
+                    ELSE:
+                      IF cell 9 player <= 0.5:
+                        IF cell 20 wall <= 0.5:
+                          return 0.28130955249071121
+                        ELSE:
+                          return 0.61339572072029114
+                      ELSE:
+                        return 1.9805581569671631
+              ELSE:
+                IF cell 25 goal <= 0.5:
+                  IF cell 19 goal <= 0.5:
+                    IF cell 28 goal <= 0.5:
+                      IF cell 22 wall <= 0.5:
+                        IF cell 8 wall <= 0.5:
+                          return 1.9943406510353088
+                        ELSE:
+                          return 2.002072811126709
+                      ELSE:
+                        IF cell 16 wall <= 0.5:
+                          return 1.9820976257324219
+                        ELSE:
+                          return 1.9916498064994812
+                    ELSE:
+                      IF cell 15 goal <= 0.5:
+                        IF cell 27 wall <= 0.5:
+                          return 2.0066812833150229
+                        ELSE:
+                          return 1.9954183101654053
+                      ELSE:
+                        IF cell 27 player <= 0.5:
+                          return 1.9907081127166748
+                        ELSE:
+                          return 1.9882824420928955
+                  ELSE:
+                    IF cell 28 wall <= 0.5:
+                      IF cell 27 player <= 0.5:
+                        IF cell 7 player <= 0.5:
+                          return 2.000072717666626
+                        ELSE:
+                          return 1.9951462745666504
+                      ELSE:
+                        return 1.9881100654602051
+                    ELSE:
+                      return 1.8160358667373657
+                ELSE:
+                  IF cell 13 wall <= 0.5:
+                    IF cell 28 goal <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 16 wall <= 0.5:
+                          return 0.1733938295613317
+                        ELSE:
+                          return 0.45037077069282533
+                      ELSE:
+                        IF cell 26 wall <= 0.5:
+                          return 0.38446157177289325
+                        ELSE:
+                          return 1.0208573341369629
+                    ELSE:
+                      IF cell 16 player <= 0.5:
+                        IF cell 15 player <= 0.5:
+                          return 1.2973381280899048
+                        ELSE:
+                          return 0.98776161670684814
+                      ELSE:
+                        return 0.52573347091674805
+                  ELSE:
+                    IF cell 10 wall <= 0.5:
+                      IF cell 15 player <= 0.5:
+                        IF cell 7 wall <= 0.5:
+                          return 1.9870988726615906
+                        ELSE:
+                          return 1.9829123020172119
+                      ELSE:
+                        return 1.9963964223861694
+                    ELSE:
+                      return 1.0676157474517822
+            ELSE:
+              IF cell 28 goal <= 0.5:
+                IF cell 27 goal <= 0.5:
+                  IF cell 21 goal <= 0.5:
+                    IF cell 7 wall <= 0.5:
+                      IF cell 13 goal <= 0.5:
+                        IF cell 7 goal <= 0.5:
+                          return 1.9986114501953125
+                        ELSE:
+                          return 1.9940932307924544
+                      ELSE:
+                        IF cell 27 player <= 0.5:
+                          return 2.0017358064651489
+                        ELSE:
+                          return 2.0128388404846191
+                    ELSE:
+                      IF cell 16 goal <= 0.5:
+                        IF cell 20 wall <= 0.5:
+                          return 1.9915855689482256
+                        ELSE:
+                          return 2.002347469329834
+                      ELSE:
+                        IF cell 19 player <= 0.5:
+                          return 2.0007792711257935
+                        ELSE:
+                          return 2.0046896934509277
+                  ELSE:
+                    IF cell 25 goal <= 0.5:
+                      IF cell 20 wall <= 0.5:
+                        IF cell 8 goal <= 0.5:
+                          return 2.0002858638763428
+                        ELSE:
+                          return 1.997727632522583
+                      ELSE:
+                        IF cell 19 goal <= 0.5:
+                          return 1.9910961389541626
+                        ELSE:
+                          return 1.9930663108825684
+                    ELSE:
+                      return 1.9655575752258301
+                ELSE:
+                  IF cell 27 player <= 0.5:
+                    IF cell 20 wall <= 0.5:
+                      IF cell 13 wall <= 0.5:
+                        IF cell 7 goal <= 0.5:
+                          return 2.0033754348754882
+                        ELSE:
+                          return 1.9964125156402588
+                      ELSE:
+                        IF cell 26 wall <= 0.5:
+                          return 2.0096724033355713
+                        ELSE:
+                          return 2.0093193054199219
+                    ELSE:
+                      IF cell 22 player <= 0.5:
+                        IF cell 21 player <= 0.5:
+                          return 2.0108366012573242
+                        ELSE:
+                          return 2.0098514556884766
+                      ELSE:
+                        return 2.0068247318267822
+                  ELSE:
+                    return 1.9948399066925049
+              ELSE:
+                IF cell 20 wall <= 0.5:
+                  IF cell 7 goal <= 0.5:
+                    IF cell 25 goal <= 0.5:
+                      IF cell 13 goal <= 0.5:
+                        IF cell 21 wall <= 0.5:
+                          return 0.077456830135945759
+                        ELSE:
+                          return 0.1429144162684679
+                      ELSE:
+                        IF cell 8 player <= 0.5:
+                          return 0.25234493613243103
+                        ELSE:
+                          return 0.19872826337814331
+                    ELSE:
+                      return 0.3705514669418335
+                  ELSE:
+                    IF cell 9 wall <= 0.5:
+                      IF cell 13 player <= 0.5:
+                        return 0.55076360702514648
+                      ELSE:
+                        return 0.48089727759361267
+                    ELSE:
+                      return 0.13959059119224548
+                ELSE:
+                  IF cell 7 wall <= 0.5:
+                    IF cell 21 wall <= 0.5:
+                      IF cell 19 wall <= 0.5:
+                        IF cell 10 player <= 0.5:
+                          return 0.26885315775871277
+                        ELSE:
+                          return 0.37168654799461365
+                      ELSE:
+                        IF cell 7 player <= 0.5:
+                          return 0.53799651066462195
+                        ELSE:
+                          return 0.25280600786209106
+                    ELSE:
+                      return 0.82069891691207886
+                  ELSE:
+                    return 1.9978401660919189
+          ELSE:
+            IF cell 7 goal <= 0.5:
+              IF cell 25 wall <= 0.5:
+                IF cell 13 goal <= 0.5:
+                  IF cell 28 wall <= 0.5:
+                    IF cell 8 wall <= 0.5:
+                      IF cell 19 wall <= 0.5:
+                        IF cell 26 wall <= 0.5:
+                          return 2.0038179010152817
+                        ELSE:
+                          return 2.0002904913642188
+                      ELSE:
+                        IF cell 15 player <= 0.5:
+                          return 1.9967717826366425
+                        ELSE:
+                          return 2.0001866817474365
+                    ELSE:
+                      IF cell 9 goal <= 0.5:
+                        IF cell 27 player <= 0.5:
+                          return 2.0108067989349365
+                        ELSE:
+                          return 2.0175707340240479
+                      ELSE:
+                        return 2.0008683204650879
+                  ELSE:
+                    IF cell 10 player <= 0.5:
+                      IF cell 20 goal <= 0.5:
+                        IF cell 26 player <= 0.5:
+                          return 1.9974026799201965
+                        ELSE:
+                          return 2.0015022754669189
+                      ELSE:
+                        return 1.9905834197998047
+                    ELSE:
+                      return 1.9884204864501953
+                ELSE:
+                  IF cell 13 player <= 0.5:
+                    IF cell 20 wall <= 0.5:
+                      IF cell 22 goal <= 0.5:
+                        IF cell 16 wall <= 0.5:
+                          return 1.9879345893859863
+                        ELSE:
+                          return 1.9832979440689087
+                      ELSE:
+                        return 1.9965341091156006
+                    ELSE:
+                      IF cell 16 player <= 0.5:
+                        return 1.9939095973968506
+                      ELSE:
+                        return 1.9987393617630005
+                  ELSE:
+                    IF cell 16 goal <= 0.5:
+                      return 1.9968651533126831
+                    ELSE:
+                      return 1.9995083808898926
+              ELSE:
+                IF cell 19 wall <= 0.5:
+                  IF cell 15 goal <= 0.5:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 20 player <= 0.5:
+                        IF cell 8 goal <= 0.5:
+                          return 1.9947888321346707
+                        ELSE:
+                          return 2.0032656192779541
+                      ELSE:
+                        IF cell 13 goal <= 0.5:
+                          return 2.0019361972808838
+                        ELSE:
+                          return 2.0018374919891357
+                    ELSE:
+                      IF cell 14 goal <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return 1.9836956262588501
+                        ELSE:
+                          return 1.987370491027832
+                      ELSE:
+                        return 1.9916543960571289
+                  ELSE:
+                    IF cell 19 player <= 0.5:
+                      return 1.9828026294708252
+                    ELSE:
+                      return 1.9861007928848267
+                ELSE:
+                  IF cell 9 player <= 0.5:
+                    IF cell 27 player <= 0.5:
+                      return 1.9819052219390869
+                    ELSE:
+                      return 1.9804611206054688
+                  ELSE:
+                    return 1.9859374761581421
+            ELSE:
+              IF cell 9 wall <= 0.5:
+                IF cell 22 goal <= 0.5:
+                  IF cell 16 goal <= 0.5:
+                    IF cell 28 goal <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 21 goal <= 0.5:
+                          return 0.14283972594421357
+                        ELSE:
+                          return 0.36699527204036714
+                      ELSE:
+                        IF cell 26 player <= 0.5:
+                          return 0.72488909959793091
+                        ELSE:
+                          return 0.51468902826309204
+                    ELSE:
+                      IF cell 15 wall <= 0.5:
+                        IF cell 20 player <= 0.5:
+                          return 0.91133770346641541
+                        ELSE:
+                          return 0.58035314083099365
+                      ELSE:
+                        IF cell 10 player <= 0.5:
+                          return 0.45371928811073303
+                        ELSE:
+                          return 0.39819222688674927
+                  ELSE:
+                    IF cell 19 wall <= 0.5:
+                      return 0.23190653324127197
+                    ELSE:
+                      IF cell 8 player <= 0.5:
+                        return 1.5016560554504395
+                      ELSE:
+                        return 1.2068095207214355
+                ELSE:
+                  IF cell 16 player <= 0.5:
+                    return 1.9841082096099854
+                  ELSE:
+                    return 1.9886585474014282
+              ELSE:
+                IF cell 28 goal <= 0.5:
+                  IF cell 21 player <= 0.5:
+                    return 1.3231086730957031
+                  ELSE:
+                    return 1.4884235858917236
+                ELSE:
+                  IF cell 26 player <= 0.5:
+                    return 1.8080286979675293
+                  ELSE:
+                    return 1.9828276634216309
+      ELSE:
+        IF cell 14 box <= 0.5:
+          IF cell 28 box <= 0.5:
+            IF cell 25 box <= 0.5:
+              IF cell 7 box <= 0.5:
+                IF cell 10 box <= 0.5:
+                  IF cell 19 wall <= 0.5:
+                    IF cell 19 box <= 0.5:
+                      IF cell 21 wall <= 0.5:
+                        IF cell 13 box <= 0.5:
+                          return 0.68536566653508801
+                        ELSE:
+                          return 0.88970066190642472
+                      ELSE:
+                        IF cell 28 wall <= 0.5:
+                          return 0.48045581332795945
+                        ELSE:
+                          return 1.5212984681129456
+                    ELSE:
+                      IF cell 13 wall <= 0.5:
+                        IF cell 25 wall <= 0.5:
+                          return 0.68694182892266487
+                        ELSE:
+                          return 1.5643147535622119
+                      ELSE:
+                        IF cell 19 goal <= 0.5:
+                          return 2.0082344318691052
+                        ELSE:
+                          return 1.811346173286438
+                  ELSE:
+                    IF cell 28 wall <= 0.5:
+                      IF cell 16 box <= 0.5:
+                        IF cell 13 goal <= 0.5:
+                          return 1.3108211090980932
+                        ELSE:
+                          return 0.47040982606510323
+                      ELSE:
+                        IF cell 16 goal <= 0.5:
+                          return 1.4786227742830913
+                        ELSE:
+                          return 0.28704454119388872
+                    ELSE:
+                      IF cell 25 player <= 0.5:
+                        IF cell 9 box <= 0.5:
+                          return 1.9819642454385757
+                        ELSE:
+                          return 1.644757866859436
+                      ELSE:
+                        return 0.85074084997177124
+                ELSE:
+                  IF cell 10 goal <= 0.5:
+                    IF cell 7 wall <= 0.5:
+                      IF cell 26 goal <= 0.5:
+                        IF cell 16 wall <= 0.5:
+                          return 2.0046239520112672
+                        ELSE:
+                          return 1.9941713213920593
+                      ELSE:
+                        IF cell 16 wall <= 0.5:
+                          return 1.9942916414954446
+                        ELSE:
+                          return 1.9856054306030273
+                    ELSE:
+                      IF cell 22 wall <= 0.5:
+                        IF cell 28 player <= 0.5:
+                          return 1.9935219486554463
+                        ELSE:
+                          return 2.0042202472686768
+                      ELSE:
+                        return 1.8441098928451538
+                  ELSE:
+                    IF cell 9 goal <= 0.5:
+                      IF cell 27 goal <= 0.5:
+                        IF cell 22 wall <= 0.5:
+                          return 0.093833175022155046
+                        ELSE:
+                          return 0.25214708223938942
+                      ELSE:
+                        IF cell 28 player <= 0.5:
+                          return 0.45407503545284272
+                        ELSE:
+                          return 1.2950670719146729
+                    ELSE:
+                      return 1.6822034120559692
+              ELSE:
+                IF cell 7 goal <= 0.5:
+                  IF cell 13 goal <= 0.5:
+                    IF cell 25 wall <= 0.5:
+                      IF cell 22 wall <= 0.5:
+                        IF cell 14 wall <= 0.5:
+                          return 1.9977984428405762
+                        ELSE:
+                          return 2.0048158831066556
+                      ELSE:
+                        IF cell 26 goal <= 0.5:
+                          return 2.0144690275192261
+                        ELSE:
+                          return 1.9938825368881226
+                    ELSE:
+                      IF cell 26 goal <= 0.5:
+                        IF cell 28 wall <= 0.5:
+                          return 1.9930597969463892
+                        ELSE:
+                          return 2.0018744468688965
+                      ELSE:
+                        IF cell 27 goal <= 0.5:
+                          return 1.9879363298416137
+                        ELSE:
+                          return 1.9828999042510986
+                  ELSE:
+                    IF cell 26 goal <= 0.5:
+                      IF cell 26 player <= 0.5:
+                        IF cell 16 goal <= 0.5:
+                          return 1.9860433638095856
+                        ELSE:
+                          return 1.9950248003005981
+                      ELSE:
+                        IF cell 14 wall <= 0.5:
+                          return 1.9985330104827881
+                        ELSE:
+                          return 1.9950408935546875
+                    ELSE:
+                      IF cell 8 player <= 0.5:
+                        return 1.9774178266525269
+                      ELSE:
+                        return 1.9708794355392456
+                ELSE:
+                  IF cell 19 wall <= 0.5:
+                    IF cell 10 goal <= 0.5:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 13 goal <= 0.5:
+                          return 0.11766459047794342
+                        ELSE:
+                          return 0.24920666590332985
+                      ELSE:
+                        IF cell 25 player <= 0.5:
+                          return 0.42905342578887939
+                        ELSE:
+                          return 0.3971429169178009
+                    ELSE:
+                      IF cell 16 player <= 0.5:
+                        return 0.37622624635696411
+                      ELSE:
+                        return 0.55073988437652588
+                  ELSE:
+                    IF cell 9 player <= 0.5:
+                      return 1.6330797672271729
+                    ELSE:
+                      return 0.24871903657913208
+            ELSE:
+              IF cell 25 goal <= 0.5:
+                IF cell 8 wall <= 0.5:
+                  IF cell 7 wall <= 0.5:
+                    IF cell 16 wall <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 15 player <= 0.5:
+                          return 1.9960201225782697
+                        ELSE:
+                          return 1.9846055905024211
+                      ELSE:
+                        IF cell 14 player <= 0.5:
+                          return 2.00298437277476
+                        ELSE:
+                          return 1.9814541339874268
+                    ELSE:
+                      IF cell 13 goal <= 0.5:
+                        IF cell 7 goal <= 0.5:
+                          return 1.9867538690567017
+                        ELSE:
+                          return 1.9824045896530151
+                      ELSE:
+                        return 1.991674542427063
+                  ELSE:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return 1.9923878610134125
+                        ELSE:
+                          return 1.9892051815986633
+                      ELSE:
+                        return 1.983465313911438
+                    ELSE:
+                      IF cell 13 wall <= 0.5:
+                        IF cell 16 player <= 0.5:
+                          return 1.9847318530082703
+                        ELSE:
+                          return 1.9883208274841309
+                      ELSE:
+                        IF cell 26 player <= 0.5:
+                          return 1.9822932481765747
+                        ELSE:
+                          return 1.9795516729354858
+                ELSE:
+                  IF cell 10 goal <= 0.5:
+                    IF cell 27 wall <= 0.5:
+                      IF cell 27 player <= 0.5:
+                        IF cell 13 player <= 0.5:
+                          return 2.0015387402640448
+                        ELSE:
+                          return 1.9964593648910522
+                      ELSE:
+                        return 2.009601354598999
+                    ELSE:
+                      IF cell 15 player <= 0.5:
+                        IF cell 13 player <= 0.5:
+                          return 2.0047712326049805
+                        ELSE:
+                          return 2.0052571296691895
+                      ELSE:
+                        return 2.0105354785919189
+                  ELSE:
+                    IF cell 16 player <= 0.5:
+                      IF cell 10 player <= 0.5:
+                        return 2.0146627426147461
+                      ELSE:
+                        return 2.013545036315918
+                    ELSE:
+                      return 2.0175743103027344
+              ELSE:
+                IF cell 13 wall <= 0.5:
+                  IF cell 8 goal <= 0.5:
+                    IF cell 7 goal <= 0.5:
+                      IF cell 28 goal <= 0.5:
+                        IF cell 15 goal <= 0.5:
+                          return 0.15432405662609311
+                        ELSE:
+                          return 0.33149395138025284
+                      ELSE:
+                        IF cell 27 wall <= 0.5:
+                          return 0.44673347473144531
+                        ELSE:
+                          return 0.2642839327454567
+                    ELSE:
+                      IF cell 15 wall <= 0.5:
+                        IF cell 9 wall <= 0.5:
+                          return 0.29075142741203308
+                        ELSE:
+                          return 0.365496426820755
+                      ELSE:
+                        return 1.1062498092651367
+                  ELSE:
+                    return 1.3659300804138184
+                ELSE:
+                  IF cell 15 goal <= 0.5:
+                    IF cell 27 goal <= 0.5:
+                      return 1.9228742122650146
+                    ELSE:
+                      return 1.8008456230163574
+                  ELSE:
+                    return 0.42492160201072693
+          ELSE:
+            IF cell 28 goal <= 0.5:
+              IF cell 26 player <= 0.5:
+                IF cell 26 goal <= 0.5:
+                  IF cell 27 wall <= 0.5:
+                    IF cell 26 wall <= 0.5:
+                      IF cell 25 player <= 0.5:
+                        IF cell 13 goal <= 0.5:
+                          return 1.9991963913566189
+                        ELSE:
+                          return 2.003174364566803
+                      ELSE:
+                        IF cell 20 goal <= 0.5:
+                          return 1.9897567927837372
+                        ELSE:
+                          return 2.004256010055542
+                    ELSE:
+                      IF cell 19 player <= 0.5:
+                        IF cell 8 goal <= 0.5:
+                          return 1.9915082057317097
+                        ELSE:
+                          return 1.9978691339492798
+                      ELSE:
+                        return 2.0001919269561768
+                  ELSE:
+                    IF cell 19 goal <= 0.5:
+                      IF cell 13 goal <= 0.5:
+                        IF cell 15 player <= 0.5:
+                          return 2.0014507174491882
+                        ELSE:
+                          return 1.9970688819885254
+                      ELSE:
+                        IF cell 9 wall <= 0.5:
+                          return 2.005082368850708
+                        ELSE:
+                          return 2.0056312084197998
+                    ELSE:
+                      IF cell 19 player <= 0.5:
+                        IF cell 10 wall <= 0.5:
+                          return 2.0086619853973389
+                        ELSE:
+                          return 2.0060617923736572
+                      ELSE:
+                        return 2.0136313438415527
+                ELSE:
+                  IF cell 7 goal <= 0.5:
+                    IF cell 21 wall <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 16 wall <= 0.5:
+                          return 1.9923123802457536
+                        ELSE:
+                          return 1.9944270849227905
+                      ELSE:
+                        IF cell 15 player <= 0.5:
+                          return 2.0007658004760742
+                        ELSE:
+                          return 1.9997965097427368
+                    ELSE:
+                      return 2.0073409080505371
+                  ELSE:
+                    IF cell 13 player <= 0.5:
+                      return 1.9870824813842773
+                    ELSE:
+                      return 1.9815844297409058
+              ELSE:
+                IF cell 27 goal <= 0.5:
+                  IF cell 8 goal <= 0.5:
+                    IF cell 13 goal <= 0.5:
+                      IF cell 7 wall <= 0.5:
+                        IF cell 13 wall <= 0.5:
+                          return 1.9947603940963745
+                        ELSE:
+                          return 1.995854377746582
+                      ELSE:
+                        return 1.991634726524353
+                    ELSE:
+                      return 2.0033767223358154
+                  ELSE:
+                    return 1.9782061576843262
+                ELSE:
+                  return 1.3196297883987427
+            ELSE:
+              IF cell 16 goal <= 0.5:
+                IF cell 7 goal <= 0.5:
+                  IF cell 9 goal <= 0.5:
+                    IF cell 19 goal <= 0.5:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 14 wall <= 0.5:
+                          return 0.13288503346432531
+                        ELSE:
+                          return 0.26607992748419446
+                      ELSE:
+                        IF cell 7 wall <= 0.5:
+                          return 0.3439978539943695
+                        ELSE:
+                          return 0.18520604074001312
+                    ELSE:
+                      IF cell 9 player <= 0.5:
+                        return 0.50632977485656738
+                      ELSE:
+                        return 0.36419963836669922
+                  ELSE:
+                    return 0.56213855743408203
+                ELSE:
+                  IF cell 16 wall <= 0.5:
+                    return 1.7369296550750732
+                  ELSE:
+                    return 0.38067740201950073
+              ELSE:
+                IF cell 22 player <= 0.5:
+                  IF cell 9 player <= 0.5:
+                    return 1.435588002204895
+                  ELSE:
+                    return 1.476396918296814
+                ELSE:
+                  return 1.8379694223403931
+        ELSE:
+          IF cell 13 wall <= 0.5:
+            IF cell 10 goal <= 0.5:
+              IF cell 28 goal <= 0.5:
+                IF cell 19 wall <= 0.5:
+                  IF cell 13 goal <= 0.5:
+                    IF cell 15 wall <= 0.5:
+                      IF cell 27 goal <= 0.5:
+                        IF cell 26 wall <= 0.5:
+                          return 0.12351600267963174
+                        ELSE:
+                          return 0.20218836427058862
+                      ELSE:
+                        IF cell 9 goal <= 0.5:
+                          return 0.30453336395715414
+                        ELSE:
+                          return 0.028835888020694256
+                    ELSE:
+                      IF cell 22 wall <= 0.5:
+                        IF cell 26 goal <= 0.5:
+                          return 0.16992193041369319
+                        ELSE:
+                          return 0.53384238481521606
+                      ELSE:
+                        return 1.1522002220153809
+                  ELSE:
+                    IF cell 16 wall <= 0.5:
+                      IF cell 7 goal <= 0.5:
+                        IF cell 21 wall <= 0.5:
+                          return 0.18220910545000257
+                        ELSE:
+                          return 0.41625962406396866
+                      ELSE:
+                        IF cell 21 player <= 0.5:
+                          return 0.54509961605072021
+                        ELSE:
+                          return 0.46503099799156189
+                    ELSE:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 7 player <= 0.5:
+                          return 0.47550834715366364
+                        ELSE:
+                          return 0.56028985977172852
+                      ELSE:
+                        IF cell 8 player <= 0.5:
+                          return 0.82694429159164429
+                        ELSE:
+                          return 0.67757594585418701
+                ELSE:
+                  IF cell 9 player <= 0.5:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 16 goal <= 0.5:
+                        IF cell 21 goal <= 0.5:
+                          return 0.20277564534369638
+                        ELSE:
+                          return 0.59907376766204834
+                      ELSE:
+                        IF cell 8 player <= 0.5:
+                          return 0.64760160446166992
+                        ELSE:
+                          return 0.65709006786346436
+                    ELSE:
+                      IF cell 28 wall <= 0.5:
+                        return 1.1085573434829712
+                      ELSE:
+                        IF cell 10 player <= 0.5:
+                          return 0.53916916251182556
+                        ELSE:
+                          return 0.81640052795410156
+                  ELSE:
+                    IF cell 22 goal <= 0.5:
+                      return 1.5843812227249146
+                    ELSE:
+                      return 0.94732058048248291
+              ELSE:
+                IF cell 15 wall <= 0.5:
+                  IF cell 26 goal <= 0.5:
+                    IF cell 22 goal <= 0.5:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 8 wall <= 0.5:
+                          return 0.20371822486149854
+                        ELSE:
+                          return 0.42221742868423462
+                      ELSE:
+                        IF cell 28 player <= 0.5:
+                          return 0.45538972814877826
+                        ELSE:
+                          return 1.3097662925720215
+                    ELSE:
+                      IF cell 21 player <= 0.5:
+                        IF cell 26 player <= 0.5:
+                          return 0.5849023163318634
+                        ELSE:
+                          return 0.74410295486450195
+                      ELSE:
+                        return 0.91824346780776978
+                  ELSE:
+                    return 1.2935335636138916
+                ELSE:
+                  IF cell 26 wall <= 0.5:
+                    IF cell 25 goal <= 0.5:
+                      return 0.50671303272247314
+                    ELSE:
+                      IF cell 9 player <= 0.5:
+                        return 0.819130539894104
+                      ELSE:
+                        return 0.68697261810302734
+                  ELSE:
+                    IF cell 7 player <= 0.5:
+                      IF cell 25 player <= 0.5:
+                        return 1.1525653600692749
+                      ELSE:
+                        return 1.2409175634384155
+                    ELSE:
+                      return 0.73420113325119019
+            ELSE:
+              IF cell 7 wall <= 0.5:
+                IF cell 9 wall <= 0.5:
+                  IF cell 15 player <= 0.5:
+                    IF cell 15 wall <= 0.5:
+                      IF cell 25 wall <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return 0.11202048882842064
+                        ELSE:
+                          return 0.24957673251628876
+                      ELSE:
+                        IF cell 13 player <= 0.5:
+                          return 0.3095056563615799
+                        ELSE:
+                          return 0.29363590478897095
+                    ELSE:
+                      IF cell 10 player <= 0.5:
+                        IF cell 22 player <= 0.5:
+                          return 0.43045040220022202
+                        ELSE:
+                          return 0.52494686841964722
+                      ELSE:
+                        return 0.80345064401626587
+                  ELSE:
+                    IF cell 25 wall <= 0.5:
+                      return 0.75808596611022949
+                    ELSE:
+                      return 0.68367940187454224
+                ELSE:
+                  IF cell 27 player <= 0.5:
+                    return 0.92000800371170044
+                  ELSE:
+                    return 1.0635849237442017
+              ELSE:
+                IF cell 15 wall <= 0.5:
+                  IF cell 22 goal <= 0.5:
+                    IF cell 16 player <= 0.5:
+                      IF cell 8 player <= 0.5:
+                        IF cell 25 goal <= 0.5:
+                          return 0.65000452597935998
+                        ELSE:
+                          return 0.46181920170783997
+                      ELSE:
+                        return 0.39199045300483704
+                    ELSE:
+                      return 0.95372450351715088
+                  ELSE:
+                    IF cell 16 player <= 0.5:
+                      IF cell 21 player <= 0.5:
+                        return 1.0383284091949463
+                      ELSE:
+                        return 1.3701697587966919
+                    ELSE:
+                      return 1.7776719331741333
+                ELSE:
+                  return 1.9912902116775513
+          ELSE:
+            IF cell 15 wall <= 0.5:
+              IF cell 19 wall <= 0.5:
+                IF cell 25 wall <= 0.5:
+                  IF cell 21 wall <= 0.5:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 9 goal <= 0.5:
+                          return 0.30374710841311348
+                        ELSE:
+                          return 0.51664219548304879
+                      ELSE:
+                        IF cell 28 wall <= 0.5:
+                          return 0.53141854703426361
+                        ELSE:
+                          return 0.77293041348457336
+                    ELSE:
+                      IF cell 7 wall <= 0.5:
+                        IF cell 16 player <= 0.5:
+                          return 0.50097668170928955
+                        ELSE:
+                          return 0.95406234264373779
+                      ELSE:
+                        IF cell 28 player <= 0.5:
+                          return 0.76479518413543701
+                        ELSE:
+                          return 1.0817943811416626
+                  ELSE:
+                    return 1.5831344127655029
+                ELSE:
+                  IF cell 15 player <= 0.5:
+                    IF cell 28 player <= 0.5:
+                      return 0.53654897212982178
+                    ELSE:
+                      return 1.0847285985946655
+                  ELSE:
+                    return 2.0025534629821777
+              ELSE:
+                IF cell 16 player <= 0.5:
+                  IF cell 15 player <= 0.5:
+                    return 1.9263074398040771
+                  ELSE:
+                    return 1.9597243070602417
+                ELSE:
+                  return 1.8535575866699219
+            ELSE:
+              IF cell 19 player <= 0.5:
+                IF cell 22 player <= 0.5:
+                  return 2.0191686153411865
+                ELSE:
+                  return 2.0236852169036865
+              ELSE:
+                return 1.9630199670791626
+    ELSE:
+      IF cell 14 box <= 0.5:
+        IF cell 20 box <= 0.5:
+          IF cell 28 box <= 0.5:
+            IF cell 7 box <= 0.5:
+              IF cell 25 box <= 0.5:
+                IF cell 10 box <= 0.5:
+                  IF cell 27 wall <= 0.5:
+                    IF cell 26 wall <= 0.5:
+                      IF cell 13 wall <= 0.5:
+                        IF cell 22 box <= 0.5:
+                          return 0.70491724311124304
+                        ELSE:
+                          return 0.90775201106502579
+                      ELSE:
+                        IF cell 8 box <= 0.5:
+                          return 0.49859658826232678
+                        ELSE:
+                          return 1.1885157962856086
+                    ELSE:
+                      IF cell 27 box <= 0.5:
+                        IF cell 25 goal <= 0.5:
+                          return 0.70653850484864211
+                        ELSE:
+                          return 1.3441486716270448
+                      ELSE:
+                        IF cell 27 goal <= 0.5:
+                          return 2.0057716766993203
+                        ELSE:
+                          return 0.25133193222184974
+                  ELSE:
+                    IF cell 14 goal <= 0.5:
+                      IF cell 26 box <= 0.5:
+                        IF cell 9 wall <= 0.5:
+                          return 0.7694297026389757
+                        ELSE:
+                          return 1.5302012960116069
+                      ELSE:
+                        IF cell 26 goal <= 0.5:
+                          return 2.007637083530426
+                        ELSE:
+                          return 0.3839660052742277
+                    ELSE:
+                      IF cell 22 player <= 0.5:
+                        IF cell 26 player <= 0.5:
+                          return 2.0225128173828124
+                        ELSE:
+                          return 1.927398681640625
+                      ELSE:
+                        IF cell 10 goal <= 0.5:
+                          return 1.9565163850784302
+                        ELSE:
+                          return 0.38325798511505127
+                ELSE:
+                  IF cell 10 goal <= 0.5:
+                    IF cell 9 player <= 0.5:
+                      IF cell 16 goal <= 0.5:
+                        IF cell 20 player <= 0.5:
+                          return 1.9923521142075027
+                        ELSE:
+                          return 1.9661510586738586
+                      ELSE:
+                        IF cell 13 wall <= 0.5:
+                          return 2.0007428973913193
+                        ELSE:
+                          return 2.0084394454956054
+                    ELSE:
+                      IF cell 16 goal <= 0.5:
+                        IF cell 13 goal <= 0.5:
+                          return 1.9843353827794392
+                        ELSE:
+                          return 2.0037713050842285
+                      ELSE:
+                        return 1.627759575843811
+                  ELSE:
+                    IF cell 22 wall <= 0.5:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 7 wall <= 0.5:
+                          return 0.13877215959131717
+                        ELSE:
+                          return 0.068542152192563779
+                      ELSE:
+                        IF cell 22 player <= 0.5:
+                          return 0.47583129008611041
+                        ELSE:
+                          return 0.33374691009521484
+                    ELSE:
+                      IF cell 19 goal <= 0.5:
+                        IF cell 28 player <= 0.5:
+                          return 0.19592653214931488
+                        ELSE:
+                          return 0.69057691097259521
+                      ELSE:
+                        IF cell 26 player <= 0.5:
+                          return 1.3467326164245605
+                        ELSE:
+                          return 1.2240701913833618
+              ELSE:
+                IF cell 25 goal <= 0.5:
+                  IF cell 8 wall <= 0.5:
+                    IF cell 19 wall <= 0.5:
+                      IF cell 15 goal <= 0.5:
+                        IF cell 15 wall <= 0.5:
+                          return 1.9971448969841004
+                        ELSE:
+                          return 1.9866915941238403
+                      ELSE:
+                        IF cell 22 goal <= 0.5:
+                          return 1.9857021040386624
+                        ELSE:
+                          return 1.9974097013473511
+                    ELSE:
+                      IF cell 28 wall <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return 2.002432644367218
+                        ELSE:
+                          return 1.9987674951553345
+                      ELSE:
+                        IF cell 15 goal <= 0.5:
+                          return 2.0258016586303711
+                        ELSE:
+                          return 2.0221023559570312
+                  ELSE:
+                    IF cell 26 goal <= 0.5:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 26 player <= 0.5:
+                          return 2.008790135383606
+                        ELSE:
+                          return 2.0096807479858398
+                      ELSE:
+                        return 2.0129218101501465
+                    ELSE:
+                      IF cell 27 wall <= 0.5:
+                        return 2.0185987949371338
+                      ELSE:
+                        return 2.0265853404998779
+                ELSE:
+                  IF cell 7 goal <= 0.5:
+                    IF cell 22 wall <= 0.5:
+                      IF cell 20 wall <= 0.5:
+                        IF cell 19 goal <= 0.5:
+                          return 0.14072623114603069
+                        ELSE:
+                          return 0.36829876899719238
+                      ELSE:
+                        IF cell 13 goal <= 0.5:
+                          return 0.21099386115868887
+                        ELSE:
+                          return 0.48331911861896515
+                    ELSE:
+                      IF cell 9 wall <= 0.5:
+                        return 0.16627715528011322
+                      ELSE:
+                        IF cell 28 player <= 0.5:
+                          return 0.40087789297103882
+                        ELSE:
+                          return 0.61179184913635254
+                  ELSE:
+                    IF cell 27 player <= 0.5:
+                      IF cell 15 player <= 0.5:
+                        return 0.075345680117607117
+                      ELSE:
+                        return 0.43096566200256348
+                    ELSE:
+                      return 1.7226155996322632
+            ELSE:
+              IF cell 7 goal <= 0.5:
+                IF cell 14 wall <= 0.5:
+                  IF cell 26 wall <= 0.5:
+                    IF cell 16 goal <= 0.5:
+                      IF cell 9 goal <= 0.5:
+                        IF cell 27 wall <= 0.5:
+                          return 1.9943133427037134
+                        ELSE:
+                          return 2.0005236625671388
+                      ELSE:
+                        IF cell 25 goal <= 0.5:
+                          return 2.0030834674835205
+                        ELSE:
+                          return 1.990904688835144
+                    ELSE:
+                      IF cell 25 wall <= 0.5:
+                        IF cell 19 player <= 0.5:
+                          return 2.0050344069798789
+                        ELSE:
+                          return 2.0119270086288452
+                      ELSE:
+                        IF cell 22 player <= 0.5:
+                          return 1.9938633441925049
+                        ELSE:
+                          return 1.9922504425048828
+                  ELSE:
+                    IF cell 25 player <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 25 goal <= 0.5:
+                          return 1.9969722628593445
+                        ELSE:
+                          return 2.0061209201812744
+                      ELSE:
+                        IF cell 13 wall <= 0.5:
+                          return 2.0098563432693481
+                        ELSE:
+                          return 2.0045492649078369
+                    ELSE:
+                      return 2.0288736820220947
+                ELSE:
+                  IF cell 9 wall <= 0.5:
+                    IF cell 9 goal <= 0.5:
+                      IF cell 22 goal <= 0.5:
+                        IF cell 8 wall <= 0.5:
+                          return 2.0025878747304282
+                        ELSE:
+                          return 1.9997953176498413
+                      ELSE:
+                        IF cell 13 player <= 0.5:
+                          return 2.0130422115325928
+                        ELSE:
+                          return 2.0078499317169189
+                    ELSE:
+                      IF cell 26 player <= 0.5:
+                        return 2.0132045745849609
+                      ELSE:
+                        return 2.0112924575805664
+                  ELSE:
+                    IF cell 13 player <= 0.5:
+                      return 2.0165021419525146
+                    ELSE:
+                      return 2.0168266296386719
+              ELSE:
+                IF cell 8 player <= 0.5:
+                  IF cell 9 wall <= 0.5:
+                    IF cell 19 wall <= 0.5:
+                      IF cell 25 player <= 0.5:
+                        IF cell 22 wall <= 0.5:
+                          return 0.081879534416229416
+                        ELSE:
+                          return 0.17358816415071487
+                      ELSE:
+                        IF cell 15 wall <= 0.5:
+                          return 0.40309256315231323
+                        ELSE:
+                          return 0.20833723247051239
+                    ELSE:
+                      IF cell 15 wall <= 0.5:
+                        IF cell 22 player <= 0.5:
+                          return 0.13768244087696074
+                        ELSE:
+                          return 0.21790960431098938
+                      ELSE:
+                        IF cell 10 player <= 0.5:
+                          return 0.47430869936943054
+                        ELSE:
+                          return 0.47938117384910583
+                  ELSE:
+                    IF cell 10 wall <= 0.5:
+                      IF cell 28 player <= 0.5:
+                        return 0.38756534457206726
+                      ELSE:
+                        return 0.19430992007255554
+                    ELSE:
+                      return 0.42431402206420898
+                ELSE:
+                  return 0.5183594822883606
+          ELSE:
+            IF cell 28 goal <= 0.5:
+              IF cell 19 wall <= 0.5:
+                IF cell 14 wall <= 0.5:
+                  IF cell 16 wall <= 0.5:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 22 wall <= 0.5:
+                          return 1.9957713451650407
+                        ELSE:
+                          return 1.9904571175575256
+                      ELSE:
+                        IF cell 20 goal <= 0.5:
+                          return 1.9908615748087566
+                        ELSE:
+                          return 1.9794960021972656
+                    ELSE:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 20 goal <= 0.5:
+                          return 2.0009408848626271
+                        ELSE:
+                          return 1.9948697090148926
+                      ELSE:
+                        return 1.9906913042068481
+                  ELSE:
+                    IF cell 19 goal <= 0.5:
+                      IF cell 15 wall <= 0.5:
+                        return 1.9922026395797729
+                      ELSE:
+                        return 1.990026593208313
+                    ELSE:
+                      IF cell 26 wall <= 0.5:
+                        return 1.9806597232818604
+                      ELSE:
+                        IF cell 13 player <= 0.5:
+                          return 1.9854239225387573
+                        ELSE:
+                          return 1.985358715057373
+                ELSE:
+                  IF cell 10 goal <= 0.5:
+                    IF cell 9 player <= 0.5:
+                      IF cell 26 goal <= 0.5:
+                        IF cell 19 player <= 0.5:
+                          return 1.9999342858791351
+                        ELSE:
+                          return 2.0011086463928223
+                      ELSE:
+                        return 2.0028307437896729
+                    ELSE:
+                      return 2.0089821815490723
+                  ELSE:
+                    IF cell 13 player <= 0.5:
+                      return 2.0090241432189941
+                    ELSE:
+                      return 2.0053591728210449
+              ELSE:
+                IF cell 27 goal <= 0.5:
+                  IF cell 13 wall <= 0.5:
+                    IF cell 8 player <= 0.5:
+                      IF cell 10 player <= 0.5:
+                        return 1.9958149194717407
+                      ELSE:
+                        return 1.9951786994934082
+                    ELSE:
+                      return 1.9989808797836304
+                  ELSE:
+                    IF cell 9 player <= 0.5:
+                      return 2.0102934837341309
+                    ELSE:
+                      return 2.0165760517120361
+                ELSE:
+                  return 1.5470180511474609
+            ELSE:
+              IF cell 8 wall <= 0.5:
+                IF cell 13 goal <= 0.5:
+                  IF cell 20 wall <= 0.5:
+                    IF cell 19 goal <= 0.5:
+                      IF cell 14 wall <= 0.5:
+                        IF cell 27 wall <= 0.5:
+                          return 0.14822669759392737
+                        ELSE:
+                          return 0.29019616991281511
+                      ELSE:
+                        IF cell 26 player <= 0.5:
+                          return 0.37156619876623154
+                        ELSE:
+                          return 0.242862269282341
+                    ELSE:
+                      return 0.93286895751953125
+                  ELSE:
+                    IF cell 19 wall <= 0.5:
+                      IF cell 14 player <= 0.5:
+                        IF cell 10 goal <= 0.5:
+                          return 0.48743999004364014
+                        ELSE:
+                          return 0.56167745590209961
+                      ELSE:
+                        return 0.17543411254882812
+                    ELSE:
+                      return 0.97709661722183228
+                ELSE:
+                  return 1.6076974868774414
+              ELSE:
+                IF cell 7 goal <= 0.5:
+                  return 1.8702214956283569
+                ELSE:
+                  return 1.6025646924972534
+        ELSE:
+          IF cell 10 goal <= 0.5:
+            IF cell 27 wall <= 0.5:
+              IF cell 15 wall <= 0.5:
+                IF cell 26 wall <= 0.5:
+                  IF cell 16 wall <= 0.5:
+                    IF cell 7 wall <= 0.5:
+                      IF cell 19 wall <= 0.5:
+                        IF cell 26 goal <= 0.5:
+                          return 0.28403450503887595
+                        ELSE:
+                          return 0.1864119908162232
+                      ELSE:
+                        IF cell 28 wall <= 0.5:
+                          return 0.36504964562861814
+                        ELSE:
+                          return 1.1879478693008423
+                    ELSE:
+                      IF cell 13 goal <= 0.5:
+                        IF cell 9 goal <= 0.5:
+                          return 0.12241465580882505
+                        ELSE:
+                          return 0.25077168941497802
+                      ELSE:
+                        IF cell 28 player <= 0.5:
+                          return 0.74552831053733826
+                        ELSE:
+                          return 0.24680981040000916
+                  ELSE:
+                    IF cell 7 goal <= 0.5:
+                      IF cell 14 player <= 0.5:
+                        IF cell 22 wall <= 0.5:
+                          return 0.29400624914301765
+                        ELSE:
+                          return 0.52873749732971187
+                      ELSE:
+                        return 1.0094643831253052
+                    ELSE:
+                      IF cell 27 player <= 0.5:
+                        IF cell 8 wall <= 0.5:
+                          return 0.99296814203262329
+                        ELSE:
+                          return 0.84584587812423706
+                      ELSE:
+                        return 0.61937242746353149
+                ELSE:
+                  IF cell 13 goal <= 0.5:
+                    IF cell 20 goal <= 0.5:
+                      IF cell 16 player <= 0.5:
+                        IF cell 28 player <= 0.5:
+                          return 0.45848945175346573
+                        ELSE:
+                          return 0.26818087697029114
+                      ELSE:
+                        IF cell 16 goal <= 0.5:
+                          return 0.6169438362121582
+                        ELSE:
+                          return 0.64150047302246094
+                    ELSE:
+                      IF cell 16 player <= 0.5:
+                        IF cell 28 player <= 0.5:
+                          return 0.18069103785923549
+                        ELSE:
+                          return 0.11666340380907059
+                      ELSE:
+                        return 0.27161508798599243
+                  ELSE:
+                    IF cell 8 goal <= 0.5:
+                      IF cell 28 player <= 0.5:
+                        IF cell 14 player <= 0.5:
+                          return 0.69182122498750687
+                        ELSE:
+                          return 0.84399855136871338
+                      ELSE:
+                        return 0.51648837327957153
+                    ELSE:
+                      IF cell 9 player <= 0.5:
+                        IF cell 15 player <= 0.5:
+                          return 0.7324758768081665
+                        ELSE:
+                          return 0.96425765752792358
+                      ELSE:
+                        return 1.124311089515686
+              ELSE:
+                IF cell 22 wall <= 0.5:
+                  IF cell 13 goal <= 0.5:
+                    IF cell 19 wall <= 0.5:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 20 goal <= 0.5:
+                          return 0.23610355456670126
+                        ELSE:
+                          return 0.37524200569499622
+                      ELSE:
+                        return 0.65250641107559204
+                    ELSE:
+                      IF cell 25 player <= 0.5:
+                        IF cell 28 player <= 0.5:
+                          return 0.67374354600906372
+                        ELSE:
+                          return 0.68644464015960693
+                      ELSE:
+                        return 0.82485389709472656
+                  ELSE:
+                    IF cell 19 player <= 0.5:
+                      IF cell 16 wall <= 0.5:
+                        return 0.67446964979171753
+                      ELSE:
+                        IF cell 13 player <= 0.5:
+                          return 0.82297256588935852
+                        ELSE:
+                          return 0.75608497858047485
+                    ELSE:
+                      return 0.59474676847457886
+                ELSE:
+                  IF cell 19 player <= 0.5:
+                    IF cell 14 player <= 0.5:
+                      return 1.9948108196258545
+                    ELSE:
+                      return 1.9949216842651367
+                  ELSE:
+                    return 2.0086402893066406
+            ELSE:
+              IF cell 7 goal <= 0.5:
+                IF cell 16 goal <= 0.5:
+                  IF cell 25 goal <= 0.5:
+                    IF cell 25 wall <= 0.5:
+                      IF cell 16 player <= 0.5:
+                        IF cell 19 player <= 0.5:
+                          return 0.464464729030927
+                        ELSE:
+                          return 0.36426517367362976
+                      ELSE:
+                        return 0.7891613245010376
+                    ELSE:
+                      IF cell 28 player <= 0.5:
+                        return 0.21917669475078583
+                      ELSE:
+                        return 0.098043501377105713
+                  ELSE:
+                    IF cell 9 player <= 0.5:
+                      IF cell 8 player <= 0.5:
+                        IF cell 26 player <= 0.5:
+                          return 0.62420300642649329
+                        ELSE:
+                          return 0.5527644157409668
+                      ELSE:
+                        return 0.75131857395172119
+                    ELSE:
+                      IF cell 26 goal <= 0.5:
+                        IF cell 15 wall <= 0.5:
+                          return 0.7202489972114563
+                        ELSE:
+                          return 0.71357953548431396
+                      ELSE:
+                        return 0.75068175792694092
+                ELSE:
+                  IF cell 13 player <= 0.5:
+                    IF cell 9 wall <= 0.5:
+                      return 1.2855472564697266
+                    ELSE:
+                      return 1.1769551038742065
+                  ELSE:
+                    return 1.045801043510437
+              ELSE:
+                IF cell 26 player <= 0.5:
+                  IF cell 28 player <= 0.5:
+                    IF cell 8 wall <= 0.5:
+                      IF cell 10 player <= 0.5:
+                        return 1.2058764696121216
+                      ELSE:
+                        return 0.9299008846282959
+                    ELSE:
+                      IF cell 10 player <= 0.5:
+                        return 1.2202677726745605
+                      ELSE:
+                        return 1.3584122657775879
+                  ELSE:
+                    return 0.75540590286254883
+                ELSE:
+                  return 1.9639416933059692
+          ELSE:
+            IF cell 27 goal <= 0.5:
+              IF cell 27 wall <= 0.5:
+                IF cell 9 goal <= 0.5:
+                  IF cell 16 goal <= 0.5:
+                    IF cell 14 goal <= 0.5:
+                      IF cell 7 goal <= 0.5:
+                        IF cell 22 goal <= 0.5:
+                          return 0.36427538559354583
+                        ELSE:
+                          return 0.82899783338819233
+                      ELSE:
+                        return 1.4969693422317505
+                    ELSE:
+                      IF cell 15 wall <= 0.5:
+                        IF cell 7 player <= 0.5:
+                          return 0.53321743011474609
+                        ELSE:
+                          return 0.6175999641418457
+                      ELSE:
+                        IF cell 28 wall <= 0.5:
+                          return 1.2387895584106445
+                        ELSE:
+                          return 1.7394466400146484
+                  ELSE:
+                    IF cell 15 wall <= 0.5:
+                      IF cell 7 wall <= 0.5:
+                        return 0.87101519107818604
+                      ELSE:
+                        return 0.43394380807876587
+                    ELSE:
+                      IF cell 16 player <= 0.5:
+                        return 1.8991870880126953
+                      ELSE:
+                        return 1.9788422584533691
+                ELSE:
+                  return 1.9987246990203857
+              ELSE:
+                IF cell 19 player <= 0.5:
+                  IF cell 7 wall <= 0.5:
+                    IF cell 28 wall <= 0.5:
+                      IF cell 28 goal <= 0.5:
+                        IF cell 16 player <= 0.5:
+                          return 1.0328086614608765
+                        ELSE:
+                          return 1.1241865158081055
+                      ELSE:
+                        return 0.8441811203956604
+                    ELSE:
+                      return 1.6356828212738037
+                  ELSE:
+                    IF cell 14 goal <= 0.5:
+                      return 1.9045209884643555
+                    ELSE:
+                      return 1.523123025894165
+                ELSE:
+                  IF cell 7 goal <= 0.5:
+                    return 0.50817292928695679
+                  ELSE:
+                    return 0.68132388591766357
+            ELSE:
+              IF cell 26 player <= 0.5:
+                return 1.7499245405197144
+              ELSE:
+                return 1.9706950187683105
+      ELSE:
+        IF cell 25 goal <= 0.5:
+          IF cell 10 goal <= 0.5:
+            IF cell 15 wall <= 0.5:
+              IF cell 13 wall <= 0.5:
+                IF cell 25 player <= 0.5:
+                  IF cell 7 goal <= 0.5:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 22 wall <= 0.5:
+                        IF cell 20 wall <= 0.5:
+                          return 0.16149315765114869
+                        ELSE:
+                          return 0.26657872419390416
+                      ELSE:
+                        IF cell 7 wall <= 0.5:
+                          return 0.21002105623483658
+                        ELSE:
+                          return 0.50924055278301239
+                    ELSE:
+                      IF cell 19 wall <= 0.5:
+                        IF cell 22 player <= 0.5:
+                          return 0.21474660851527005
+                        ELSE:
+                          return 0.68309164047241211
+                      ELSE:
+                        IF cell 16 player <= 0.5:
+                          return 0.41238699356714886
+                        ELSE:
+                          return 0.51722483336925507
+                  ELSE:
+                    IF cell 14 goal <= 0.5:
+                      IF cell 7 player <= 0.5:
+                        IF cell 13 goal <= 0.5:
+                          return 0.18078591674566269
+                        ELSE:
+                          return 0.39701959192752839
+                      ELSE:
+                        return 1.0068750381469727
+                    ELSE:
+                      return 1.0452350378036499
+                ELSE:
+                  IF cell 22 goal <= 0.5:
+                    IF cell 16 goal <= 0.5:
+                      IF cell 7 wall <= 0.5:
+                        IF cell 13 goal <= 0.5:
+                          return 0.28551115757889217
+                        ELSE:
+                          return 0.44242995977401733
+                      ELSE:
+                        IF cell 13 goal <= 0.5:
+                          return 0.56092542409896851
+                        ELSE:
+                          return 0.34193891286849976
+                    ELSE:
+                      IF cell 9 wall <= 0.5:
+                        return 0.39685726165771484
+                      ELSE:
+                        return 0.7191169261932373
+                  ELSE:
+                    IF cell 16 goal <= 0.5:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 26 wall <= 0.5:
+                          return 0.13823698461055756
+                        ELSE:
+                          return 0.059375934302806854
+                      ELSE:
+                        return 0.24118852615356445
+                    ELSE:
+                      return 0.31932252645492554
+              ELSE:
+                IF cell 28 goal <= 0.5:
+                  IF cell 27 wall <= 0.5:
+                    IF cell 16 goal <= 0.5:
+                      IF cell 9 goal <= 0.5:
+                        IF cell 25 player <= 0.5:
+                          return 0.1946685492992401
+                        ELSE:
+                          return 0.56534135341644287
+                      ELSE:
+                        IF cell 7 player <= 0.5:
+                          return 0.38700992531246609
+                        ELSE:
+                          return 0.19392450650533041
+                    ELSE:
+                      IF cell 20 goal <= 0.5:
+                        IF cell 10 player <= 0.5:
+                          return 0.45804128050804138
+                        ELSE:
+                          return 0.6835448145866394
+                      ELSE:
+                        IF cell 9 player <= 0.5:
+                          return 0.24599666893482208
+                        ELSE:
+                          return 0.27974361181259155
+                  ELSE:
+                    IF cell 20 player <= 0.5:
+                      return 0.77505224943161011
+                    ELSE:
+                      return 0.50901007652282715
+                ELSE:
+                  IF cell 25 wall <= 0.5:
+                    return 0.80397528409957886
+                  ELSE:
+                    IF cell 26 player <= 0.5:
+                      return 1.798359751701355
+                    ELSE:
+                      return 1.9769737720489502
+            ELSE:
+              IF cell 20 goal <= 0.5:
+                IF cell 27 goal <= 0.5:
+                  IF cell 16 wall <= 0.5:
+                    IF cell 25 player <= 0.5:
+                      IF cell 7 player <= 0.5:
+                        IF cell 26 goal <= 0.5:
+                          return 0.67891616480691097
+                        ELSE:
+                          return 0.57186569571495061
+                      ELSE:
+                        return 0.31396830081939697
+                    ELSE:
+                      IF cell 27 wall <= 0.5:
+                        IF cell 22 goal <= 0.5:
+                          return 0.80455899238586426
+                        ELSE:
+                          return 0.87219959497451782
+                      ELSE:
+                        return 0.97899210453033447
+                  ELSE:
+                    IF cell 19 player <= 0.5:
+                      IF cell 27 player <= 0.5:
+                        IF cell 22 player <= 0.5:
+                          return 0.46914857625961304
+                        ELSE:
+                          return 0.4462864100933075
+                      ELSE:
+                        return 0.40660187602043152
+                    ELSE:
+                      return 0.38256171345710754
+                ELSE:
+                  return 0.14267227053642273
+              ELSE:
+                IF cell 7 goal <= 0.5:
+                  IF cell 19 player <= 0.5:
+                    IF cell 28 player <= 0.5:
+                      IF cell 8 player <= 0.5:
+                        IF cell 13 player <= 0.5:
+                          return 0.44322869181632996
+                        ELSE:
+                          return 0.40834745764732361
+                      ELSE:
+                        return 0.3662455677986145
+                    ELSE:
+                      return 0.28325155377388
+                  ELSE:
+                    return 0.61403101682662964
+                ELSE:
+                  IF cell 13 player <= 0.5:
+                    IF cell 16 player <= 0.5:
+                      IF cell 20 player <= 0.5:
+                        return 0.15802125632762909
+                      ELSE:
+                        return 0.15509533882141113
+                    ELSE:
+                      return 0.21666388213634491
+                  ELSE:
+                    return 0.25336253643035889
+          ELSE:
+            IF cell 27 wall <= 0.5:
+              IF cell 9 goal <= 0.5:
+                IF cell 27 goal <= 0.5:
+                  IF cell 7 goal <= 0.5:
+                    IF cell 19 wall <= 0.5:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 26 wall <= 0.5:
+                          return 0.48023117375042701
+                        ELSE:
+                          return 0.1788069201367242
+                      ELSE:
+                        IF cell 13 player <= 0.5:
+                          return 0.62841594219207764
+                        ELSE:
+                          return 1.384721040725708
+                    ELSE:
+                      IF cell 14 goal <= 0.5:
+                        return 1.145686149597168
+                      ELSE:
+                        return 0.83556169271469116
+                  ELSE:
+                    IF cell 7 player <= 0.5:
+                      return 0.69027787446975708
+                    ELSE:
+                      return 1.3057358264923096
+                ELSE:
+                  return 1.3590598106384277
+              ELSE:
+                return 2.0079360008239746
+            ELSE:
+              IF cell 8 wall <= 0.5:
+                return 0.50699746608734131
+              ELSE:
+                IF cell 14 goal <= 0.5:
+                  return 1.8468822240829468
+                ELSE:
+                  return 1.9509396553039551
+        ELSE:
+          IF cell 8 wall <= 0.5:
+            IF cell 28 goal <= 0.5:
+              IF cell 9 wall <= 0.5:
+                IF cell 27 goal <= 0.5:
+                  IF cell 16 wall <= 0.5:
+                    IF cell 15 wall <= 0.5:
+                      IF cell 14 goal <= 0.5:
+                        IF cell 8 goal <= 0.5:
+                          return 0.34420170973647723
+                        ELSE:
+                          return 0.099595531821250916
+                      ELSE:
+                        IF cell 16 player <= 0.5:
+                          return 0.045868981629610062
+                        ELSE:
+                          return 0.030571596696972847
+                    ELSE:
+                      IF cell 8 goal <= 0.5:
+                        IF cell 16 player <= 0.5:
+                          return 0.874031662940979
+                        ELSE:
+                          return 0.58250308036804199
+                      ELSE:
+                        IF cell 16 player <= 0.5:
+                          return 0.41723661124706268
+                        ELSE:
+                          return 0.31983017921447754
+                  ELSE:
+                    IF cell 28 player <= 0.5:
+                      return 0.40812382102012634
+                    ELSE:
+                      return 1.2190927267074585
+                ELSE:
+                  IF cell 26 player <= 0.5:
+                    IF cell 28 player <= 0.5:
+                      IF cell 16 player <= 0.5:
+                        IF cell 20 player <= 0.5:
+                          return 0.5897400975227356
+                        ELSE:
+                          return 0.66753357648849487
+                      ELSE:
+                        IF cell 7 wall <= 0.5:
+                          return 0.68822425603866577
+                        ELSE:
+                          return 0.71647781133651733
+                    ELSE:
+                      return 0.46385851502418518
+                  ELSE:
+                    IF cell 7 wall <= 0.5:
+                      return 0.80699002742767334
+                    ELSE:
+                      return 0.78195136785507202
+              ELSE:
+                IF cell 25 player <= 0.5:
+                  IF cell 16 goal <= 0.5:
+                    return 0.96542704105377197
+                  ELSE:
+                    return 0.82446789741516113
+                ELSE:
+                  return 1.8643662929534912
+            ELSE:
+              IF cell 25 player <= 0.5:
+                return 1.2434061765670776
+              ELSE:
+                return 1.6071125268936157
+          ELSE:
+            IF cell 28 goal <= 0.5:
+              IF cell 26 wall <= 0.5:
+                IF cell 9 player <= 0.5:
+                  return 1.6867049932479858
+                ELSE:
+                  return 1.4897990226745605
+              ELSE:
+                return 2.0500195026397705
+            ELSE:
+              IF cell 26 player <= 0.5:
+                IF cell 10 player <= 0.5:
+                  IF cell 16 player <= 0.5:
+                    return 0.60231477022171021
+                  ELSE:
+                    return 0.62746864557266235
+                ELSE:
+                  return 0.73948466777801514
+              ELSE:
+                return 2.0082705020904541
+  ELSE:
+    IF cell 28 box <= 0.5:
+      IF cell 20 box <= 0.5:
+        IF cell 21 box <= 0.5:
+          IF cell 14 box <= 0.5:
+            IF cell 7 box <= 0.5:
+              IF cell 10 box <= 0.5:
+                IF cell 25 box <= 0.5:
+                  IF cell 8 wall <= 0.5:
+                    IF cell 10 wall <= 0.5:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return 0.62119754808235683
+                        ELSE:
+                          return 0.84073067972293269
+                      ELSE:
+                        IF cell 10 goal <= 0.5:
+                          return 0.76822975145137695
+                        ELSE:
+                          return 1.461717421358282
+                    ELSE:
+                      IF cell 9 box <= 0.5:
+                        IF cell 21 wall <= 0.5:
+                          return 0.80283801632305218
+                        ELSE:
+                          return 1.3243330317948545
+                      ELSE:
+                        IF cell 15 goal <= 0.5:
+                          return 1.97906440893809
+                        ELSE:
+                          return 0.072718570629755661
+                  ELSE:
+                    IF cell 9 box <= 0.5:
+                      IF cell 15 goal <= 0.5:
+                        IF cell 22 box <= 0.5:
+                          return 0.90186889591987118
+                        ELSE:
+                          return 1.4156969465315341
+                      ELSE:
+                        IF cell 7 player <= 0.5:
+                          return 0.12576581910252571
+                        ELSE:
+                          return 1.2256308794021606
+                    ELSE:
+                      IF cell 9 goal <= 0.5:
+                        IF cell 25 wall <= 0.5:
+                          return 1.9995964307051439
+                        ELSE:
+                          return 2.0088075002034507
+                      ELSE:
+                        IF cell 22 wall <= 0.5:
+                          return 0.28103273113568622
+                        ELSE:
+                          return 1.9872851371765137
+                ELSE:
+                  IF cell 25 goal <= 0.5:
+                    IF cell 8 wall <= 0.5:
+                      IF cell 14 wall <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return 1.9954562237922182
+                        ELSE:
+                          return 2.0068128108978271
+                      ELSE:
+                        IF cell 27 goal <= 0.5:
+                          return 2.003142237663269
+                        ELSE:
+                          return 2.0123364130655923
+                    ELSE:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 19 player <= 0.5:
+                          return 2.000122606754303
+                        ELSE:
+                          return 2.0108388662338257
+                      ELSE:
+                        IF cell 27 player <= 0.5:
+                          return 2.02492356300354
+                        ELSE:
+                          return 2.0272986888885498
+                  ELSE:
+                    IF cell 21 wall <= 0.5:
+                      IF cell 7 goal <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return 0.17123650279827415
+                        ELSE:
+                          return 1.2618861198425293
+                      ELSE:
+                        IF cell 20 wall <= 0.5:
+                          return 0.52528074383735657
+                        ELSE:
+                          return 1.9227836132049561
+                    ELSE:
+                      IF cell 9 goal <= 0.5:
+                        return 0.52254647016525269
+                      ELSE:
+                        return 1.8275737762451172
+              ELSE:
+                IF cell 10 goal <= 0.5:
+                  IF cell 28 goal <= 0.5:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 16 goal <= 0.5:
+                        IF cell 28 player <= 0.5:
+                          return 1.9941021231717841
+                        ELSE:
+                          return 1.9797793626785278
+                      ELSE:
+                        IF cell 7 goal <= 0.5:
+                          return 2.0043156147003174
+                        ELSE:
+                          return 1.9900596141815186
+                    ELSE:
+                      IF cell 20 goal <= 0.5:
+                        IF cell 15 goal <= 0.5:
+                          return 2.0034436668668474
+                        ELSE:
+                          return 1.9969789981842041
+                      ELSE:
+                        IF cell 21 player <= 0.5:
+                          return 2.0203454494476318
+                        ELSE:
+                          return 2.0211219787597656
+                  ELSE:
+                    IF cell 19 goal <= 0.5:
+                      IF cell 14 player <= 0.5:
+                        IF cell 8 goal <= 0.5:
+                          return 2.0109790861606598
+                        ELSE:
+                          return 2.0042836666107178
+                      ELSE:
+                        return 1.9984532594680786
+                    ELSE:
+                      IF cell 20 wall <= 0.5:
+                        IF cell 8 player <= 0.5:
+                          return 2.0025627613067627
+                        ELSE:
+                          return 2.0064373016357422
+                      ELSE:
+                        return 1.9926060438156128
+                ELSE:
+                  IF cell 28 goal <= 0.5:
+                    IF cell 22 wall <= 0.5:
+                      IF cell 13 wall <= 0.5:
+                        IF cell 16 wall <= 0.5:
+                          return 0.28549805825406854
+                        ELSE:
+                          return 0.62457065035899484
+                      ELSE:
+                        IF cell 21 wall <= 0.5:
+                          return 0.098549720086157325
+                        ELSE:
+                          return 0.4594743549823761
+                    ELSE:
+                      return 1.3377573490142822
+                  ELSE:
+                    IF cell 20 wall <= 0.5:
+                      IF cell 28 player <= 0.5:
+                        IF cell 20 player <= 0.5:
+                          return 0.2734549765785535
+                        ELSE:
+                          return 0.56729352474212646
+                      ELSE:
+                        return 0.57585519552230835
+                    ELSE:
+                      IF cell 19 wall <= 0.5:
+                        IF cell 25 player <= 0.5:
+                          return 0.77511072158813477
+                        ELSE:
+                          return 1.164412260055542
+                      ELSE:
+                        return 1.7265772819519043
+            ELSE:
+              IF cell 7 goal <= 0.5:
+                IF cell 13 goal <= 0.5:
+                  IF cell 10 goal <= 0.5:
+                    IF cell 8 wall <= 0.5:
+                      IF cell 16 goal <= 0.5:
+                        IF cell 19 goal <= 0.5:
+                          return 2.002742748260498
+                        ELSE:
+                          return 2.0090534389019012
+                      ELSE:
+                        IF cell 14 wall <= 0.5:
+                          return 2.0081008076667786
+                        ELSE:
+                          return 2.0202517509460449
+                    ELSE:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 16 wall <= 0.5:
+                          return 2.0059045553207397
+                        ELSE:
+                          return 2.0118021965026855
+                      ELSE:
+                        IF cell 10 player <= 0.5:
+                          return 2.0208752155303955
+                        ELSE:
+                          return 2.0199792385101318
+                  ELSE:
+                    IF cell 28 wall <= 0.5:
+                      IF cell 21 player <= 0.5:
+                        IF cell 15 goal <= 0.5:
+                          return 2.0165717942374095
+                        ELSE:
+                          return 2.0065348148345947
+                      ELSE:
+                        return 2.030442476272583
+                    ELSE:
+                      IF cell 27 wall <= 0.5:
+                        IF cell 27 player <= 0.5:
+                          return 2.0068285465240479
+                        ELSE:
+                          return 2.006662130355835
+                      ELSE:
+                        return 1.9938904047012329
+                ELSE:
+                  IF cell 8 wall <= 0.5:
+                    IF cell 13 player <= 0.5:
+                      IF cell 20 player <= 0.5:
+                        IF cell 26 player <= 0.5:
+                          return 1.987722635269165
+                        ELSE:
+                          return 1.9901435375213623
+                      ELSE:
+                        return 1.9904779195785522
+                    ELSE:
+                      return 1.9985419511795044
+                  ELSE:
+                    IF cell 16 goal <= 0.5:
+                      IF cell 21 player <= 0.5:
+                        IF cell 9 player <= 0.5:
+                          return 2.0027422904968262
+                        ELSE:
+                          return 1.9968749284744263
+                      ELSE:
+                        return 1.9950993061065674
+                    ELSE:
+                      return 2.0085206031799316
+              ELSE:
+                IF cell 16 wall <= 0.5:
+                  IF cell 9 wall <= 0.5:
+                    IF cell 10 wall <= 0.5:
+                      IF cell 26 goal <= 0.5:
+                        IF cell 20 wall <= 0.5:
+                          return 0.088752075719336673
+                        ELSE:
+                          return 0.19439645111560822
+                      ELSE:
+                        IF cell 20 player <= 0.5:
+                          return 0.2848065197467804
+                        ELSE:
+                          return 0.24696172773838043
+                    ELSE:
+                      IF cell 9 player <= 0.5:
+                        IF cell 8 player <= 0.5:
+                          return 0.49375291168689728
+                        ELSE:
+                          return 0.28545832633972168
+                      ELSE:
+                        return 0.16236975789070129
+                  ELSE:
+                    return 1.1609950065612793
+                ELSE:
+                  IF cell 21 wall <= 0.5:
+                    IF cell 26 player <= 0.5:
+                      IF cell 19 goal <= 0.5:
+                        IF cell 25 wall <= 0.5:
+                          return 0.54191881418228149
+                        ELSE:
+                          return 0.56682902574539185
+                      ELSE:
+                        return 0.62308818101882935
+                    ELSE:
+                      return 0.73099303245544434
+                  ELSE:
+                    return 1.9712984561920166
+          ELSE:
+            IF cell 8 wall <= 0.5:
+              IF cell 15 goal <= 0.5:
+                IF cell 20 wall <= 0.5:
+                  IF cell 13 wall <= 0.5:
+                    IF cell 21 wall <= 0.5:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 10 wall <= 0.5:
+                          return 0.18441193969920278
+                        ELSE:
+                          return 0.33831616726360825
+                      ELSE:
+                        IF cell 16 goal <= 0.5:
+                          return 0.60832633574803674
+                        ELSE:
+                          return 0.28069647075608373
+                    ELSE:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 16 wall <= 0.5:
+                          return 0.35043069266754651
+                        ELSE:
+                          return 1.0460970401763916
+                      ELSE:
+                        IF cell 26 player <= 0.5:
+                          return 0.68524488806724548
+                        ELSE:
+                          return 1.0527139902114868
+                  ELSE:
+                    IF cell 25 goal <= 0.5:
+                      IF cell 16 wall <= 0.5:
+                        IF cell 28 player <= 0.5:
+                          return 0.33807169388802277
+                        ELSE:
+                          return 0.58110854774713516
+                      ELSE:
+                        IF cell 22 player <= 0.5:
+                          return 0.74379277229309082
+                        ELSE:
+                          return 0.79219973087310791
+                    ELSE:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 7 wall <= 0.5:
+                          return 0.51453886429468787
+                        ELSE:
+                          return 0.96294405062993371
+                      ELSE:
+                        return 1.3373579978942871
+                ELSE:
+                  IF cell 21 wall <= 0.5:
+                    IF cell 19 wall <= 0.5:
+                      IF cell 13 goal <= 0.5:
+                        IF cell 19 goal <= 0.5:
+                          return 0.43312166538089514
+                        ELSE:
+                          return 0.15194809002180895
+                      ELSE:
+                        IF cell 25 goal <= 0.5:
+                          return 0.96056365966796875
+                        ELSE:
+                          return 0.55361298223336541
+                    ELSE:
+                      IF cell 25 goal <= 0.5:
+                        return 1.9851452112197876
+                      ELSE:
+                        IF cell 22 player <= 0.5:
+                          return 0.69919213652610779
+                        ELSE:
+                          return 0.62277299165725708
+                  ELSE:
+                    IF cell 13 player <= 0.5:
+                      return 1.9117254018783569
+                    ELSE:
+                      return 1.4094594717025757
+              ELSE:
+                IF cell 10 goal <= 0.5:
+                  IF cell 9 wall <= 0.5:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 13 wall <= 0.5:
+                        IF cell 9 goal <= 0.5:
+                          return 0.048901946124870602
+                        ELSE:
+                          return 0.13554832637310027
+                      ELSE:
+                        IF cell 19 goal <= 0.5:
+                          return 0.1565466895699501
+                        ELSE:
+                          return 0.10702846944332123
+                    ELSE:
+                      IF cell 7 player <= 0.5:
+                        IF cell 22 player <= 0.5:
+                          return 0.23007495701313019
+                        ELSE:
+                          return 0.2993742823600769
+                      ELSE:
+                        IF cell 28 wall <= 0.5:
+                          return 0.098394520580768585
+                        ELSE:
+                          return 0.18218876421451569
+                  ELSE:
+                    IF cell 20 wall <= 0.5:
+                      IF cell 28 player <= 0.5:
+                        IF cell 8 player <= 0.5:
+                          return 0.038345448672771454
+                        ELSE:
+                          return 0.020406212657690048
+                      ELSE:
+                        return 0.059915341436862946
+                    ELSE:
+                      IF cell 13 goal <= 0.5:
+                        return 0.90063983201980591
+                      ELSE:
+                        return 0.42543414235115051
+                ELSE:
+                  return 0.83744567632675171
+            ELSE:
+              IF cell 25 goal <= 0.5:
+                IF cell 10 goal <= 0.5:
+                  IF cell 10 wall <= 0.5:
+                    IF cell 14 goal <= 0.5:
+                      IF cell 19 goal <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return 0.34250576679523176
+                        ELSE:
+                          return 0.62446217238903046
+                      ELSE:
+                        IF cell 25 wall <= 0.5:
+                          return 1.0476529598236084
+                        ELSE:
+                          return 0.55921451250712073
+                    ELSE:
+                      IF cell 25 player <= 0.5:
+                        IF cell 7 player <= 0.5:
+                          return 0.1779464249100004
+                        ELSE:
+                          return 0.14124482870101929
+                      ELSE:
+                        return 0.3500170111656189
+                  ELSE:
+                    IF cell 16 player <= 0.5:
+                      IF cell 19 player <= 0.5:
+                        return 1.311060905456543
+                      ELSE:
+                        return 1.205268383026123
+                    ELSE:
+                      return 0.95334720611572266
+                ELSE:
+                  IF cell 7 wall <= 0.5:
+                    IF cell 9 player <= 0.5:
+                      return 0.68786543607711792
+                    ELSE:
+                      return 0.52251815795898438
+                  ELSE:
+                    IF cell 26 goal <= 0.5:
+                      IF cell 28 player <= 0.5:
+                        return 0.98749130964279175
+                      ELSE:
+                        return 1.0784026384353638
+                    ELSE:
+                      IF cell 16 player <= 0.5:
+                        return 1.6477233171463013
+                      ELSE:
+                        return 1.8283439874649048
+              ELSE:
+                IF cell 13 goal <= 0.5:
+                  IF cell 26 player <= 0.5:
+                    IF cell 26 wall <= 0.5:
+                      return 2.0134527683258057
+                    ELSE:
+                      return 2.0219130516052246
+                  ELSE:
+                    return 1.8455314636230469
+                ELSE:
+                  return 0.88477188348770142
+        ELSE:
+          IF cell 16 wall <= 0.5:
+            IF cell 22 wall <= 0.5:
+              IF cell 15 goal <= 0.5:
+                IF cell 8 wall <= 0.5:
+                  IF cell 13 wall <= 0.5:
+                    IF cell 21 goal <= 0.5:
+                      IF cell 25 wall <= 0.5:
+                        IF cell 20 wall <= 0.5:
+                          return 0.35424952680135474
+                        ELSE:
+                          return 0.62515194140947783
+                      ELSE:
+                        IF cell 22 goal <= 0.5:
+                          return 0.14501834042370321
+                        ELSE:
+                          return 0.33361340264479317
+                    ELSE:
+                      IF cell 14 wall <= 0.5:
+                        IF cell 25 player <= 0.5:
+                          return 0.15767373453293529
+                        ELSE:
+                          return 0.31246309479077655
+                      ELSE:
+                        IF cell 7 player <= 0.5:
+                          return 0.28960125396649045
+                        ELSE:
+                          return 0.37843716144561768
+                  ELSE:
+                    IF cell 20 goal <= 0.5:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 21 goal <= 0.5:
+                          return 0.20474447994943587
+                        ELSE:
+                          return 0.091999471187591553
+                      ELSE:
+                        IF cell 9 goal <= 0.5:
+                          return 0.29713840782642365
+                        ELSE:
+                          return 0.58018522709608078
+                    ELSE:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 26 goal <= 0.5:
+                          return 0.037440054650817602
+                        ELSE:
+                          return 0.072841119021177292
+                      ELSE:
+                        IF cell 20 player <= 0.5:
+                          return 0.21356639266014099
+                        ELSE:
+                          return 0.1356467604637146
+                ELSE:
+                  IF cell 10 goal <= 0.5:
+                    IF cell 27 wall <= 0.5:
+                      IF cell 25 player <= 0.5:
+                        IF cell 25 goal <= 0.5:
+                          return 0.27220436359445255
+                        ELSE:
+                          return 0.55788703759511316
+                      ELSE:
+                        return 0.93316274881362915
+                    ELSE:
+                      IF cell 20 player <= 0.5:
+                        IF cell 7 player <= 0.5:
+                          return 0.70896407365798952
+                        ELSE:
+                          return 0.98651272058486938
+                      ELSE:
+                        return 1.3676438331604004
+                  ELSE:
+                    IF cell 21 goal <= 0.5:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 7 player <= 0.5:
+                          return 1.3895704746246338
+                        ELSE:
+                          return 1.5891724824905396
+                      ELSE:
+                        return 2.0526864528656006
+                    ELSE:
+                      return 0.38489878177642822
+              ELSE:
+                IF cell 9 wall <= 0.5:
+                  IF cell 10 wall <= 0.5:
+                    IF cell 28 wall <= 0.5:
+                      IF cell 25 goal <= 0.5:
+                        IF cell 27 wall <= 0.5:
+                          return 0.05026543286402483
+                        ELSE:
+                          return 0.12505069226026536
+                      ELSE:
+                        return 0.26230281591415405
+                    ELSE:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 25 player <= 0.5:
+                          return 0.17349652945995331
+                        ELSE:
+                          return 0.22748733311891556
+                      ELSE:
+                        return 0.095288597047328949
+                  ELSE:
+                    IF cell 26 player <= 0.5:
+                      IF cell 13 player <= 0.5:
+                        IF cell 22 player <= 0.5:
+                          return 0.23665996640920639
+                        ELSE:
+                          return 0.21830461919307709
+                      ELSE:
+                        return 0.15440000593662262
+                    ELSE:
+                      return 0.11032155901193619
+                ELSE:
+                  IF cell 8 goal <= 0.5:
+                    IF cell 25 player <= 0.5:
+                      IF cell 28 player <= 0.5:
+                        IF cell 8 player <= 0.5:
+                          return 0.2667032778263092
+                        ELSE:
+                          return 0.23349396139383316
+                      ELSE:
+                        IF cell 13 goal <= 0.5:
+                          return 0.31910988688468933
+                        ELSE:
+                          return 0.3171316385269165
+                    ELSE:
+                      IF cell 10 wall <= 0.5:
+                        return 0.45313641428947449
+                      ELSE:
+                        return 0.51194769144058228
+                  ELSE:
+                    IF cell 26 player <= 0.5:
+                      IF cell 27 player <= 0.5:
+                        IF cell 7 player <= 0.5:
+                          return 0.031239677220582962
+                        ELSE:
+                          return 0.033118579536676407
+                      ELSE:
+                        return 0.028390130028128624
+                    ELSE:
+                      return 0.02553543820977211
+            ELSE:
+              IF cell 16 goal <= 0.5:
+                IF cell 14 wall <= 0.5:
+                  IF cell 15 goal <= 0.5:
+                    IF cell 9 goal <= 0.5:
+                      IF cell 27 goal <= 0.5:
+                        IF cell 28 goal <= 0.5:
+                          return 0.9736016631126404
+                        ELSE:
+                          return 0.64591284592946374
+                      ELSE:
+                        return 0.20807816088199615
+                    ELSE:
+                      IF cell 14 player <= 0.5:
+                        IF cell 26 player <= 0.5:
+                          return 0.36544588208198547
+                        ELSE:
+                          return 0.41449847817420959
+                      ELSE:
+                        return 0.57918393611907959
+                  ELSE:
+                    IF cell 9 goal <= 0.5:
+                      IF cell 28 wall <= 0.5:
+                        IF cell 9 player <= 0.5:
+                          return 0.32506169378757477
+                        ELSE:
+                          return 0.37131604552268982
+                      ELSE:
+                        return 0.41271978616714478
+                    ELSE:
+                      IF cell 10 player <= 0.5:
+                        IF cell 25 player <= 0.5:
+                          return 0.6621202826499939
+                        ELSE:
+                          return 0.6611095666885376
+                      ELSE:
+                        return 0.68988132476806641
+                ELSE:
+                  return 1.9200839996337891
+              ELSE:
+                IF cell 10 wall <= 0.5:
+                  IF cell 25 player <= 0.5:
+                    IF cell 26 player <= 0.5:
+                      IF cell 13 player <= 0.5:
+                        return 0.086389467120170593
+                      ELSE:
+                        return 0.090612955391407013
+                    ELSE:
+                      return 0.079575493931770325
+                  ELSE:
+                    return 0.12769974768161774
+                ELSE:
+                  IF cell 25 player <= 0.5:
+                    IF cell 7 player <= 0.5:
+                      IF cell 9 player <= 0.5:
+                        IF cell 14 player <= 0.5:
+                          return 0.17920717597007751
+                        ELSE:
+                          return 0.19082807004451752
+                      ELSE:
+                        return 0.20272713899612427
+                    ELSE:
+                      return 0.16395875811576843
+                  ELSE:
+                    return 0.24857887625694275
+          ELSE:
+            IF cell 22 wall <= 0.5:
+              IF cell 20 wall <= 0.5:
+                IF cell 25 goal <= 0.5:
+                  IF cell 8 goal <= 0.5:
+                    IF cell 26 goal <= 0.5:
+                      IF cell 28 wall <= 0.5:
+                        IF cell 27 goal <= 0.5:
+                          return 0.39251022487878801
+                        ELSE:
+                          return 0.58166260378701351
+                      ELSE:
+                        return 1.1444861888885498
+                    ELSE:
+                      IF cell 25 player <= 0.5:
+                        IF cell 22 player <= 0.5:
+                          return 0.66945306154397821
+                        ELSE:
+                          return 0.46959185600280762
+                      ELSE:
+                        return 0.99006980657577515
+                  ELSE:
+                    IF cell 22 player <= 0.5:
+                      IF cell 7 player <= 0.5:
+                        IF cell 19 player <= 0.5:
+                          return 0.15379753708839417
+                        ELSE:
+                          return 0.19936010241508484
+                      ELSE:
+                        return 0.21842169761657715
+                    ELSE:
+                      return 0.096777945756912231
+                ELSE:
+                  IF cell 25 player <= 0.5:
+                    IF cell 8 player <= 0.5:
+                      return 1.0102579593658447
+                    ELSE:
+                      return 0.93778055906295776
+                  ELSE:
+                    return 1.3688822984695435
+              ELSE:
+                return 1.7816351652145386
+            ELSE:
+              IF cell 7 wall <= 0.5:
+                return 1.9981479644775391
+              ELSE:
+                IF cell 8 player <= 0.5:
+                  return 1.6604570150375366
+                ELSE:
+                  return 1.7370597124099731
+      ELSE:
+        IF cell 28 goal <= 0.5:
+          IF cell 10 goal <= 0.5:
+            IF cell 15 goal <= 0.5:
+              IF cell 20 goal <= 0.5:
+                IF cell 25 goal <= 0.5:
+                  IF cell 9 goal <= 0.5:
+                    IF cell 16 wall <= 0.5:
+                      IF cell 8 wall <= 0.5:
+                        IF cell 27 goal <= 0.5:
+                          return 0.2145035960401098
+                        ELSE:
+                          return 0.33259949327579569
+                      ELSE:
+                        IF cell 7 wall <= 0.5:
+                          return 0.4559790262331565
+                        ELSE:
+                          return 0.079966378398239613
+                    ELSE:
+                      IF cell 7 goal <= 0.5:
+                        IF cell 14 goal <= 0.5:
+                          return 0.35618168115615845
+                        ELSE:
+                          return 0.51737492680549624
+                      ELSE:
+                        IF cell 19 player <= 0.5:
+                          return 0.97910338640213013
+                        ELSE:
+                          return 0.79949921369552612
+                  ELSE:
+                    IF cell 22 wall <= 0.5:
+                      IF cell 27 goal <= 0.5:
+                        IF cell 26 goal <= 0.5:
+                          return 0.15579486179810303
+                        ELSE:
+                          return 0.049079296489556633
+                      ELSE:
+                        IF cell 25 player <= 0.5:
+                          return 0.041963646809260048
+                        ELSE:
+                          return 0.075158692896366119
+                    ELSE:
+                      IF cell 25 player <= 0.5:
+                        IF cell 8 player <= 0.5:
+                          return 0.27162620425224304
+                        ELSE:
+                          return 0.3519960343837738
+                      ELSE:
+                        return 0.15852446854114532
+                ELSE:
+                  IF cell 14 player <= 0.5:
+                    IF cell 21 wall <= 0.5:
+                      IF cell 8 wall <= 0.5:
+                        IF cell 13 player <= 0.5:
+                          return 0.34886316648300958
+                        ELSE:
+                          return 0.11678993701934814
+                      ELSE:
+                        IF cell 21 goal <= 0.5:
+                          return 0.44756606966257095
+                        ELSE:
+                          return 0.65237388014793396
+                    ELSE:
+                      IF cell 8 player <= 0.5:
+                        return 0.84280145168304443
+                      ELSE:
+                        return 0.60969573259353638
+                  ELSE:
+                    IF cell 19 goal <= 0.5:
+                      return 1.9685609340667725
+                    ELSE:
+                      return 0.53769302368164062
+              ELSE:
+                IF cell 10 wall <= 0.5:
+                  IF cell 14 wall <= 0.5:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 14 player <= 0.5:
+                        IF cell 9 wall <= 0.5:
+                          return 0.085510060674062485
+                        ELSE:
+                          return 0.18311540285746256
+                      ELSE:
+                        return 0.26744595170021057
+                    ELSE:
+                      IF cell 25 player <= 0.5:
+                        return 0.24888423085212708
+                      ELSE:
+                        return 0.21358908712863922
+                  ELSE:
+                    IF cell 26 player <= 0.5:
+                      IF cell 27 player <= 0.5:
+                        IF cell 16 player <= 0.5:
+                          return 0.1379239559173584
+                        ELSE:
+                          return 0.12768666446208954
+                      ELSE:
+                        return 0.26401543617248535
+                    ELSE:
+                      return 0.41232797503471375
+                ELSE:
+                  IF cell 13 player <= 0.5:
+                    IF cell 14 player <= 0.5:
+                      IF cell 7 wall <= 0.5:
+                        return 0.22947263717651367
+                      ELSE:
+                        return 0.2299741804599762
+                    ELSE:
+                      return 0.24949425458908081
+                  ELSE:
+                    return 0.26516947150230408
+            ELSE:
+              IF cell 9 goal <= 0.5:
+                IF cell 25 goal <= 0.5:
+                  IF cell 19 wall <= 0.5:
+                    IF cell 8 wall <= 0.5:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 26 goal <= 0.5:
+                          return 0.058958881332174591
+                        ELSE:
+                          return 0.030129517216912725
+                      ELSE:
+                        IF cell 16 goal <= 0.5:
+                          return 0.081095393214906969
+                        ELSE:
+                          return 0.12886016443371773
+                    ELSE:
+                      IF cell 25 player <= 0.5:
+                        IF cell 16 player <= 0.5:
+                          return 0.12045161984860897
+                        ELSE:
+                          return 0.23616741597652435
+                      ELSE:
+                        return 0.23916123807430267
+                  ELSE:
+                    IF cell 27 goal <= 0.5:
+                      IF cell 14 player <= 0.5:
+                        IF cell 21 player <= 0.5:
+                          return 0.12000691145658493
+                        ELSE:
+                          return 0.13268966972827911
+                      ELSE:
+                        return 0.18502607941627502
+                    ELSE:
+                      IF cell 7 player <= 0.5:
+                        return 0.31889480352401733
+                      ELSE:
+                        return 0.45815292000770569
+                ELSE:
+                  IF cell 14 wall <= 0.5:
+                    return 0.57793581485748291
+                  ELSE:
+                    return 0.10454247891902924
+              ELSE:
+                IF cell 16 wall <= 0.5:
+                  IF cell 7 wall <= 0.5:
+                    IF cell 16 player <= 0.5:
+                      IF cell 27 wall <= 0.5:
+                        return 0.2061551958322525
+                      ELSE:
+                        IF cell 19 player <= 0.5:
+                          return 0.16258633136749268
+                        ELSE:
+                          return 0.17527811229228973
+                    ELSE:
+                      IF cell 10 wall <= 0.5:
+                        return 0.27542740106582642
+                      ELSE:
+                        return 0.22069083154201508
+                  ELSE:
+                    return 0.085707001388072968
+                ELSE:
+                  IF cell 26 player <= 0.5:
+                    IF cell 13 player <= 0.5:
+                      IF cell 10 player <= 0.5:
+                        return 0.48734605312347412
+                      ELSE:
+                        return 0.44768181443214417
+                    ELSE:
+                      return 0.38882258534431458
+                  ELSE:
+                    return 0.311788409948349
+          ELSE:
+            IF cell 9 wall <= 0.5:
+              IF cell 27 goal <= 0.5:
+                IF cell 22 wall <= 0.5:
+                  IF cell 8 wall <= 0.5:
+                    IF cell 7 goal <= 0.5:
+                      IF cell 16 goal <= 0.5:
+                        IF cell 7 wall <= 0.5:
+                          return 0.12311270729535156
+                        ELSE:
+                          return 0.21514130663126707
+                      ELSE:
+                        IF cell 8 player <= 0.5:
+                          return 0.3808114429314931
+                        ELSE:
+                          return 0.32196691632270813
+                    ELSE:
+                      IF cell 7 player <= 0.5:
+                        return 0.52929866313934326
+                      ELSE:
+                        return 0.44356703758239746
+                  ELSE:
+                    IF cell 14 goal <= 0.5:
+                      IF cell 28 player <= 0.5:
+                        IF cell 26 player <= 0.5:
+                          return 0.36063793301582336
+                        ELSE:
+                          return 0.27571079134941101
+                      ELSE:
+                        IF cell 27 wall <= 0.5:
+                          return 0.53944790363311768
+                        ELSE:
+                          return 0.45690888166427612
+                    ELSE:
+                      IF cell 26 player <= 0.5:
+                        IF cell 25 player <= 0.5:
+                          return 0.86928784847259521
+                        ELSE:
+                          return 0.73983222246170044
+                      ELSE:
+                        return 0.47132474184036255
+                ELSE:
+                  IF cell 9 player <= 0.5:
+                    IF cell 7 player <= 0.5:
+                      IF cell 10 player <= 0.5:
+                        IF cell 13 wall <= 0.5:
+                          return 0.48888410131136578
+                        ELSE:
+                          return 0.39845007658004761
+                      ELSE:
+                        return 0.59491264820098877
+                    ELSE:
+                      return 0.65788984298706055
+                  ELSE:
+                    return 0.77959656715393066
+              ELSE:
+                IF cell 19 player <= 0.5:
+                  IF cell 16 player <= 0.5:
+                    IF cell 28 player <= 0.5:
+                      return 0.77194762229919434
+                    ELSE:
+                      return 0.73357367515563965
+                  ELSE:
+                    return 0.95122337341308594
+                ELSE:
+                  return 0.47950896620750427
+            ELSE:
+              IF cell 14 wall <= 0.5:
+                IF cell 22 goal <= 0.5:
+                  IF cell 21 goal <= 0.5:
+                    return 0.55252110958099365
+                  ELSE:
+                    IF cell 22 player <= 0.5:
+                      IF cell 14 player <= 0.5:
+                        return 0.39894473552703857
+                      ELSE:
+                        return 0.39607483148574829
+                    ELSE:
+                      return 0.33146354556083679
+                ELSE:
+                  IF cell 10 player <= 0.5:
+                    return 0.74370497465133667
+                  ELSE:
+                    return 1.102811336517334
+              ELSE:
+                IF cell 25 wall <= 0.5:
+                  return 1.5526422262191772
+                ELSE:
+                  return 1.9059067964553833
+        ELSE:
+          IF cell 25 goal <= 0.5:
+            IF cell 21 player <= 0.5:
+              IF cell 19 player <= 0.5:
+                IF cell 22 goal <= 0.5:
+                  IF cell 21 wall <= 0.5:
+                    IF cell 20 goal <= 0.5:
+                      IF cell 10 goal <= 0.5:
+                        IF cell 28 player <= 0.5:
+                          return 0.27827406011056155
+                        ELSE:
+                          return 0.54365183413028717
+                      ELSE:
+                        IF cell 16 wall <= 0.5:
+                          return 0.76007801294326782
+                        ELSE:
+                          return 0.38465440273284912
+                    ELSE:
+                      IF cell 26 wall <= 0.5:
+                        IF cell 22 player <= 0.5:
+                          return 0.067967377603054047
+                        ELSE:
+                          return 0.06616278737783432
+                      ELSE:
+                        IF cell 8 player <= 0.5:
+                          return 0.12322843633592129
+                        ELSE:
+                          return 0.074486121535301208
+                  ELSE:
+                    IF cell 22 wall <= 0.5:
+                      IF cell 27 player <= 0.5:
+                        IF cell 25 player <= 0.5:
+                          return 0.39444711804389954
+                        ELSE:
+                          return 0.45780190825462341
+                      ELSE:
+                        return 0.61788016557693481
+                    ELSE:
+                      return 0.74964797496795654
+                ELSE:
+                  IF cell 26 wall <= 0.5:
+                    IF cell 26 player <= 0.5:
+                      return 0.59701400995254517
+                    ELSE:
+                      return 0.67442601919174194
+                  ELSE:
+                    IF cell 25 player <= 0.5:
+                      return 0.51181268692016602
+                    ELSE:
+                      return 0.4843716025352478
+              ELSE:
+                IF cell 25 wall <= 0.5:
+                  return 0.41373470425605774
+                ELSE:
+                  return 1.0311671495437622
+            ELSE:
+              return 1.857796311378479
+          ELSE:
+            IF cell 16 player <= 0.5:
+              IF cell 10 wall <= 0.5:
+                return 1.5657514333724976
+              ELSE:
+                IF cell 7 player <= 0.5:
+                  return 1.6840589046478271
+                ELSE:
+                  return 1.6860405206680298
+            ELSE:
+              return 1.1105550527572632
+    ELSE:
+      IF cell 28 goal <= 0.5:
+        IF cell 8 player <= 0.5:
+          IF cell 22 player <= 0.5:
+            IF cell 10 goal <= 0.5:
+              IF cell 21 goal <= 0.5:
+                IF cell 20 goal <= 0.5:
+                  IF cell 27 goal <= 0.5:
+                    IF cell 26 goal <= 0.5:
+                      IF cell 9 wall <= 0.5:
+                        IF cell 13 goal <= 0.5:
+                          return 1.9964667024283573
+                        ELSE:
+                          return 2.0002298695700511
+                      ELSE:
+                        IF cell 16 goal <= 0.5:
+                          return 2.0001694560050964
+                        ELSE:
+                          return 2.0070316791534424
+                    ELSE:
+                      IF cell 27 player <= 0.5:
+                        IF cell 22 goal <= 0.5:
+                          return 2.001351217428843
+                        ELSE:
+                          return 1.9908418655395508
+                      ELSE:
+                        return 2.0125319957733154
+                  ELSE:
+                    IF cell 19 goal <= 0.5:
+                      IF cell 10 player <= 0.5:
+                        IF cell 8 goal <= 0.5:
+                          return 2.0031455159187317
+                        ELSE:
+                          return 2.0000059604644775
+                      ELSE:
+                        IF cell 13 goal <= 0.5:
+                          return 1.9967930316925049
+                        ELSE:
+                          return 1.9990284442901611
+                    ELSE:
+                      return 2.013218879699707
+                ELSE:
+                  IF cell 27 goal <= 0.5:
+                    IF cell 21 wall <= 0.5:
+                      IF cell 21 player <= 0.5:
+                        IF cell 25 wall <= 0.5:
+                          return 1.9895554780960083
+                        ELSE:
+                          return 1.9898285865783691
+                      ELSE:
+                        return 1.9857373237609863
+                    ELSE:
+                      return 1.9950946569442749
+                  ELSE:
+                    return 1.9995516538619995
+              ELSE:
+                IF cell 19 wall <= 0.5:
+                  IF cell 25 wall <= 0.5:
+                    return 1.9882179498672485
+                  ELSE:
+                    return 1.9837223291397095
+                ELSE:
+                  return 1.9957906007766724
+            ELSE:
+              IF cell 8 wall <= 0.5:
+                IF cell 26 wall <= 0.5:
+                  IF cell 8 goal <= 0.5:
+                    IF cell 7 goal <= 0.5:
+                      IF cell 15 goal <= 0.5:
+                        IF cell 9 wall <= 0.5:
+                          return 1.9967774868011474
+                        ELSE:
+                          return 2.001014232635498
+                      ELSE:
+                        IF cell 14 player <= 0.5:
+                          return 1.9920730590820312
+                        ELSE:
+                          return 1.9883999824523926
+                    ELSE:
+                      return 1.9878190755844116
+                  ELSE:
+                    IF cell 27 player <= 0.5:
+                      return 1.9830712080001831
+                    ELSE:
+                      return 1.9817698001861572
+                ELSE:
+                  IF cell 25 player <= 0.5:
+                    IF cell 9 player <= 0.5:
+                      IF cell 14 goal <= 0.5:
+                        return 1.9830888509750366
+                      ELSE:
+                        return 1.9825195074081421
+                    ELSE:
+                      return 1.9839814901351929
+                  ELSE:
+                    return 1.9896878004074097
+              ELSE:
+                IF cell 14 wall <= 0.5:
+                  IF cell 27 wall <= 0.5:
+                    return 2.0019118785858154
+                  ELSE:
+                    return 2.0046703815460205
+                ELSE:
+                  return 2.0078990459442139
+          ELSE:
+            IF cell 22 goal <= 0.5:
+              IF cell 26 goal <= 0.5:
+                IF cell 14 wall <= 0.5:
+                  IF cell 25 goal <= 0.5:
+                    return 2.0096173286437988
+                  ELSE:
+                    return 2.010054349899292
+                ELSE:
+                  IF cell 19 goal <= 0.5:
+                    return 2.0133273601531982
+                  ELSE:
+                    return 2.0124130249023438
+              ELSE:
+                return 2.0207257270812988
+            ELSE:
+              return 1.9982792139053345
+        ELSE:
+          IF cell 27 goal <= 0.5:
+            IF cell 16 wall <= 0.5:
+              IF cell 10 goal <= 0.5:
+                IF cell 14 wall <= 0.5:
+                  IF cell 27 wall <= 0.5:
+                    return 2.0009219646453857
+                  ELSE:
+                    return 2.0010039806365967
+                ELSE:
+                  return 2.0032980442047119
+              ELSE:
+                return 1.9917278289794922
+            ELSE:
+              IF cell 21 wall <= 0.5:
+                IF cell 10 wall <= 0.5:
+                  IF cell 7 goal <= 0.5:
+                    return 1.9926778078079224
+                  ELSE:
+                    return 1.9925656318664551
+                ELSE:
+                  return 1.9886419773101807
+              ELSE:
+                return 1.9854409694671631
+          ELSE:
+            return 1.7674888372421265
+      ELSE:
+        IF cell 25 goal <= 0.5:
+          IF cell 7 goal <= 0.5:
+            IF cell 16 wall <= 0.5:
+              IF cell 13 goal <= 0.5:
+                IF cell 20 wall <= 0.5:
+                  IF cell 13 wall <= 0.5:
+                    IF cell 21 wall <= 0.5:
+                      IF cell 14 wall <= 0.5:
+                        IF cell 8 player <= 0.5:
+                          return 0.062722489030824766
+                        ELSE:
+                          return 0.027957369883855183
+                      ELSE:
+                        return 0.2152833491563797
+                    ELSE:
+                      IF cell 25 player <= 0.5:
+                        IF cell 13 player <= 0.5:
+                          return 0.12250341847538948
+                        ELSE:
+                          return 0.16175463795661926
+                      ELSE:
+                        return 0.25787177681922913
+                  ELSE:
+                    IF cell 26 player <= 0.5:
+                      IF cell 27 goal <= 0.5:
+                        return 0.17694605886936188
+                      ELSE:
+                        IF cell 8 player <= 0.5:
+                          return 0.14769144356250763
+                        ELSE:
+                          return 0.12099525332450867
+                    ELSE:
+                      return 0.23018954694271088
+                ELSE:
+                  IF cell 25 player <= 0.5:
+                    IF cell 9 player <= 0.5:
+                      IF cell 7 player <= 0.5:
+                        IF cell 14 player <= 0.5:
+                          return 0.18291854113340378
+                        ELSE:
+                          return 0.19523416459560394
+                      ELSE:
+                        return 0.2054959237575531
+                    ELSE:
+                      return 0.15626384317874908
+                  ELSE:
+                    return 0.4234597384929657
+              ELSE:
+                IF cell 7 player <= 0.5:
+                  return 0.39444857835769653
+                ELSE:
+                  return 0.29122051596641541
+            ELSE:
+              IF cell 25 wall <= 0.5:
+                IF cell 7 player <= 0.5:
+                  IF cell 19 goal <= 0.5:
+                    return 0.73054206371307373
+                  ELSE:
+                    return 0.61737358570098877
+                ELSE:
+                  return 0.41910234093666077
+              ELSE:
+                IF cell 20 player <= 0.5:
+                  return 0.18019111454486847
+                ELSE:
+                  return 0.14115534722805023
+          ELSE:
+            IF cell 9 wall <= 0.5:
+              return 1.8004227876663208
+            ELSE:
+              return 0.61058396100997925
+        ELSE:
+          IF cell 27 player <= 0.5:
+            return 1.9885556697845459
+          ELSE:
+            return 1.9629052877426147

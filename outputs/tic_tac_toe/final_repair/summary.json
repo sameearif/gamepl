@@ -1,0 +1,219 @@
+{
+  "decisions": 4520,
+  "terminals": 958,
+  "legal_actions": 16167,
+  "queries": 8063,
+  "infeasible": 5167,
+  "policies": [
+    {
+      "seed": 42,
+      "method": "common",
+      "nodes": 1939,
+      "depth": 27,
+      "errors": 0,
+      "changed": 836,
+      "collateral": 268,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "e83ebf312544888fc9e5650737eb1634b5d5ae891957392fcb00cedb5434cf78"
+    },
+    {
+      "seed": 42,
+      "method": "priority",
+      "nodes": 1451,
+      "depth": 27,
+      "errors": 0,
+      "changed": 944,
+      "collateral": 376,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "69756379323fd2d9daa16956edc606e40ca81e7061aebdc49cd290706a2afed5"
+    },
+    {
+      "seed": 42,
+      "method": "retain",
+      "nodes": 2101,
+      "depth": 27,
+      "errors": 0,
+      "changed": 568,
+      "collateral": 0,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "1bd50028bd558235a6257566b0571a32b616617b1e6e945a9c8b28ff41ecb5b5"
+    },
+    {
+      "seed": 42,
+      "method": "original",
+      "nodes": 345,
+      "depth": 10,
+      "errors": 568,
+      "changed": 0,
+      "collateral": 0,
+      "worst": [
+        -1,
+        -1
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "005533d90f0d8ced4f2d02d4bd50032e3f4bdd53f3e249db385fdde7ff63a7d6"
+    },
+    {
+      "seed": 7,
+      "method": "common",
+      "nodes": 1999,
+      "depth": 25,
+      "errors": 0,
+      "changed": 867,
+      "collateral": 269,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "838cc3ac6c7c4fc7c60c7e7cafd0f48ef59d9a7a77b94e238149cf4daba538e5"
+    },
+    {
+      "seed": 7,
+      "method": "priority",
+      "nodes": 1459,
+      "depth": 25,
+      "errors": 0,
+      "changed": 998,
+      "collateral": 400,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "3ca8b951c0ebbf6b0c4a31ec076f898d83c07be1c43b344963b4fc962859f193"
+    },
+    {
+      "seed": 7,
+      "method": "retain",
+      "nodes": 2173,
+      "depth": 25,
+      "errors": 0,
+      "changed": 598,
+      "collateral": 0,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "78d26f2593309d0e1c6359826f56e833d2e5c71138486966f95db502db806bcc"
+    },
+    {
+      "seed": 7,
+      "method": "original",
+      "nodes": 425,
+      "depth": 10,
+      "errors": 598,
+      "changed": 0,
+      "collateral": 0,
+      "worst": [
+        -1,
+        -1
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "740901b087b6111187c38c117a0eca84ce538bc80da75ffb35758049a2782d0a"
+    },
+    {
+      "seed": 123,
+      "method": "common",
+      "nodes": 1871,
+      "depth": 27,
+      "errors": 0,
+      "changed": 842,
+      "collateral": 248,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "958cfc3eb02c6f6969e929c14b5f690ca6f8cedce9c68d6096035f4475707d29"
+    },
+    {
+      "seed": 123,
+      "method": "priority",
+      "nodes": 1355,
+      "depth": 27,
+      "errors": 0,
+      "changed": 945,
+      "collateral": 351,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "0e6ce62ec99ac32e24b38210ae45dcebb5678aedcb563a882cac68d982ef1e06"
+    },
+    {
+      "seed": 123,
+      "method": "retain",
+      "nodes": 2041,
+      "depth": 27,
+      "errors": 0,
+      "changed": 594,
+      "collateral": 0,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "1f46af2fbd10fc3647bf6846cc7c524aa6ee1b1bb306f9cc37fa15b8e70c1833"
+    },
+    {
+      "seed": 123,
+      "method": "original",
+      "nodes": 359,
+      "depth": 10,
+      "errors": 594,
+      "changed": 0,
+      "collateral": 0,
+      "worst": [
+        -1,
+        -1
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "8ae91ec8174649314e9a45c1458af968e6672258f80da5ded0a4ecb942c05449"
+    },
+    {
+      "seed": null,
+      "method": "common",
+      "nodes": 4049,
+      "depth": 16,
+      "errors": 0,
+      "changed": 2472,
+      "collateral": 603,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "704a8ce892d0e2d353a998edee8f6a80c4fb364f54dd8bcd33ab6c378531525d"
+    },
+    {
+      "seed": null,
+      "method": "priority",
+      "nodes": 2013,
+      "depth": 16,
+      "errors": 0,
+      "changed": 2710,
+      "collateral": 841,
+      "worst": [
+        0,
+        0
+      ],
+      "compiled_mismatches": 0,
+      "sha256": "40f6eb95df0d4a051f630699914752353d082056146a512ebb92d736a7d36f15"
+    }
+  ]
+}

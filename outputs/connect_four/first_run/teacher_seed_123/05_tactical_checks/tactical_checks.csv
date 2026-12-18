@@ -1,0 +1,64 @@
+Player,Checked domain,Boards,Property,Eligible boards,Violations
+neural teacher,Opening prefix (bounded exhaustive),1415,legality,1415,0
+neural teacher,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+neural teacher,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+neural teacher,Teacher-example positions (sampled),14945,legality,14945,0
+neural teacher,Teacher-example positions (sampled),14945,take immediate win,1639,1145
+neural teacher,Teacher-example positions (sampled),14945,avoid immediate loss,4015,2046
+neural teacher,"Additional positions (sampled, novel exact boards)",2675,legality,2675,0
+neural teacher,"Additional positions (sampled, novel exact boards)",2675,take immediate win,344,247
+neural teacher,"Additional positions (sampled, novel exact boards)",2675,avoid immediate loss,745,410
+Board-cell tree (control),Opening prefix (bounded exhaustive),1415,legality,1415,0
+Board-cell tree (control),Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+Board-cell tree (control),Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+Board-cell tree (control),Teacher-example positions (sampled),14945,legality,14945,0
+Board-cell tree (control),Teacher-example positions (sampled),14945,take immediate win,1639,1139
+Board-cell tree (control),Teacher-example positions (sampled),14945,avoid immediate loss,4015,2155
+Board-cell tree (control),"Additional positions (sampled, novel exact boards)",2675,legality,2675,0
+Board-cell tree (control),"Additional positions (sampled, novel exact boards)",2675,take immediate win,344,247
+Board-cell tree (control),"Additional positions (sampled, novel exact boards)",2675,avoid immediate loss,745,420
+Shared tactical move tree,Opening prefix (bounded exhaustive),1415,legality,1415,0
+Shared tactical move tree,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+Shared tactical move tree,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+Shared tactical move tree,Teacher-example positions (sampled),14945,legality,14945,0
+Shared tactical move tree,Teacher-example positions (sampled),14945,take immediate win,1639,950
+Shared tactical move tree,Teacher-example positions (sampled),14945,avoid immediate loss,4015,1577
+Shared tactical move tree,"Additional positions (sampled, novel exact boards)",2675,legality,2675,0
+Shared tactical move tree,"Additional positions (sampled, novel exact boards)",2675,take immediate win,344,174
+Shared tactical move tree,"Additional positions (sampled, novel exact boards)",2675,avoid immediate loss,745,285
+Squared-error move ensemble,Opening prefix (bounded exhaustive),1415,legality,1415,0
+Squared-error move ensemble,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+Squared-error move ensemble,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+Squared-error move ensemble,Teacher-example positions (sampled),14945,legality,14945,0
+Squared-error move ensemble,Teacher-example positions (sampled),14945,take immediate win,1639,740
+Squared-error move ensemble,Teacher-example positions (sampled),14945,avoid immediate loss,4015,808
+Squared-error move ensemble,"Additional positions (sampled, novel exact boards)",2675,legality,2675,0
+Squared-error move ensemble,"Additional positions (sampled, novel exact boards)",2675,take immediate win,344,154
+Squared-error move ensemble,"Additional positions (sampled, novel exact boards)",2675,avoid immediate loss,745,137
+Ranking move ensemble (comparison),Opening prefix (bounded exhaustive),1415,legality,1415,0
+Ranking move ensemble (comparison),Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+Ranking move ensemble (comparison),Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+Ranking move ensemble (comparison),Teacher-example positions (sampled),14945,legality,14945,0
+Ranking move ensemble (comparison),Teacher-example positions (sampled),14945,take immediate win,1639,1078
+Ranking move ensemble (comparison),Teacher-example positions (sampled),14945,avoid immediate loss,4015,1680
+Ranking move ensemble (comparison),"Additional positions (sampled, novel exact boards)",2675,legality,2675,0
+Ranking move ensemble (comparison),"Additional positions (sampled, novel exact boards)",2675,take immediate win,344,210
+Ranking move ensemble (comparison),"Additional positions (sampled, novel exact boards)",2675,avoid immediate loss,745,271
+neural without masking,Opening prefix (bounded exhaustive),1415,legality,1415,0
+neural without masking,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+neural without masking,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+neural without masking,Teacher-example positions (sampled),14945,legality,14945,2901
+neural without masking,Teacher-example positions (sampled),14945,take immediate win,1639,1292
+neural without masking,Teacher-example positions (sampled),14945,avoid immediate loss,4015,2638
+neural without masking,"Additional positions (sampled, novel exact boards)",2675,legality,2675,483
+neural without masking,"Additional positions (sampled, novel exact boards)",2675,take immediate win,344,272
+neural without masking,"Additional positions (sampled, novel exact boards)",2675,avoid immediate loss,745,497
+board tree without masking,Opening prefix (bounded exhaustive),1415,legality,1415,0
+board tree without masking,Opening prefix (bounded exhaustive),1415,take immediate win,0,0
+board tree without masking,Opening prefix (bounded exhaustive),1415,avoid immediate loss,0,0
+board tree without masking,Teacher-example positions (sampled),14945,legality,14945,73
+board tree without masking,Teacher-example positions (sampled),14945,take immediate win,1639,1146
+board tree without masking,Teacher-example positions (sampled),14945,avoid immediate loss,4015,2171
+board tree without masking,"Additional positions (sampled, novel exact boards)",2675,legality,2675,31
+board tree without masking,"Additional positions (sampled, novel exact boards)",2675,take immediate win,344,249
+board tree without masking,"Additional positions (sampled, novel exact boards)",2675,avoid immediate loss,745,426

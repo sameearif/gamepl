@@ -1,0 +1,70 @@
+Tree ensemble: squared-error objective
+======================================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+For each legal move, evaluate every score tree below.
+Final move score = 0.5 x sum of tree scores.
+Choose the legal move with the largest final score.
+
+Tree 1
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            score = 0.109821
+        ELSE:
+            score = 0.452892
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            score = 0.620141
+        ELSE:
+            score = 0.847826
+
+Tree 2
+    IF opponent immediate winning cells after this move <= 0.5:
+        IF this move occupies an opponent winning cell is false:
+            score = 0.179666
+        ELSE:
+            score = 0.384179
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            score = -0.002899
+        ELSE:
+            score = 0.086054
+
+Tree 3
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            score = 0.017129
+        ELSE:
+            score = 0.105550
+    ELSE:
+        IF this move occupies an opponent fork cell is false:
+            score = 0.242807
+        ELSE:
+            score = 0.171818
+
+Tree 4
+    IF opponent immediate winning cells after this move <= 0.5:
+        IF this cell is the center is false:
+            score = 0.053797
+        ELSE:
+            score = 0.184893
+    ELSE:
+        IF this cell is an edge is false:
+            score = 0.006342
+        ELSE:
+            score = -0.026704
+
+Tree 5
+    IF this move wins immediately is false:
+        IF this cell is an edge is false:
+            score = 0.030117
+        ELSE:
+            score = -0.022738
+    ELSE:
+        IF this move occupies an opponent fork cell is false:
+            score = 0.085065
+        ELSE:
+            score = 0.043429

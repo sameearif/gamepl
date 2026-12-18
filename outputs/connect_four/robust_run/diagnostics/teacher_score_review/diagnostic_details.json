@@ -1,0 +1,695 @@
+{
+  "archived_source": "5c652c8e0b6f5392a64c0ad9b74e0d4634248679c4ac70f320294867718db2d1",
+  "diagnostic_source": "c133dee57233bfc172fec8037f61c266f63e7f915ee6e430c92e508b75c6f43a",
+  "archived_pool_source": "5c652c8e0b6f5392a64c0ad9b74e0d4634248679c4ac70f320294867718db2d1",
+  "scope": "Saved inference weights and validation states only; no optimizer, retraining, final test inspection, or weight modification.",
+  "teachers": {
+    "42": {
+      "win_opportunities": 274,
+      "missed_wins": 198,
+      "safety_opportunities": 573,
+      "unsafe_moves": 268,
+      "raw_illegal_choices": 329,
+      "missed_wins_with_near_tied_scores": 0,
+      "winning_transition_checks": 328,
+      "winning_transition_failures": 0,
+      "legal_score_minimum": -3.53238582611084,
+      "legal_score_maximum": 2.1334173679351807,
+      "chosen_column_counts": [
+        167,
+        408,
+        412,
+        122,
+        266,
+        426,
+        124
+      ],
+      "examples": [
+        {
+          "board": "O O X O O . . / X X O X X . X / O O X X O . O / X X X O O O X / O O O X X X O / X X O O X X O",
+          "chosen_column": 6,
+          "winning_columns": [],
+          "safe_columns": [
+            7
+          ],
+          "scores": [
+            -0.9178591966629028,
+            -0.8837844133377075,
+            -0.8667804598808289,
+            -1.1215568780899048,
+            -0.9372610449790955,
+            -0.943170964717865,
+            -0.9750227928161621
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": "O . . X X . . / O . . O O . . / X . . X X . . / O . X O X . . / O . X X O X . / O X O X O O O",
+          "chosen_column": 2,
+          "winning_columns": [],
+          "safe_columns": [
+            3
+          ],
+          "scores": [
+            0.5159667134284973,
+            0.30757972598075867,
+            0.04328372702002525,
+            -0.0981307253241539,
+            0.04307307302951813,
+            -0.192990243434906,
+            -0.11085464805364609
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": "O . X X O . . / O . O O O . . / O . O O O . . / X . X X X . X / X . X O O . X / X X O O X X O",
+          "chosen_column": 2,
+          "winning_columns": [],
+          "safe_columns": [
+            6,
+            7
+          ],
+          "scores": [
+            -0.6325663328170776,
+            -0.614025354385376,
+            -0.5953634977340698,
+            -0.6829004287719727,
+            -0.6237022280693054,
+            -0.6258047223091125,
+            -0.6637548208236694
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": "O . X X . . . / O . X O . . . / X . O X . . . / O . X X . . X / O . X O O X O / O . O X O X O",
+          "chosen_column": 2,
+          "winning_columns": [
+            5
+          ],
+          "safe_columns": [
+            2,
+            5,
+            6,
+            7
+          ],
+          "scores": [
+            1.0923912525177002,
+            0.9968671202659607,
+            0.09867402911186218,
+            -0.26483091711997986,
+            0.3487923741340637,
+            0.16927701234817505,
+            0.4560627341270447
+          ],
+          "winning_score_margin": -0.648074746131897
+        },
+        {
+          "board": "O . X X X . . / O . O O O . . / X . X X X . . / O . X O X O . / O . X X O X . / O X O X O O O",
+          "chosen_column": 2,
+          "winning_columns": [
+            6
+          ],
+          "safe_columns": [
+            2,
+            6,
+            7
+          ],
+          "scores": [
+            1.6033618450164795,
+            1.1338244676589966,
+            0.6446446776390076,
+            1.3594615459442139,
+            1.0611940622329712,
+            1.117613673210144,
+            0.9405932426452637
+          ],
+          "winning_score_margin": -0.01621079444885254
+        },
+        {
+          "board": ". O O X X O . / . X O X O O X / . O O O X X O / . X X O X O O / X X X O O X X / O O O X X X O",
+          "chosen_column": 1,
+          "winning_columns": [],
+          "safe_columns": [
+            7
+          ],
+          "scores": [
+            -0.13822734355926514,
+            -0.4292506277561188,
+            -0.2700709402561188,
+            -0.30572453141212463,
+            -0.3685075044631958,
+            -0.41109538078308105,
+            -0.24351739883422852
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". O X O . . . / . O O X . . . / . X O O . X . / . O O X . O . / . X X O O X X / O X X X O O X",
+          "chosen_column": 6,
+          "winning_columns": [],
+          "safe_columns": [
+            5
+          ],
+          "scores": [
+            -0.9676280617713928,
+            -0.8172394037246704,
+            -0.8878312706947327,
+            -0.9055480360984802,
+            -0.930150032043457,
+            -0.8100447058677673,
+            -0.924744188785553
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". O X O . . . / . X O X . . . / . X O O O . . / O O O X X . . / X X X O O X . / X X O O O X .",
+          "chosen_column": 6,
+          "winning_columns": [],
+          "safe_columns": [
+            1,
+            5,
+            7
+          ],
+          "scores": [
+            -1.3350120782852173,
+            -1.1275529861450195,
+            -1.0915979146957397,
+            -1.5309228897094727,
+            -1.2265387773513794,
+            -1.1446391344070435,
+            -1.3594187498092651
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". O X O . . . / . X X X O . . / . O X X X . . / . O O X O . . / . X O O O X O / O X X O X O X",
+          "chosen_column": 7,
+          "winning_columns": [
+            6
+          ],
+          "safe_columns": [
+            1,
+            5,
+            6,
+            7
+          ],
+          "scores": [
+            -0.2969103455543518,
+            -0.37628504633903503,
+            -0.1361781656742096,
+            -0.3156585395336151,
+            -0.18506591022014618,
+            -0.1667463183403015,
+            0.06982807070016861
+          ],
+          "winning_score_margin": -0.23657438904047012
+        },
+        {
+          "board": ". . O O O . . / . . O X X . . / . . O X O . . / X . X O X . . / X O O O X O . / X X X O X O .",
+          "chosen_column": 6,
+          "winning_columns": [
+            1
+          ],
+          "safe_columns": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "scores": [
+            -0.6276980638504028,
+            -0.5631676912307739,
+            -1.1375510692596436,
+            -1.0525461435317993,
+            -0.6261311769485474,
+            -0.4831879138946533,
+            -0.7214599847793579
+          ],
+          "winning_score_margin": -0.1445101499557495
+        }
+      ],
+      "device": "cpu"
+    },
+    "7": {
+      "win_opportunities": 274,
+      "missed_wins": 197,
+      "safety_opportunities": 573,
+      "unsafe_moves": 269,
+      "raw_illegal_choices": 373,
+      "missed_wins_with_near_tied_scores": 0,
+      "winning_transition_checks": 328,
+      "winning_transition_failures": 0,
+      "legal_score_minimum": -5.408555507659912,
+      "legal_score_maximum": 4.988377571105957,
+      "chosen_column_counts": [
+        281,
+        206,
+        279,
+        154,
+        483,
+        311,
+        211
+      ],
+      "examples": [
+        {
+          "board": "O O X O O . . / X X O X X . X / O O X X O . O / X X X O O O X / O O O X X X O / X X O O X X O",
+          "chosen_column": 6,
+          "winning_columns": [],
+          "safe_columns": [
+            7
+          ],
+          "scores": [
+            -0.4332013428211212,
+            -0.3544132113456726,
+            -0.22638748586177826,
+            -0.4002511203289032,
+            -0.37112438678741455,
+            -0.25635766983032227,
+            -0.41471749544143677
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": "O . O O . . . / X X O O . . . / O X O X . O X / O X X X . X X / X O O O . X O / O O X X . O X",
+          "chosen_column": 5,
+          "winning_columns": [
+            2
+          ],
+          "safe_columns": [
+            2
+          ],
+          "scores": [
+            0.21456751227378845,
+            0.21380965411663055,
+            0.25972408056259155,
+            0.4594285190105438,
+            0.5418899655342102,
+            0.09158418327569962,
+            0.29160696268081665
+          ],
+          "winning_score_margin": -0.32808031141757965
+        },
+        {
+          "board": "O . . X X . . / O . . O O . . / X . . X X . . / O . X O X . . / O . X X O X . / O X O X O O O",
+          "chosen_column": 6,
+          "winning_columns": [],
+          "safe_columns": [
+            3
+          ],
+          "scores": [
+            1.056378960609436,
+            1.0361295938491821,
+            0.8628016114234924,
+            1.2508996725082397,
+            0.9906696081161499,
+            1.0826457738876343,
+            1.0337941646575928
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". O O X X O . / . X O X O O X / . O O O X X O / . X X O X O O / X X X O O X X / O O O X X X O",
+          "chosen_column": 1,
+          "winning_columns": [],
+          "safe_columns": [
+            7
+          ],
+          "scores": [
+            -0.5092484354972839,
+            -0.4697176516056061,
+            0.2447776049375534,
+            -0.3391779959201813,
+            -1.8010601997375488,
+            -0.17973658442497253,
+            -0.9644135236740112
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". O X O O . . / . X O X X . X / O O X X O . O / X X X O O O X / O O O X X X O / X X O O X X O",
+          "chosen_column": 6,
+          "winning_columns": [],
+          "safe_columns": [
+            1,
+            7
+          ],
+          "scores": [
+            0.5183184742927551,
+            0.6971679925918579,
+            0.8934956192970276,
+            0.39062225818634033,
+            0.3962706923484802,
+            1.172505259513855,
+            0.4241067171096802
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". O X O . . . / . O O X . . . / . X O O . X . / . O O X . O . / . X X O O X X / O X X X O O X",
+          "chosen_column": 7,
+          "winning_columns": [],
+          "safe_columns": [
+            5
+          ],
+          "scores": [
+            -1.4666130542755127,
+            -1.4481168985366821,
+            -0.6217103004455566,
+            -0.8595700263977051,
+            -1.2664202451705933,
+            -1.0550633668899536,
+            -0.9149854779243469
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". O X O . . . / . X X X O . . / . O X X X . . / . O O X O . . / . X O O O X O / O X X O X O X",
+          "chosen_column": 5,
+          "winning_columns": [
+            6
+          ],
+          "safe_columns": [
+            1,
+            5,
+            6,
+            7
+          ],
+          "scores": [
+            -0.35614442825317383,
+            -0.4987744390964508,
+            -0.44093799591064453,
+            -0.4580651819705963,
+            -0.16029803454875946,
+            -0.4083620607852936,
+            -0.4057292938232422
+          ],
+          "winning_score_margin": -0.24806402623653412
+        },
+        {
+          "board": ". . O O O . . / . . O X X . . / . . O X O . . / X . X O X . . / X O O O X O . / X X X O X O .",
+          "chosen_column": 7,
+          "winning_columns": [
+            1
+          ],
+          "safe_columns": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "scores": [
+            -0.7176046967506409,
+            -0.5491690635681152,
+            -0.42360734939575195,
+            -0.5702847242355347,
+            -0.6491134166717529,
+            -0.5285940170288086,
+            -0.528479278087616
+          ],
+          "winning_score_margin": -0.1891254186630249
+        },
+        {
+          "board": ". . O O O . . / . . O X X . . / . . X X X . . / . . X O O . . / X O O X X X O / X O O O X X O",
+          "chosen_column": 6,
+          "winning_columns": [
+            2
+          ],
+          "safe_columns": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "scores": [
+            -0.9000071883201599,
+            -0.8586506247520447,
+            -1.1394950151443481,
+            -0.8099789619445801,
+            -1.3529971837997437,
+            -0.6553249955177307,
+            -0.9638665914535522
+          ],
+          "winning_score_margin": -0.20332562923431396
+        },
+        {
+          "board": ". . O O O . . / . . X O X . . / . . X X X . . / . . X X O X O / . . O X O O O / . X O O O X X",
+          "chosen_column": 1,
+          "winning_columns": [
+            2,
+            6
+          ],
+          "safe_columns": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "scores": [
+            0.2423277497291565,
+            0.12401647865772247,
+            0.2059912234544754,
+            0.21338292956352234,
+            0.1390625387430191,
+            0.24141377210617065,
+            0.13081422448158264
+          ],
+          "winning_score_margin": -0.0009139776229858398
+        }
+      ],
+      "device": "cpu"
+    },
+    "123": {
+      "win_opportunities": 274,
+      "missed_wins": 191,
+      "safety_opportunities": 573,
+      "unsafe_moves": 271,
+      "raw_illegal_choices": 392,
+      "missed_wins_with_near_tied_scores": 0,
+      "winning_transition_checks": 328,
+      "winning_transition_failures": 0,
+      "legal_score_minimum": -3.406653881072998,
+      "legal_score_maximum": 2.590839385986328,
+      "chosen_column_counts": [
+        151,
+        264,
+        370,
+        169,
+        394,
+        262,
+        315
+      ],
+      "examples": [
+        {
+          "board": "O . . X X . . / O . . O O . . / X . . X X . . / O . X O X . . / O . X X O X . / O X O X O O O",
+          "chosen_column": 7,
+          "winning_columns": [],
+          "safe_columns": [
+            3
+          ],
+          "scores": [
+            1.07272207736969,
+            0.7175780534744263,
+            0.9170811176300049,
+            0.8291784524917603,
+            1.077960729598999,
+            1.0689518451690674,
+            1.4056377410888672
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": "O . X X . . . / O . X O . . . / X . O X . . . / O . X X . . X / O . X O O X O / O . O X O X O",
+          "chosen_column": 6,
+          "winning_columns": [
+            5
+          ],
+          "safe_columns": [
+            2,
+            5,
+            6,
+            7
+          ],
+          "scores": [
+            0.20741599798202515,
+            0.21295303106307983,
+            0.41700977087020874,
+            0.2740713357925415,
+            0.20539478957653046,
+            0.30404284596443176,
+            0.1582007110118866
+          ],
+          "winning_score_margin": -0.0986480563879013
+        },
+        {
+          "board": ". O O X X O . / . X O X O O X / . O O O X X O / . X X O X O O / X X X O O X X / O O O X X X O",
+          "chosen_column": 1,
+          "winning_columns": [],
+          "safe_columns": [
+            7
+          ],
+          "scores": [
+            -0.11920060217380524,
+            -0.12917466461658478,
+            -0.06072475016117096,
+            -0.0187080055475235,
+            -0.037559717893600464,
+            -0.07832566648721695,
+            -0.16897854208946228
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". O . O . . . / . X . X . . . / . X . O . . . / . X . X . . . / O O . O . . . / X O . X . . .",
+          "chosen_column": 3,
+          "winning_columns": [],
+          "safe_columns": [
+            1,
+            5,
+            6,
+            7
+          ],
+          "scores": [
+            -0.6698956489562988,
+            -0.5858383178710938,
+            -0.5098079442977905,
+            -0.48931884765625,
+            -0.6425344347953796,
+            -0.8240966200828552,
+            -0.6221476793289185
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". O X O . . . / . O O X . . . / . X O O . X . / . O O X . O . / . X X O O X X / O X X X O O X",
+          "chosen_column": 7,
+          "winning_columns": [],
+          "safe_columns": [
+            5
+          ],
+          "scores": [
+            -0.3819982409477234,
+            -0.4826310873031616,
+            -0.2896278500556946,
+            -0.37219423055648804,
+            -0.34669458866119385,
+            -0.2971805930137634,
+            -0.27214720845222473
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". . O O O . . / . . O X X . . / . . O X O . . / X . X O X . . / X O O O X O . / X X X O X O .",
+          "chosen_column": 7,
+          "winning_columns": [
+            1
+          ],
+          "safe_columns": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "scores": [
+            -2.549100160598755,
+            -2.466355562210083,
+            -2.164287567138672,
+            -2.406270980834961,
+            -2.3543248176574707,
+            -2.6557672023773193,
+            -2.0861237049102783
+          ],
+          "winning_score_margin": -0.46297645568847656
+        },
+        {
+          "board": ". . O O O . . / . . O X X . . / . . X X X . . / . . X O O . . / X O O X X X O / X O O O X X O",
+          "chosen_column": 1,
+          "winning_columns": [
+            2
+          ],
+          "safe_columns": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "scores": [
+            -0.45308277010917664,
+            -0.64933180809021,
+            -0.97194904088974,
+            -0.7787965536117554,
+            -0.845903217792511,
+            -0.541435956954956,
+            -0.8391626477241516
+          ],
+          "winning_score_margin": -0.19624903798103333
+        },
+        {
+          "board": ". . O O . . O / . . O X O O X / . . X O O X X / . . O X X X O / . X X O O X O / X X O X X O O",
+          "chosen_column": 5,
+          "winning_columns": [],
+          "safe_columns": [
+            6
+          ],
+          "scores": [
+            -0.12871989607810974,
+            -0.3016163110733032,
+            -0.21974791586399078,
+            -0.15472395718097687,
+            -0.03474341332912445,
+            -0.2857045531272888,
+            -0.29972413182258606
+          ],
+          "winning_score_margin": null
+        },
+        {
+          "board": ". . O O . . O / . . O X . . X / . . X O . . X / . . O X X . O / . . X O O X O / X X O X X O O",
+          "chosen_column": 6,
+          "winning_columns": [
+            5
+          ],
+          "safe_columns": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "scores": [
+            -0.1991416960954666,
+            -0.5524060130119324,
+            -0.2671123147010803,
+            -0.3374759554862976,
+            -0.27580317854881287,
+            -0.19249768555164337,
+            -0.47539445757865906
+          ],
+          "winning_score_margin": -0.0833054929971695
+        },
+        {
+          "board": ". . O O . . . / . . O O . . . / O . X O . . . / X . O X . . . / O . X O . . . / X . X O X X X",
+          "chosen_column": 6,
+          "winning_columns": [
+            5
+          ],
+          "safe_columns": [
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "scores": [
+            -0.4534880816936493,
+            -0.45302635431289673,
+            -0.44722360372543335,
+            -0.7709392309188843,
+            -0.49150294065475464,
+            -0.385323166847229,
+            -0.4168756902217865
+          ],
+          "winning_score_margin": -0.10617977380752563
+        }
+      ],
+      "device": "cpu"
+    }
+  }
+}

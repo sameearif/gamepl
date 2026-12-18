@@ -1,0 +1,55 @@
+Move-scoring tree: after-move threats
+=====================================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+For each legal move, evaluate every score tree below.
+Final move score = 1 x sum of tree scores.
+Choose the legal move with the largest final score.
+
+Tree 1
+    IF this move wins immediately is false:
+        IF this move occupies an opponent winning cell is false:
+            IF opponent immediate winning cells after this move <= 0.5:
+                IF this cell is the center is false:
+                    score = 0.193486
+                ELSE:
+                    score = 0.454659
+            ELSE:
+                IF this cell is an edge is false:
+                    score = 0.075244
+                ELSE:
+                    score = 0.041362
+        ELSE:
+            IF opponent immediate winning cells after this move <= 0.5:
+                IF our immediate winning cells after this move <= 0.5:
+                    score = 0.778108
+                ELSE:
+                    score = 0.470955
+            ELSE:
+                IF this cell is the center is false:
+                    score = 0.257913
+                ELSE:
+                    score = 0.630252
+    ELSE:
+        IF this move occupies an opponent winning cell is false:
+            IF this move occupies an opponent fork cell is false:
+                IF this cell is a corner is false:
+                    score = 0.718885
+                ELSE:
+                    score = 0.648781
+            ELSE:
+                IF this cell is a corner is false:
+                    score = 0.547242
+                ELSE:
+                    score = 0.660294
+        ELSE:
+            IF this cell is an edge is false:
+                IF this cell is a corner is false:
+                    score = 0.897391
+                ELSE:
+                    score = 0.893821
+            ELSE:
+                score = 0.784897

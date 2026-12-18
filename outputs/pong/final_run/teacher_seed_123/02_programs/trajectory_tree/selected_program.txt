@@ -1,0 +1,136 @@
+trajectory_tree
+
+Each leaf returns preferences for up, stay, down. The first action breaks ties.
+Sum all tree preferences and multiply by 1.0; choose the largest.
+Features are normalized; trajectory reflection and clamped target are hand-designed, not learned.
+The trajectory helper supplies features only, with no reference-action or search override.
+Node counts exclude physics, feature code and summation.
+
+Tree 1
+  IF target minus paddle y <= -0.014850206673145294:
+    IF target minus paddle y <= -0.015073965769261122:
+      return [1.0, 0.0, 0.0]
+    ELSE:
+      IF target minus paddle y <= -0.015072275418788195:
+        return [0.0, 1.0, 0.0]
+      ELSE:
+        IF time to intercept <= 0.095096919685602188:
+          IF ball y <= 0.59954619407653809:
+            IF ball y <= 0.24490687251091003:
+              return [1.0, 0.0, 0.0]
+            ELSE:
+              IF ball vx <= -0.47707638144493103:
+                return [1.0, 0.0, 0.0]
+              ELSE:
+                IF own paddle y <= 0.51502382755279541:
+                  return [0.0, 1.0, 0.0]
+                ELSE:
+                  return [1.0, 0.0, 0.0]
+          ELSE:
+            return [1.0, 0.0, 0.0]
+        ELSE:
+          return [1.0, 0.0, 0.0]
+  ELSE:
+    IF target minus paddle y <= 0.014627497643232346:
+      IF target minus paddle y <= -0.014602723531424999:
+        IF ball vy <= -0.28234319388866425:
+          IF ball x <= 0.8033352792263031:
+            IF ball y <= 0.91826984286308289:
+              return [1.0, 0.0, 0.0]
+            ELSE:
+              IF ball vy <= -0.49211433529853821:
+                return [1.0, 0.0, 0.0]
+              ELSE:
+                return [0.0, 1.0, 0.0]
+          ELSE:
+            return [0.0, 1.0, 0.0]
+        ELSE:
+          IF ball vx <= -0.48820433020591736:
+            IF target minus paddle y <= -0.014642630703747272:
+              return [1.0, 0.0, 0.0]
+            ELSE:
+              return [0.0, 1.0, 0.0]
+          ELSE:
+            IF ball x <= 0.1838332861661911:
+              IF own paddle y <= 0.51479151844978333:
+                return [1.0, 0.0, 0.0]
+              ELSE:
+                return [0.0, 1.0, 0.0]
+            ELSE:
+              return [0.0, 1.0, 0.0]
+      ELSE:
+        IF target minus paddle y <= 0.01458071731030941:
+          IF reflected intercept y <= 0.95322591066360474:
+            IF target minus paddle y <= 0.01438636751845479:
+              IF target minus paddle y <= 0.01413609879091382:
+                return [0.0, 1.0, 0.0]
+              ELSE:
+                IF target minus paddle y <= 0.014138737693428993:
+                  return [0.0, 0.0, 1.0]
+                ELSE:
+                  return [0.0, 0.9921875, 0.0078125]
+            ELSE:
+              IF target minus paddle y <= 0.014390575233846903:
+                return [0.0, 0.0, 1.0]
+              ELSE:
+                return [0.0, 1.0, 0.0]
+          ELSE:
+            IF target minus paddle y <= 0.013786935247480869:
+              return [0.0, 1.0, 0.0]
+            ELSE:
+              return [0.0, 0.0, 1.0]
+        ELSE:
+          IF rival paddle y <= 0.38930095732212067:
+            return [0.0, 0.0, 1.0]
+          ELSE:
+            return [0.0, 1.0, 0.0]
+    ELSE:
+      IF target minus paddle y <= 0.015083689708262682:
+        IF own paddle y <= 0.70353907346725464:
+          IF rival paddle y <= 0.72186058759689331:
+            IF ball vy <= -0.49966222047805786:
+              return [0.0, 1.0, 0.0]
+            ELSE:
+              IF target minus paddle y <= 0.014671902172267437:
+                IF ball vx <= 0.6350359320640564:
+                  return [0.0, 0.125, 0.875]
+                ELSE:
+                  return [0.0, 1.0, 0.0]
+              ELSE:
+                return [0.0, 0.0, 1.0]
+          ELSE:
+            IF ball y <= 0.4277014434337616:
+              IF approaching <= 0.5:
+                return [0.0, 0.0, 1.0]
+              ELSE:
+                return [0.0, 1.0, 0.0]
+            ELSE:
+              return [0.0, 1.0, 0.0]
+        ELSE:
+          IF reflected intercept y <= 0.93857735395431519:
+            return [0.0, 1.0, 0.0]
+          ELSE:
+            return [0.0, 0.0, 1.0]
+      ELSE:
+        IF own paddle y <= 0.87232545018196106:
+          IF target minus paddle y <= 0.015451631508767605:
+            IF rival paddle y <= 0.83325839042663574:
+              IF own paddle y <= 0.85517853498458862:
+                IF rival paddle y <= 0.13563197106122971:
+                  return [0.0, 1.0, 0.0]
+                ELSE:
+                  return [0.0, 0.0, 1.0]
+              ELSE:
+                return [0.0, 1.0, 0.0]
+            ELSE:
+              IF ball y <= 0.080674514174461365:
+                return [0.0, 0.0, 1.0]
+              ELSE:
+                return [0.0, 1.0, 0.0]
+          ELSE:
+            return [0.0, 0.0, 1.0]
+        ELSE:
+          IF reflected intercept y <= 0.91178947687149048:
+            return [0.0, 1.0, 0.0]
+          ELSE:
+            return [0.0, 0.0, 1.0]

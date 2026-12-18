@@ -1,0 +1,748 @@
+[
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "decision_states": 8000,
+    "reference_agreement": 0.996625,
+    "teacher_agreement": 1.0,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "kinematic_tree",
+    "decision_states": 8000,
+    "reference_agreement": 0.764625,
+    "teacher_agreement": 0.7635,
+    "normal_returns": 330,
+    "normal_cases": 400,
+    "normal_return_rate": 0.825,
+    "normal_illegal": 0,
+    "stress_returns": 156,
+    "stress_cases": 200,
+    "stress_return_rate": 0.78,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 11
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 3,
+        "timeout": 17,
+        "illegal": 0,
+        "own_points": 2,
+        "opponent_points": 28
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 3,
+        "timeout": 17,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 35
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "trajectory_tree",
+    "decision_states": 8000,
+    "reference_agreement": 0.9985,
+    "teacher_agreement": 0.997125,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "decision_states": 8000,
+    "reference_agreement": 0.99875,
+    "teacher_agreement": 0.996375,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "decision_states": 8000,
+    "reference_agreement": 0.999,
+    "teacher_agreement": 0.996625,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "decision_states": 8000,
+    "reference_agreement": 0.996875,
+    "teacher_agreement": 1.0,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "kinematic_tree",
+    "decision_states": 8000,
+    "reference_agreement": 0.761125,
+    "teacher_agreement": 0.761,
+    "normal_returns": 316,
+    "normal_cases": 400,
+    "normal_return_rate": 0.79,
+    "normal_illegal": 0,
+    "stress_returns": 155,
+    "stress_cases": 200,
+    "stress_return_rate": 0.775,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 6
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 6,
+        "timeout": 14,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 36
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 3,
+        "timeout": 17,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 35
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "trajectory_tree",
+    "decision_states": 8000,
+    "reference_agreement": 0.99625,
+    "teacher_agreement": 0.997625,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "decision_states": 8000,
+    "reference_agreement": 0.999,
+    "teacher_agreement": 0.996875,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "decision_states": 8000,
+    "reference_agreement": 0.999,
+    "teacher_agreement": 0.996875,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "decision_states": 8000,
+    "reference_agreement": 0.997,
+    "teacher_agreement": 1.0,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "kinematic_tree",
+    "decision_states": 8000,
+    "reference_agreement": 0.760125,
+    "teacher_agreement": 0.759875,
+    "normal_returns": 334,
+    "normal_cases": 400,
+    "normal_return_rate": 0.835,
+    "normal_illegal": 0,
+    "stress_returns": 150,
+    "stress_cases": 200,
+    "stress_return_rate": 0.75,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 11
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 1,
+        "timeout": 19,
+        "illegal": 0,
+        "own_points": 2,
+        "opponent_points": 21
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 16
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "trajectory_tree",
+    "decision_states": 8000,
+    "reference_agreement": 0.998,
+    "teacher_agreement": 0.99825,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "decision_states": 8000,
+    "reference_agreement": 0.998375,
+    "teacher_agreement": 0.997875,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "decision_states": 8000,
+    "reference_agreement": 0.9985,
+    "teacher_agreement": 0.99775,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": "reference",
+    "policy": "predictive_reference",
+    "decision_states": 8000,
+    "reference_agreement": 1.0,
+    "teacher_agreement": 1.0,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 200,
+    "stress_cases": 200,
+    "stress_return_rate": 1.0,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  },
+  {
+    "seed": "reference",
+    "policy": "reactive_reference",
+    "decision_states": 8000,
+    "normal_returns": 400,
+    "normal_cases": 400,
+    "normal_return_rate": 1.0,
+    "normal_illegal": 0,
+    "stress_returns": 182,
+    "stress_cases": 200,
+    "stress_return_rate": 0.91,
+    "stress_illegal": 0,
+    "matchups": {
+      "random": {
+        "games": 20,
+        "win": 20,
+        "loss": 0,
+        "timeout": 0,
+        "illegal": 0,
+        "own_points": 60,
+        "opponent_points": 0
+      },
+      "reactive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      },
+      "predictive": {
+        "games": 20,
+        "win": 0,
+        "loss": 0,
+        "timeout": 20,
+        "illegal": 0,
+        "own_points": 0,
+        "opponent_points": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "device": "cpu",
+  "bounded_values": true,
+  "algorithm": "Double DQN",
+  "architecture": "shared_tactical",
+  "tactical_weight": 1.0,
+  "winning_board_errors": 0,
+  "blocking_board_errors": 0,
+  "terminal_mean_absolute_error": 0.017026940749046652,
+  "terminal_transitions": 235,
+  "training_boards": 24,
+  "transitions": 623,
+  "steps": 2000,
+  "root_transitions": 130,
+  "continuation_transitions": 493,
+  "continuation_rollouts": 4,
+  "scope": "Memorization/plumbing check on a tiny training set, not a generalization or teacher-quality result."
+}

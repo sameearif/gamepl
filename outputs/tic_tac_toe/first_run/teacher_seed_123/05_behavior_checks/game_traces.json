@@ -1,0 +1,3368 @@
+{
+  "neural_teacher": [
+    {
+      "learner_starts": true,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": ". . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "board_after_opponent_reply": "O . . / . X . / . . ."
+        },
+        {
+          "board": "O . . / . X . / . . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "board_after_opponent_reply": "O . . / X X O / . . ."
+        },
+        {
+          "board": "O . . / X X O / . . .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            8,
+            9
+          ],
+          "board_after_opponent_reply": "O O . / X X O / . . X"
+        },
+        {
+          "board": "O O . / X X O / . . X",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "board_after_opponent_reply": "O O X / X X O / O . X"
+        },
+        {
+          "board": "O O X / X X O / O . X",
+          "chosen_cell": 8,
+          "chosen_move": "bottom-middle (cell 8)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            8
+          ],
+          "board_after_opponent_reply": "O O X / X X O / O X X"
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": "O . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            5
+          ],
+          "board_after_opponent_reply": "O O . / . X . / . . ."
+        },
+        {
+          "board": "O O . / . X . / . . .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "board_after_opponent_reply": "O O X / . X . / O . ."
+        },
+        {
+          "board": "O O X / . X . / O . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            4
+          ],
+          "board_after_opponent_reply": "O O X / X X O / O . ."
+        },
+        {
+          "board": "O O X / X X O / O . .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            8,
+            9
+          ],
+          "board_after_opponent_reply": "O O X / X X O / O O X"
+        }
+      ]
+    }
+  ],
+  "board_cells": [
+    {
+      "learner_starts": true,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": ". . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-left (cell 1)": 0.0,
+            "top-middle (cell 2)": 0.0,
+            "top-right (cell 3)": 0.2,
+            "middle-left (cell 4)": 0.0,
+            "center (cell 5)": 0.6,
+            "middle-right (cell 6)": 0.0,
+            "bottom-left (cell 7)": 0.2,
+            "bottom-middle (cell 8)": 0.0,
+            "bottom-right (cell 9)": 0.0
+          },
+          "board_after_opponent_reply": "O . . / . X . / . . ."
+        },
+        {
+          "board": "O . . / . X . / . . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.0,
+            "top-right (cell 3)": 0.125,
+            "middle-left (cell 4)": 0.625,
+            "middle-right (cell 6)": 0.0,
+            "bottom-left (cell 7)": 0.25,
+            "bottom-middle (cell 8)": 0.0,
+            "bottom-right (cell 9)": 0.0
+          },
+          "board_after_opponent_reply": "O . . / X X O / . . ."
+        },
+        {
+          "board": "O . . / X X O / . . .",
+          "chosen_cell": 8,
+          "chosen_move": "bottom-middle (cell 8)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.0,
+            "top-right (cell 3)": 0.0,
+            "bottom-left (cell 7)": 0.0,
+            "bottom-middle (cell 8)": 1.0,
+            "bottom-right (cell 9)": 0.0
+          },
+          "board_after_opponent_reply": "O O . / X X O / . X ."
+        },
+        {
+          "board": "O O . / X X O / . X .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": 0.75,
+            "bottom-left (cell 7)": 0.25,
+            "bottom-right (cell 9)": 0.0
+          },
+          "board_after_opponent_reply": "O O X / X X O / O X ."
+        },
+        {
+          "board": "O O X / X X O / O X .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            9
+          ],
+          "legal_move_scores": {
+            "bottom-right (cell 9)": 1.0
+          },
+          "board_after_opponent_reply": "O O X / X X O / O X X"
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": "O . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            5
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.0,
+            "top-right (cell 3)": 0.0,
+            "middle-left (cell 4)": 0.21428571428571427,
+            "center (cell 5)": 0.5,
+            "middle-right (cell 6)": 0.14285714285714285,
+            "bottom-left (cell 7)": 0.07142857142857142,
+            "bottom-middle (cell 8)": 0.0,
+            "bottom-right (cell 9)": 0.07142857142857142
+          },
+          "board_after_opponent_reply": "O O . / . X . / . . ."
+        },
+        {
+          "board": "O O . / . X . / . . .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": 0.5,
+            "middle-left (cell 4)": 0.3333333333333333,
+            "middle-right (cell 6)": 0.16666666666666666,
+            "bottom-left (cell 7)": 0.0,
+            "bottom-middle (cell 8)": 0.0,
+            "bottom-right (cell 9)": 0.0
+          },
+          "board_after_opponent_reply": "O O X / . X . / O . ."
+        },
+        {
+          "board": "O O X / . X . / O . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            4
+          ],
+          "legal_move_scores": {
+            "middle-left (cell 4)": 1.0,
+            "middle-right (cell 6)": 0.0,
+            "bottom-middle (cell 8)": 0.0,
+            "bottom-right (cell 9)": 0.0
+          },
+          "board_after_opponent_reply": "O O X / X X O / O . ."
+        },
+        {
+          "board": "O O X / X X O / O . .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "bottom-middle (cell 8)": 0.0,
+            "bottom-right (cell 9)": 1.0
+          },
+          "board_after_opponent_reply": "O O X / X X O / O O X"
+        }
+      ]
+    }
+  ],
+  "board_tactics": [
+    {
+      "learner_starts": true,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": ". . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-left (cell 1)": 0.11711711711711711,
+            "top-middle (cell 2)": 0.07432432432432433,
+            "top-right (cell 3)": 0.08783783783783784,
+            "middle-left (cell 4)": 0.17792792792792791,
+            "center (cell 5)": 0.18693693693693694,
+            "middle-right (cell 6)": 0.0518018018018018,
+            "bottom-left (cell 7)": 0.09684684684684684,
+            "bottom-middle (cell 8)": 0.12162162162162163,
+            "bottom-right (cell 9)": 0.08558558558558559
+          },
+          "board_after_opponent_reply": "O . . / . X . / . . ."
+        },
+        {
+          "board": "O . . / . X . / . . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.07432432432432433,
+            "top-right (cell 3)": 0.08783783783783784,
+            "middle-left (cell 4)": 0.17792792792792791,
+            "middle-right (cell 6)": 0.0518018018018018,
+            "bottom-left (cell 7)": 0.09684684684684684,
+            "bottom-middle (cell 8)": 0.12162162162162163,
+            "bottom-right (cell 9)": 0.08558558558558559
+          },
+          "board_after_opponent_reply": "O . . / X X O / . . ."
+        },
+        {
+          "board": "O . . / X X O / . . .",
+          "chosen_cell": 8,
+          "chosen_move": "bottom-middle (cell 8)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.07432432432432433,
+            "top-right (cell 3)": 0.08783783783783784,
+            "bottom-left (cell 7)": 0.09684684684684684,
+            "bottom-middle (cell 8)": 0.12162162162162163,
+            "bottom-right (cell 9)": 0.08558558558558559
+          },
+          "board_after_opponent_reply": "O O . / X X O / . X ."
+        },
+        {
+          "board": "O O . / X X O / . X .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": 0.7307692307692307,
+            "bottom-left (cell 7)": 0.11538461538461539,
+            "bottom-right (cell 9)": 0.038461538461538464
+          },
+          "board_after_opponent_reply": "O O X / X X O / O X ."
+        },
+        {
+          "board": "O O X / X X O / O X .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            9
+          ],
+          "legal_move_scores": {
+            "bottom-right (cell 9)": 0.08558558558558559
+          },
+          "board_after_opponent_reply": "O O X / X X O / O X X"
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": "O . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            5
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.07432432432432433,
+            "top-right (cell 3)": 0.08783783783783784,
+            "middle-left (cell 4)": 0.17792792792792791,
+            "center (cell 5)": 0.18693693693693694,
+            "middle-right (cell 6)": 0.0518018018018018,
+            "bottom-left (cell 7)": 0.09684684684684684,
+            "bottom-middle (cell 8)": 0.12162162162162163,
+            "bottom-right (cell 9)": 0.08558558558558559
+          },
+          "board_after_opponent_reply": "O O . / . X . / . . ."
+        },
+        {
+          "board": "O O . / . X . / . . .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": 0.7307692307692307,
+            "middle-left (cell 4)": 0.0,
+            "middle-right (cell 6)": 0.0,
+            "bottom-left (cell 7)": 0.11538461538461539,
+            "bottom-middle (cell 8)": 0.0,
+            "bottom-right (cell 9)": 0.038461538461538464
+          },
+          "board_after_opponent_reply": "O O X / . X . / O . ."
+        },
+        {
+          "board": "O O X / . X . / O . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            4
+          ],
+          "legal_move_scores": {
+            "middle-left (cell 4)": 0.17792792792792791,
+            "middle-right (cell 6)": 0.0518018018018018,
+            "bottom-middle (cell 8)": 0.12162162162162163,
+            "bottom-right (cell 9)": 0.08558558558558559
+          },
+          "board_after_opponent_reply": "O O X / X X O / O . ."
+        },
+        {
+          "board": "O O X / X X O / O . .",
+          "chosen_cell": 8,
+          "chosen_move": "bottom-middle (cell 8)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "bottom-middle (cell 8)": 0.12162162162162163,
+            "bottom-right (cell 9)": 0.08558558558558559
+          },
+          "board_after_opponent_reply": "O O X / X X O / O X O"
+        }
+      ]
+    }
+  ],
+  "move_tactics": [
+    {
+      "learner_starts": true,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": ". . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-left (cell 1)": 0.18239453484415064,
+            "top-middle (cell 2)": 0.12381816059547837,
+            "top-right (cell 3)": 0.18239453484415064,
+            "middle-left (cell 4)": 0.12381816059547837,
+            "center (cell 5)": 0.3467091053768327,
+            "middle-right (cell 6)": 0.12381816059547837,
+            "bottom-left (cell 7)": 0.18239453484415064,
+            "bottom-middle (cell 8)": 0.12381816059547837,
+            "bottom-right (cell 9)": 0.18239453484415064
+          },
+          "legal_move_features": {
+            "top-left (cell 1)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "center (cell 5)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O . . / . X . / . . ."
+        },
+        {
+          "board": "O . . / . X . / . . .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.12381816059547837,
+            "top-right (cell 3)": 0.18239453484415064,
+            "middle-left (cell 4)": 0.12381816059547837,
+            "middle-right (cell 6)": 0.12381816059547837,
+            "bottom-left (cell 7)": 0.18239453484415064,
+            "bottom-middle (cell 8)": 0.12381816059547837,
+            "bottom-right (cell 9)": 0.18239453484415064
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O . X / . X . / O . ."
+        },
+        {
+          "board": "O . X / . X . / O . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            4
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.12381816059547837,
+            "middle-left (cell 4)": 0.36210554229647285,
+            "middle-right (cell 6)": 0.12381816059547837,
+            "bottom-middle (cell 8)": 0.036936848317922884,
+            "bottom-right (cell 9)": 0.07614213197969635
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O . X / X X O / O . ."
+        },
+        {
+          "board": "O . X / X X O / O . .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.12381816059547837,
+            "bottom-middle (cell 8)": 0.12381816059547837,
+            "bottom-right (cell 9)": 0.18239453484415064
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O . X"
+        },
+        {
+          "board": "O O X / X X O / O . X",
+          "chosen_cell": 8,
+          "chosen_move": "bottom-middle (cell 8)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            8
+          ],
+          "legal_move_scores": {
+            "bottom-middle (cell 8)": 0.12381816059547837
+          },
+          "legal_move_features": {
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O X X"
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": "O . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            5
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.12381816059547837,
+            "top-right (cell 3)": 0.18239453484415064,
+            "middle-left (cell 4)": 0.12381816059547837,
+            "center (cell 5)": 0.3467091053768327,
+            "middle-right (cell 6)": 0.12381816059547837,
+            "bottom-left (cell 7)": 0.18239453484415064,
+            "bottom-middle (cell 8)": 0.12381816059547837,
+            "bottom-right (cell 9)": 0.18239453484415064
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "center (cell 5)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O . / . X . / . . ."
+        },
+        {
+          "board": "O O . / . X . / . . .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": 0.4951347305389217,
+            "middle-left (cell 4)": 0.036936848317922884,
+            "middle-right (cell 6)": 0.12381816059547837,
+            "bottom-left (cell 7)": 0.07614213197969635,
+            "bottom-middle (cell 8)": 0.12381816059547837,
+            "bottom-right (cell 9)": 0.18239453484415064
+          },
+          "legal_move_features": {
+            "top-right (cell 3)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / . X . / O . ."
+        },
+        {
+          "board": "O O X / . X . / O . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            4
+          ],
+          "legal_move_scores": {
+            "middle-left (cell 4)": 0.36210554229647285,
+            "middle-right (cell 6)": 0.12381816059547837,
+            "bottom-middle (cell 8)": 0.036936848317922884,
+            "bottom-right (cell 9)": 0.07614213197969635
+          },
+          "legal_move_features": {
+            "middle-left (cell 4)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O . ."
+        },
+        {
+          "board": "O O X / X X O / O . .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "bottom-middle (cell 8)": 0.12381816059547837,
+            "bottom-right (cell 9)": 0.18239453484415064
+          },
+          "legal_move_features": {
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O O X"
+        }
+      ]
+    }
+  ],
+  "move_after_effects": [
+    {
+      "learner_starts": true,
+      "reward": -1.0,
+      "first_nonlosing_to_losing_decision": 2,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": ". . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-left (cell 1)": 0.21702381165678455,
+            "top-middle (cell 2)": 0.21702381165678455,
+            "top-right (cell 3)": 0.21702381165678455,
+            "middle-left (cell 4)": 0.21702381165678455,
+            "center (cell 5)": 0.6841216216216217,
+            "middle-right (cell 6)": 0.21702381165678455,
+            "bottom-left (cell 7)": 0.21702381165678455,
+            "bottom-middle (cell 8)": 0.21702381165678455,
+            "bottom-right (cell 9)": 0.21702381165678455
+          },
+          "legal_move_features": {
+            "top-left (cell 1)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "center (cell 5)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O . . / . X . / . . ."
+        },
+        {
+          "board": "O . . / . X . / . . .",
+          "chosen_cell": 2,
+          "chosen_move": "top-middle (cell 2)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.21702381165678455,
+            "top-right (cell 3)": 0.21702381165678455,
+            "middle-left (cell 4)": 0.21702381165678455,
+            "middle-right (cell 6)": 0.21702381165678455,
+            "bottom-left (cell 7)": 0.21702381165678455,
+            "bottom-middle (cell 8)": 0.21702381165678455,
+            "bottom-right (cell 9)": 0.21702381165678455
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O X . / . X . / . O ."
+        },
+        {
+          "board": "O X . / . X . / . O .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": -1,
+          "best_outcome": 0,
+          "best_cells": [
+            4,
+            6,
+            7,
+            9
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": 0.21702381165678455,
+            "middle-left (cell 4)": 0.21702381165678455,
+            "middle-right (cell 6)": 0.21702381165678455,
+            "bottom-left (cell 7)": 0.06581632653061203,
+            "bottom-right (cell 9)": 0.21702381165678455
+          },
+          "legal_move_features": {
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O X X / . X . / O O ."
+        },
+        {
+          "board": "O X X / . X . / O O .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": -1,
+          "best_outcome": -1,
+          "best_cells": [
+            4,
+            6,
+            9
+          ],
+          "legal_move_scores": {
+            "middle-left (cell 4)": 0.21321695760598508,
+            "middle-right (cell 6)": 0.046317143776134294,
+            "bottom-right (cell 9)": 0.2975663716814162
+          },
+          "legal_move_features": {
+            "middle-left (cell 4)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              2,
+              0,
+              2
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "board_after_opponent_reply": "O X X / O X . / O O X"
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": "O . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            5
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.21702381165678455,
+            "top-right (cell 3)": 0.21702381165678455,
+            "middle-left (cell 4)": 0.21702381165678455,
+            "center (cell 5)": 0.6841216216216217,
+            "middle-right (cell 6)": 0.21702381165678455,
+            "bottom-left (cell 7)": 0.21702381165678455,
+            "bottom-middle (cell 8)": 0.21702381165678455,
+            "bottom-right (cell 9)": 0.21702381165678455
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "center (cell 5)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O . / . X . / . . ."
+        },
+        {
+          "board": "O O . / . X . / . . .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": 0.5945505861919231,
+            "middle-left (cell 4)": 0.046317143776134294,
+            "middle-right (cell 6)": 0.046317143776134294,
+            "bottom-left (cell 7)": 0.08625596768270315,
+            "bottom-middle (cell 8)": 0.025831653225806453,
+            "bottom-right (cell 9)": 0.08625596768270315
+          },
+          "legal_move_features": {
+            "top-right (cell 3)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / . X . / O . ."
+        },
+        {
+          "board": "O O X / . X . / O . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            4
+          ],
+          "legal_move_scores": {
+            "middle-left (cell 4)": 0.2303465765004224,
+            "middle-right (cell 6)": 0.046317143776134294,
+            "bottom-middle (cell 8)": 0.025831653225806453,
+            "bottom-right (cell 9)": 0.08625596768270315
+          },
+          "legal_move_features": {
+            "middle-left (cell 4)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              2
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O . ."
+        },
+        {
+          "board": "O O X / X X O / O . .",
+          "chosen_cell": 8,
+          "chosen_move": "bottom-middle (cell 8)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "bottom-middle (cell 8)": 0.21702381165678455,
+            "bottom-right (cell 9)": 0.21702381165678455
+          },
+          "legal_move_features": {
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O X O"
+        }
+      ]
+    }
+  ],
+  "squared_error_ensemble": [
+    {
+      "learner_starts": true,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": ". . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-left (cell 1)": 0.20244059620244675,
+            "top-middle (cell 2)": 0.15078570775620806,
+            "top-right (cell 3)": 0.20244059620244675,
+            "middle-left (cell 4)": 0.15078570775620806,
+            "center (cell 5)": 0.34539638012197776,
+            "middle-right (cell 6)": 0.15078570775620806,
+            "bottom-left (cell 7)": 0.20244059620244675,
+            "bottom-middle (cell 8)": 0.15078570775620806,
+            "bottom-right (cell 9)": 0.20244059620244675
+          },
+          "legal_move_features": {
+            "top-left (cell 1)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "center (cell 5)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O . . / . X . / . . ."
+        },
+        {
+          "board": "O . . / . X . / . . .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.13808018792632087,
+            "top-right (cell 3)": 0.18973507637255957,
+            "middle-left (cell 4)": 0.13808018792632087,
+            "middle-right (cell 6)": 0.13808018792632087,
+            "bottom-left (cell 7)": 0.18973507637255957,
+            "bottom-middle (cell 8)": 0.13808018792632087,
+            "bottom-right (cell 9)": 0.20244059620244675
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O . O / . X . / . . X"
+        },
+        {
+          "board": "O . O / . X . / . . X",
+          "chosen_cell": 2,
+          "chosen_move": "top-middle (cell 2)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.39701291805471706,
+            "middle-left (cell 4)": 0.047080448311004705,
+            "middle-right (cell 6)": 0.041249160770833085,
+            "bottom-left (cell 7)": 0.06634518195005924,
+            "bottom-middle (cell 8)": 0.029099890210777066
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              2
+            ]
+          },
+          "board_after_opponent_reply": "O X O / . X . / . O X"
+        },
+        {
+          "board": "O X O / . X . / . O X",
+          "chosen_cell": 7,
+          "chosen_move": "bottom-left (cell 7)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            4,
+            6,
+            7
+          ],
+          "legal_move_scores": {
+            "middle-left (cell 4)": 0.13808018792632087,
+            "middle-right (cell 6)": 0.13808018792632087,
+            "bottom-left (cell 7)": 0.20244059620244675
+          },
+          "legal_move_features": {
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O X O / O X . / X O X"
+        },
+        {
+          "board": "O X O / O X . / X O X",
+          "chosen_cell": 6,
+          "chosen_move": "middle-right (cell 6)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            6
+          ],
+          "legal_move_scores": {
+            "middle-right (cell 6)": 0.15078570775620806
+          },
+          "legal_move_features": {
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O X O / O X X / X O X"
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": "O . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            5
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": 0.15078570775620806,
+            "top-right (cell 3)": 0.20244059620244675,
+            "middle-left (cell 4)": 0.15078570775620806,
+            "center (cell 5)": 0.34539638012197776,
+            "middle-right (cell 6)": 0.15078570775620806,
+            "bottom-left (cell 7)": 0.20244059620244675,
+            "bottom-middle (cell 8)": 0.15078570775620806,
+            "bottom-right (cell 9)": 0.20244059620244675
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "center (cell 5)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O . / . X . / . . ."
+        },
+        {
+          "board": "O O . / . X . / . . .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": 0.5570732123210608,
+            "middle-left (cell 4)": 0.047080448311004705,
+            "middle-right (cell 6)": 0.041249160770833085,
+            "bottom-left (cell 7)": 0.06634518195005924,
+            "bottom-middle (cell 8)": 0.024760152611518316,
+            "bottom-right (cell 9)": 0.04402488625057286
+          },
+          "legal_move_features": {
+            "top-right (cell 3)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / . X . / O . ."
+        },
+        {
+          "board": "O O X / . X . / O . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            4
+          ],
+          "legal_move_scores": {
+            "middle-left (cell 4)": 0.39701291805471706,
+            "middle-right (cell 6)": 0.029099890210777066,
+            "bottom-middle (cell 8)": 0.016946089033876878,
+            "bottom-right (cell 9)": 0.06634518195005924
+          },
+          "legal_move_features": {
+            "middle-left (cell 4)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              2
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O . ."
+        },
+        {
+          "board": "O O X / X X O / O . .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "bottom-middle (cell 8)": 0.15078570775620806,
+            "bottom-right (cell 9)": 0.20244059620244675
+          },
+          "legal_move_features": {
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O O X"
+        }
+      ]
+    }
+  ],
+  "ranking_ensemble": [
+    {
+      "learner_starts": true,
+      "reward": -1.0,
+      "first_nonlosing_to_losing_decision": 2,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": ". . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-left (cell 1)": -0.647615334062057,
+            "top-middle (cell 2)": -0.647615334062057,
+            "top-right (cell 3)": -0.647615334062057,
+            "middle-left (cell 4)": -0.647615334062057,
+            "center (cell 5)": -0.12912296912077567,
+            "middle-right (cell 6)": -0.647615334062057,
+            "bottom-left (cell 7)": -0.647615334062057,
+            "bottom-middle (cell 8)": -0.647615334062057,
+            "bottom-right (cell 9)": -0.647615334062057
+          },
+          "legal_move_features": {
+            "top-left (cell 1)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "center (cell 5)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O . . / . X . / . . ."
+        },
+        {
+          "board": "O . . / . X . / . . .",
+          "chosen_cell": 2,
+          "chosen_move": "top-middle (cell 2)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": -0.36414257440037606,
+            "top-right (cell 3)": -0.36414257440037606,
+            "middle-left (cell 4)": -0.36414257440037606,
+            "middle-right (cell 6)": -0.36414257440037606,
+            "bottom-left (cell 7)": -0.36414257440037606,
+            "bottom-middle (cell 8)": -0.36414257440037606,
+            "bottom-right (cell 9)": -0.647615334062057
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O X . / . X . / . O ."
+        },
+        {
+          "board": "O X . / . X . / . O .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": -1,
+          "best_outcome": 0,
+          "best_cells": [
+            4,
+            6,
+            7,
+            9
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": -0.36414257440037606,
+            "middle-left (cell 4)": -0.36414257440037606,
+            "middle-right (cell 6)": -0.36414257440037606,
+            "bottom-left (cell 7)": -0.36414257440037606,
+            "bottom-right (cell 9)": -0.647615334062057
+          },
+          "legal_move_features": {
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O X X / . X . / O O ."
+        },
+        {
+          "board": "O X X / . X . / O O .",
+          "chosen_cell": 9,
+          "chosen_move": "bottom-right (cell 9)",
+          "chosen_outcome": -1,
+          "best_outcome": -1,
+          "best_cells": [
+            4,
+            6,
+            9
+          ],
+          "legal_move_scores": {
+            "middle-left (cell 4)": -0.08059629387319166,
+            "middle-right (cell 6)": -0.6950059548970373,
+            "bottom-right (cell 9)": 0.22104248288853973
+          },
+          "legal_move_features": {
+            "middle-left (cell 4)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              2,
+              0,
+              2
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "board_after_opponent_reply": "O X X / O X . / O O X"
+        }
+      ]
+    },
+    {
+      "learner_starts": false,
+      "reward": 0.0,
+      "first_nonlosing_to_losing_decision": null,
+      "illegal_forfeit": false,
+      "decisions": [
+        {
+          "board": "O . . / . . . / . . .",
+          "chosen_cell": 5,
+          "chosen_move": "center (cell 5)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            5
+          ],
+          "legal_move_scores": {
+            "top-middle (cell 2)": -0.647615334062057,
+            "top-right (cell 3)": -0.647615334062057,
+            "middle-left (cell 4)": -0.647615334062057,
+            "center (cell 5)": -0.12912296912077567,
+            "middle-right (cell 6)": -0.647615334062057,
+            "bottom-left (cell 7)": -0.647615334062057,
+            "bottom-middle (cell 8)": -0.647615334062057,
+            "bottom-right (cell 9)": -0.647615334062057
+          },
+          "legal_move_features": {
+            "top-middle (cell 2)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "top-right (cell 3)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "center (cell 5)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O . / . X . / . . ."
+        },
+        {
+          "board": "O O . / . X . / . . .",
+          "chosen_cell": 3,
+          "chosen_move": "top-right (cell 3)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            3
+          ],
+          "legal_move_scores": {
+            "top-right (cell 3)": 0.5789778018090288,
+            "middle-left (cell 4)": -0.7546457953198145,
+            "middle-right (cell 6)": -0.7546457953198145,
+            "bottom-left (cell 7)": -0.7546457953198145,
+            "bottom-middle (cell 8)": -1.0150041747708136,
+            "bottom-right (cell 9)": -1.0150041747708136
+          },
+          "legal_move_features": {
+            "top-right (cell 3)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "middle-left (cell 4)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              1
+            ],
+            "bottom-left (cell 7)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / . X . / O . ."
+        },
+        {
+          "board": "O O X / . X . / O . .",
+          "chosen_cell": 4,
+          "chosen_move": "middle-left (cell 4)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            4
+          ],
+          "legal_move_scores": {
+            "middle-left (cell 4)": 0.2303664540732122,
+            "middle-right (cell 6)": -0.6950059548970373,
+            "bottom-middle (cell 8)": -1.0150041747708136,
+            "bottom-right (cell 9)": -0.7546457953198145
+          },
+          "legal_move_features": {
+            "middle-left (cell 4)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "middle-right (cell 6)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              2
+            ],
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O . ."
+        },
+        {
+          "board": "O O X / X X O / O . .",
+          "chosen_cell": 8,
+          "chosen_move": "bottom-middle (cell 8)",
+          "chosen_outcome": 0,
+          "best_outcome": 0,
+          "best_cells": [
+            8,
+            9
+          ],
+          "legal_move_scores": {
+            "bottom-middle (cell 8)": -0.647615334062057,
+            "bottom-right (cell 9)": -0.647615334062057
+          },
+          "legal_move_features": {
+            "bottom-middle (cell 8)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "bottom-right (cell 9)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "board_after_opponent_reply": "O O X / X X O / O X O"
+        }
+      ]
+    }
+  ]
+}

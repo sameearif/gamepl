@@ -1,0 +1,53 @@
+Board-cell tree (control)
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 1.0 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Mark at row 3, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+        IF Mark at row 3, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+            IF Mark at row 2, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                IF Mark at row 5, column 6 (-1 rival, 0 empty, +1 us) <= -0.5:
+                    column 1: 0.101266, column 2: 0.075949, column 3: 0.000000, column 4: 0.000000, column 5: 0.075949, column 6: 0.341772, column 7: 0.405063
+                ELSE:
+                    column 1: 0.257732, column 2: 0.211340, column 3: 0.020619, column 4: 0.000000, column 5: 0.067010, column 6: 0.201031, column 7: 0.242268
+            ELSE:
+                IF Mark at row 2, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    column 1: 0.093943, column 2: 0.213844, column 3: 0.040791, column 4: 0.003708, column 5: 0.417800, column 6: 0.172435, column 7: 0.057478
+                ELSE:
+                    column 1: 0.184615, column 2: 0.323077, column 3: 0.000000, column 4: 0.000000, column 5: 0.015385, column 6: 0.230769, column 7: 0.246154
+        ELSE:
+            IF Mark at row 6, column 3 (-1 rival, 0 empty, +1 us) <= 0.5:
+                IF Mark at row 6, column 3 (-1 rival, 0 empty, +1 us) <= -0.5:
+                    column 1: 0.039936, column 2: 0.154952, column 3: 0.288072, column 4: 0.078275, column 5: 0.333333, column 6: 0.076145, column 7: 0.029286
+                ELSE:
+                    column 1: 0.017226, column 2: 0.058930, column 3: 0.529465, column 4: 0.142339, column 5: 0.145059, column 6: 0.090662, column 7: 0.016319
+            ELSE:
+                IF Mark at row 6, column 4 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    column 1: 0.031915, column 2: 0.096712, column 3: 0.282398, column 4: 0.084139, column 5: 0.364603, column 6: 0.114120, column 7: 0.026112
+                ELSE:
+                    column 1: 0.075653, column 2: 0.220083, column 3: 0.195323, column 4: 0.066025, column 5: 0.342503, column 6: 0.074278, column 7: 0.026135
+    ELSE:
+        IF Mark at row 2, column 5 (-1 rival, 0 empty, +1 us) <= 0.5:
+            IF Mark at row 2, column 5 (-1 rival, 0 empty, +1 us) <= -0.5:
+                IF Mark at row 4, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    column 1: 0.104839, column 2: 0.451613, column 3: 0.000000, column 4: 0.000000, column 5: 0.153226, column 6: 0.169355, column 7: 0.120968
+                ELSE:
+                    column 1: 0.162791, column 2: 0.116279, column 3: 0.000000, column 4: 0.000000, column 5: 0.069767, column 6: 0.465116, column 7: 0.186047
+            ELSE:
+                IF Mark at row 5, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    column 1: 0.086667, column 2: 0.191429, column 3: 0.038095, column 4: 0.000952, column 5: 0.447619, column 6: 0.179048, column 7: 0.056190
+                ELSE:
+                    column 1: 0.105405, column 2: 0.383784, column 3: 0.008108, column 4: 0.000000, column 5: 0.332432, column 6: 0.140541, column 7: 0.029730
+        ELSE:
+            IF Mark at row 2, column 2 (-1 rival, 0 empty, +1 us) <= 0.5:
+                IF Mark at row 1, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    column 1: 0.268421, column 2: 0.300000, column 3: 0.021053, column 4: 0.000000, column 5: 0.089474, column 6: 0.178947, column 7: 0.142105
+                ELSE:
+                    column 1: 0.142857, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.000000, column 7: 0.857143
+            ELSE:
+                IF Mark at row 6, column 6 (-1 rival, 0 empty, +1 us) <= 0.5:
+                    column 1: 0.391304, column 2: 0.043478, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.043478, column 7: 0.521739
+                ELSE:
+                    column 1: 0.050000, column 2: 0.000000, column 3: 0.000000, column 4: 0.000000, column 5: 0.000000, column 6: 0.650000, column 7: 0.300000

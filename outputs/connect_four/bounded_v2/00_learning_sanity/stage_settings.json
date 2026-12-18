@@ -1,0 +1,12 @@
+{
+  "pool_sha256": "b3a33b1f751e49f9d990d0f56dc2735a488968bba7a76423367d24ec3a6ffc9f",
+  "seed": 42,
+  "steps": 2000,
+  "device": "cpu",
+  "boards_per_kind": 12,
+  "continuation_rollouts": 4,
+  "dataset": "complete trajectories, half-root batches",
+  "target": "Double DQN",
+  "bounded_values": true,
+  "criteria": "All tiny-set wins/blocks correct; terminal prediction mean absolute error <= 0.10"
+}

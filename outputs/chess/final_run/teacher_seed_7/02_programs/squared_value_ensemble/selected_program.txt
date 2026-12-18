@@ -1,0 +1,703 @@
+squared_value_ensemble
+
+value = rate * sum(scalar tree leaves), interpreted as distance/32.
+rate = 0.1
+Features are computed after D4 canonicalization; no reference distances are features.
+Terminal checkmate gets value 0; stalemate/KK get 48. Nonterminal estimates are clipped to [.01,47.99] plies.
+Generate legal moves and two-ply replies; White minimizes worst-case distance, Black maximizes best-case distance.
+Actual position repetition adds +48 for White or -48 for Black. Fixed piece/destination order breaks ties.
+CERTIFIED MODE FIRST restricts candidates to exact tablebase-optimal moves. It requires runtime oracle access.
+UNSHIELDED MODE uses no tablebase. Both modes use this full two-ply/history wrapper, outside tree-node counts.
+
+Tree 1
+  return 7.0284083156948904
+Tree 2
+  IF black distance from edge <= 0.1666666716337204:
+    IF black to move <= 0.5:
+      IF king Chebyshev distance <= 0.50000001490116119:
+        return -0.42625447097344504
+      ELSE:
+        return -0.16352402164867935
+    ELSE:
+      IF black king rank <= 0.2142857238650322:
+        return -0.16211641694902348
+      ELSE:
+        return 0.047221618793996348
+  ELSE:
+    IF black to move <= 0.5:
+      IF black distance from edge <= 0.50000001490116119:
+        return -0.078754514487946126
+      ELSE:
+        return 0.065472155203227744
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.32299888252454506
+      ELSE:
+        return 0.094155649768354943
+Tree 3
+  IF black king rank <= 0.2142857238650322:
+    IF black to move <= 0.5:
+      IF black king file <= 0.2142857238650322:
+        return -0.50892669855497275
+      ELSE:
+        return -0.26552918496706951
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.11299234527342666
+      ELSE:
+        return -0.19312948887364131
+  ELSE:
+    IF black to move <= 0.5:
+      IF black distance from edge <= 0.1666666716337204:
+        return -0.15218054170693018
+      ELSE:
+        return 0.01062927591336584
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.27557512855674576
+      ELSE:
+        return 0.052188942816169037
+Tree 4
+  IF black distance from edge <= 0.1666666716337204:
+    IF king Chebyshev distance <= 0.64285716414451599:
+      IF black to move <= 0.5:
+        return -0.30530673463710106
+      ELSE:
+        return -0.1060901440088487
+    ELSE:
+      IF black to move <= 0.5:
+        return -0.095540841121204631
+      ELSE:
+        return 0.061851270571813187
+  ELSE:
+    IF black to move <= 0.5:
+      IF black king rank <= 0.3571428656578064:
+        return -0.12000563315406844
+      ELSE:
+        return 0.025069698571212818
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.28185807011051905
+      ELSE:
+        return 0.076626007508312721
+Tree 5
+  IF black king rank <= 0.2142857238650322:
+    IF white king file <= 0.2142857238650322:
+      IF black to move <= 0.5:
+        return -0.094807794907957807
+      ELSE:
+        return 0.11544623343407943
+    ELSE:
+      IF rook attacks black <= 0.5:
+        return -0.25299906599256694
+      ELSE:
+        return 0.027173444972856377
+  ELSE:
+    IF black to move <= 0.5:
+      IF black king file <= 0.2142857238650322:
+        return -0.15180053856304715
+      ELSE:
+        return -0.0014529225443133571
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.23006754225958567
+      ELSE:
+        return 0.037252738996938838
+Tree 6
+  IF black distance from edge <= 0.1666666716337204:
+    IF king Chebyshev distance <= 0.64285716414451599:
+      IF black to move <= 0.5:
+        return -0.25827261119760947
+      ELSE:
+        return -0.091354571488261732
+    ELSE:
+      IF rook attacks black <= 0.5:
+        return -0.034924122731070137
+      ELSE:
+        return 0.17989204333808767
+  ELSE:
+    IF black to move <= 0.5:
+      IF white king rank <= 0.2142857238650322:
+        return 0.027733065404787746
+      ELSE:
+        return -0.11859849906167109
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.24306450400102905
+      ELSE:
+        return 0.057907546376403919
+Tree 7
+  IF black distance from edge <= 0.1666666716337204:
+    IF king Chebyshev distance <= 0.50000001490116119:
+      IF black to move <= 0.5:
+        return -0.277771322732281
+      ELSE:
+        return -0.11466983871421187
+    ELSE:
+      IF rook attacks black <= 0.5:
+        return -0.053611922154184817
+      ELSE:
+        return 0.15027536837539868
+  ELSE:
+    IF black to move <= 0.5:
+      IF white king rank <= 0.071428574621677399:
+        return 0.057316964679759823
+      ELSE:
+        return -0.059126676030577648
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.23243370275324637
+      ELSE:
+        return 0.047492589719027416
+Tree 8
+  IF black king rank <= 0.2142857238650322:
+    IF rook-black file gap <= 0.2142857238650322:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.38695623917961719
+      ELSE:
+        return -0.14830452990260815
+    ELSE:
+      IF black king file <= 0.2142857238650322:
+        return -0.3275817772134782
+      ELSE:
+        return -0.14387786897250865
+  ELSE:
+    IF white distance from edge <= 0.50000001490116119:
+      IF black to move <= 0.5:
+        return 0.0033104196466554351
+      ELSE:
+        return 0.111960440874944
+    ELSE:
+      IF black king file <= 0.2142857238650322:
+        return -0.18319819661560208
+      ELSE:
+        return -0.034582202303591998
+Tree 9
+  IF black distance from edge <= 0.1666666716337204:
+    IF rook attacks black <= 0.5:
+      IF black king rank <= 0.3571428656578064:
+        return -0.1731715547545862
+      ELSE:
+        return -0.039893590691329285
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.21280403039656809
+      ELSE:
+        return -0.043556816628828571
+  ELSE:
+    IF white distance from edge <= 0.1666666716337204:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.18557767616438497
+      ELSE:
+        return 0.07381285017809304
+    ELSE:
+      IF rook attacks black <= 0.5:
+        return -0.017588955523017064
+      ELSE:
+        return 0.15179440586896867
+Tree 10
+  IF black distance from edge <= 0.50000001490116119:
+    IF rook attacks black <= 0.5:
+      IF black king rank <= 0.3571428656578064:
+        return -0.12844300854298613
+      ELSE:
+        return -0.013904875691679789
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.22549435227346643
+      ELSE:
+        return -0.029703530277129703
+  ELSE:
+    IF rook-black file gap <= 0.2142857238650322:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.39898877942190525
+      ELSE:
+        return 0.036567451559325739
+    ELSE:
+      IF white distance from edge <= 0.50000001490116119:
+        return 0.085163437846625181
+      ELSE:
+        return -0.023634408071144777
+Tree 11
+  IF rook-black file gap <= 0.2142857238650322:
+    IF rook-black rank gap <= 0.2142857238650322:
+      IF black to move <= 0.5:
+        return -0.04112415916698859
+      ELSE:
+        return 0.57855751951916901
+    ELSE:
+      IF black king legal mobility <= 0.3125:
+        return -0.1973078942933405
+      ELSE:
+        return -0.010027149962424599
+  ELSE:
+    IF black king rank <= 0.2142857238650322:
+      IF black king file <= 0.2142857238650322:
+        return -0.27188230109914974
+      ELSE:
+        return -0.11095281633279594
+    ELSE:
+      IF white king rank <= 0.2142857238650322:
+        return 0.023456928190612399
+      ELSE:
+        return -0.10150340495414251
+Tree 12
+  IF white distance from edge <= 0.1666666716337204:
+    IF black to move <= 0.5:
+      IF black king rank <= 0.2142857238650322:
+        return -0.11711337596361579
+      ELSE:
+        return 0.024621498513664072
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.18561947545642188
+      ELSE:
+        return 0.055642849096864046
+  ELSE:
+    IF black king file <= 0.2142857238650322:
+      IF black king rank <= 0.3571428656578064:
+        return -0.22963193336835208
+      ELSE:
+        return -0.087267693471063543
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.058400312185579374
+      ELSE:
+        return -0.043304843392257507
+Tree 13
+  IF black distance from edge <= 0.1666666716337204:
+    IF black to move <= 0.5:
+      IF king Chebyshev distance <= 0.78571429848670959:
+        return -0.14779850766339492
+      ELSE:
+        return -0.027434697450973156
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.089204311166417791
+      ELSE:
+        return -0.045280027531396518
+  ELSE:
+    IF white distance from edge <= 0.50000001490116119:
+      IF black to move <= 0.5:
+        return 0.017372586241407806
+      ELSE:
+        return 0.09921753884462238
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.023295911764631388
+      ELSE:
+        return -0.065940956794055275
+Tree 14
+  IF white king rank <= 0.071428574621677399:
+    IF black to move <= 0.5:
+      IF black king rank <= 0.3571428656578064:
+        return -0.068117415200153575
+      ELSE:
+        return 0.034096720947947308
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.16454498182197586
+      ELSE:
+        return 0.042304850072081401
+  ELSE:
+    IF black king rank <= 0.3571428656578064:
+      IF rook-black file gap <= 0.2142857238650322:
+        return -0.012898492108987624
+      ELSE:
+        return -0.15536307536888036
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.060940853850218468
+      ELSE:
+        return -0.032227967510527214
+Tree 15
+  IF black distance from edge <= 0.50000001490116119:
+    IF black to move <= 0.5:
+      IF king Chebyshev distance <= 0.50000001490116119:
+        return -0.13619146453835285
+      ELSE:
+        return -0.03927845243063792
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.10164000614022681
+      ELSE:
+        return -0.027894067554378323
+  ELSE:
+    IF king Manhattan distance <= 0.2500000074505806:
+      IF black king file <= 0.64285716414451599:
+        return 0.036379648189097821
+      ELSE:
+        return -0.050618862669170567
+    ELSE:
+      IF black king legal mobility <= 0.5625:
+        return 0.22078883510552472
+      ELSE:
+        return 0.078856723244497676
+Tree 16
+  IF black king file <= 0.2142857238650322:
+    IF black king rank <= 0.2142857238650322:
+      IF rook rank <= 0.2142857238650322:
+        return -0.0573797984745947
+      ELSE:
+        return -0.21101117502911226
+    ELSE:
+      IF white distance from edge <= 0.50000001490116119:
+        return -0.017202392047113622
+      ELSE:
+        return -0.12572969396004377
+  ELSE:
+    IF white king rank <= 0.2142857238650322:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.096787911919940253
+      ELSE:
+        return 0.019239440524651933
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.033179066770402318
+      ELSE:
+        return -0.074090719094339313
+Tree 17
+  IF black distance from edge <= 0.1666666716337204:
+    IF black king legal mobility <= 0.1875:
+      IF white king file <= 0.2142857238650322:
+        return -0.063670257930584354
+      ELSE:
+        return -0.22734173830398258
+    ELSE:
+      IF black to move <= 0.5:
+        return -0.076191221645627694
+      ELSE:
+        return 0.0067434169040133749
+  ELSE:
+    IF rook-black file gap <= 0.2142857238650322:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.29182229229891593
+      ELSE:
+        return -0.024751406072839283
+    ELSE:
+      IF white king rank <= 0.071428574621677399:
+        return 0.046092694387121262
+      ELSE:
+        return -0.022660842731707421
+Tree 18
+  IF black king rank <= 0.2142857238650322:
+    IF white king file <= 0.2142857238650322:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.11419774899734823
+      ELSE:
+        return 0.0064085241692997674
+    ELSE:
+      IF black king file <= 0.50000001490116119:
+        return -0.16460172288146777
+      ELSE:
+        return -0.069721431548954577
+  ELSE:
+    IF black king file <= 0.2142857238650322:
+      IF white king rank <= 0.2142857238650322:
+        return -0.014781638680144957
+      ELSE:
+        return -0.11067299351960881
+    ELSE:
+      IF black to move <= 0.5:
+        return 0.0032059418471655815
+      ELSE:
+        return 0.061938762672735896
+Tree 19
+  IF white distance from edge <= 0.1666666716337204:
+    IF black on corner <= 0.5:
+      IF black to move <= 0.5:
+        return 0.012263537124599285
+      ELSE:
+        return 0.071914315459012876
+    ELSE:
+      IF king Manhattan distance <= 0.3928571492433548:
+        return -0.15853150785294526
+      ELSE:
+        return -0.047153787739950416
+  ELSE:
+    IF black king rank <= 0.3571428656578064:
+      IF rook-black file gap <= 0.2142857238650322:
+        return -0.009169593141824561
+      ELSE:
+        return -0.11857677499426357
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.045718156562930823
+      ELSE:
+        return -0.025105339858738352
+Tree 20
+  IF white king file <= 0.2142857238650322:
+    IF rook-black rank gap <= 0.2142857238650322:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.29796493839250004
+      ELSE:
+        return 0.017318893873578194
+    ELSE:
+      IF black king file <= 0.2142857238650322:
+        return -0.03469155459645528
+      ELSE:
+        return 0.052587777378718024
+  ELSE:
+    IF black king rank <= 0.3571428656578064:
+      IF black to move <= 0.5:
+        return -0.12889010652443841
+      ELSE:
+        return -0.035146159165910566
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.058436267342273758
+      ELSE:
+        return -0.013740438199843838
+Tree 21
+  IF black distance from edge <= 0.50000001490116119:
+    IF rook attacks black <= 0.5:
+      IF black king legal mobility <= 0.4375:
+        return -0.071204824012473078
+      ELSE:
+        return -0.0078555145156592576
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.1458378591561075
+      ELSE:
+        return -0.065730478965581124
+  ELSE:
+    IF king Manhattan distance <= 0.2500000074505806:
+      IF rook protected by king <= 0.5:
+        return 0.024668135451082349
+      ELSE:
+        return -0.061831979550935806
+    ELSE:
+      IF black king legal mobility <= 0.5625:
+        return 0.14915049464863953
+      ELSE:
+        return 0.058047965247007872
+Tree 22
+  IF white king rank <= 0.071428574621677399:
+    IF black on corner <= 0.5:
+      IF black to move <= 0.5:
+        return 0.010703367631076969
+      ELSE:
+        return 0.060681047460118487
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.017460781065118596
+      ELSE:
+        return -0.096133418318892411
+  ELSE:
+    IF black king file <= 0.2142857238650322:
+      IF rook file <= 0.071428574621677399:
+        return 0.068398759864566908
+      ELSE:
+        return -0.089733365024426609
+    ELSE:
+      IF white king file <= 0.3571428656578064:
+        return 0.024513696018495498
+      ELSE:
+        return -0.03498320559894727
+Tree 23
+  IF rook-black file gap <= 0.2142857238650322:
+    IF rook-black rank gap <= 0.2142857238650322:
+      IF black to move <= 0.5:
+        return -0.075090744979668236
+      ELSE:
+        return 0.4303912117014605
+    ELSE:
+      IF black king legal mobility <= 0.3125:
+        return -0.15673780161992279
+      ELSE:
+        return -0.028016550204107465
+  ELSE:
+    IF black king legal mobility <= 0.5625:
+      IF black king legal mobility <= 0.3125:
+        return -0.16754345021080419
+      ELSE:
+        return -0.060425218176957167
+    ELSE:
+      IF black distance from edge <= 0.50000001490116119:
+        return -0.010824236258639767
+      ELSE:
+        return 0.038928295988638388
+Tree 24
+  IF white king file <= 0.2142857238650322:
+    IF rook-black rank gap <= 0.2142857238650322:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.23201276572209439
+      ELSE:
+        return 0.016957942612741139
+    ELSE:
+      IF black king file <= 0.2142857238650322:
+        return -0.026556878769531497
+      ELSE:
+        return 0.044780567663316805
+  ELSE:
+    IF black king rank <= 0.3571428656578064:
+      IF rook-black file gap <= 0.3571428656578064:
+        return -0.020213010841384729
+      ELSE:
+        return -0.099457900770262217
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.046372990671001271
+      ELSE:
+        return -0.010562234472180068
+Tree 25
+  IF white distance from edge <= 0.50000001490116119:
+    IF black on corner <= 0.5:
+      IF black to move <= 0.5:
+        return -0.0044220205601796514
+      ELSE:
+        return 0.040038441783051722
+    ELSE:
+      IF king Chebyshev distance <= 0.64285716414451599:
+        return -0.14403638868747606
+      ELSE:
+        return -0.044072788941453674
+  ELSE:
+    IF black to move <= 0.5:
+      IF black king legal mobility <= 0.4375:
+        return -0.12697803481473563
+      ELSE:
+        return -0.052065508939493771
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.057328934080660879
+      ELSE:
+        return -0.051776174494263354
+Tree 26
+  IF rook-black file gap <= 0.2142857238650322:
+    IF rook-black rank gap <= 0.2142857238650322:
+      IF black to move <= 0.5:
+        return -0.073594886506078344
+      ELSE:
+        return 0.37533171268876653
+    ELSE:
+      IF black king legal mobility <= 0.3125:
+        return -0.13713354856258478
+      ELSE:
+        return -0.025566045369977846
+  ELSE:
+    IF black king legal mobility <= 0.5625:
+      IF white king file <= 0.2142857238650322:
+        return 0.0093828436559663889
+      ELSE:
+        return -0.092407325488156292
+    ELSE:
+      IF black king legal mobility <= 0.8125:
+        return -0.013598750564609484
+      ELSE:
+        return 0.031346170619081001
+Tree 27
+  IF white distance from edge <= 0.1666666716337204:
+    IF black king rank <= 0.3571428656578064:
+      IF rook-black file gap <= 0.3571428656578064:
+        return 0.03260271483213395
+      ELSE:
+        return -0.038689588396943482
+    ELSE:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.074833722566196359
+      ELSE:
+        return 0.022408759146177928
+  ELSE:
+    IF black king legal mobility <= 0.1875:
+      IF king Manhattan distance <= 0.1785714328289032:
+        return -0.3112541094958256
+      ELSE:
+        return -0.13646323606181673
+    ELSE:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.0237405241122687
+      ELSE:
+        return -0.032761308458804386
+Tree 28
+  IF black king file <= 0.2142857238650322:
+    IF rook file <= 0.071428574621677399:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.34019672557833874
+      ELSE:
+        return -0.050957113813046129
+    ELSE:
+      IF kings same rank <= 0.5:
+        return -0.036621395146405597
+      ELSE:
+        return -0.13718323527725435
+  ELSE:
+    IF white king file <= 0.3571428656578064:
+      IF white-rook Chebyshev distance <= 0.50000001490116119:
+        return 0.010683246306620018
+      ELSE:
+        return 0.044087121070896101
+    ELSE:
+      IF black king rank <= 0.3571428656578064:
+        return -0.065038175848813259
+      ELSE:
+        return 0.0065383553030701844
+Tree 29
+  IF white king file <= 0.2142857238650322:
+    IF black king file <= 0.3571428656578064:
+      IF white-rook Chebyshev distance <= 0.50000001490116119:
+        return -0.046491911894562157
+      ELSE:
+        return 0.029420982654826087
+    ELSE:
+      IF black king file <= 0.78571429848670959:
+        return 0.060387408457235156
+      ELSE:
+        return 0.025493640214536827
+  ELSE:
+    IF black king rank <= 0.3571428656578064:
+      IF black to move <= 0.5:
+        return -0.084248754265208059
+      ELSE:
+        return -0.019475472553740623
+    ELSE:
+      IF white king rank <= 0.3571428656578064:
+        return 0.011026947474477354
+      ELSE:
+        return -0.076225996845595875
+Tree 30
+  IF black king legal mobility <= 0.1875:
+    IF rook-black rank gap <= 0.2142857238650322:
+      IF rook-black file gap <= 0.2142857238650322:
+        return 0.11726255216008291
+      ELSE:
+        return -0.10809330966441562
+    ELSE:
+      IF black king legal mobility <= 0.0625:
+        return -0.48042335502378453
+      ELSE:
+        return -0.1394047257759311
+  ELSE:
+    IF rook-black file gap <= 0.2142857238650322:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.20922462304522635
+      ELSE:
+        return -0.037391292915938908
+    ELSE:
+      IF black king legal mobility <= 0.5625:
+        return -0.052783821783498962
+      ELSE:
+        return 0.0035552976906300343
+Tree 31
+  IF white-rook Chebyshev distance <= 0.50000001490116119:
+    IF black distance from edge <= 0.50000001490116119:
+      IF king Manhattan distance <= 0.1785714328289032:
+        return -0.12357589017356896
+      ELSE:
+        return -0.027039610858427831
+    ELSE:
+      IF black distance from edge <= 0.8333333432674408:
+        return 0.0050206306250524697
+      ELSE:
+        return 0.057413395228515941
+  ELSE:
+    IF rook-black file gap <= 0.2142857238650322:
+      IF rook-black rank gap <= 0.2142857238650322:
+        return 0.21556134312063663
+      ELSE:
+        return -0.016514820732011118
+    ELSE:
+      IF black king legal mobility <= 0.3125:
+        return -0.10996612213680231
+      ELSE:
+        return 0.0087873355466984073

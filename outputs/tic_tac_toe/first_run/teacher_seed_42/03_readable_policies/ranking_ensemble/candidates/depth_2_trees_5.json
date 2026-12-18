@@ -1,0 +1,130 @@
+{
+  "language_version": 1,
+  "name": "Tree ensemble: ranking objective",
+  "method": "ranking_ensemble",
+  "kind": "move_scoring_program",
+  "features": "move_after_effects",
+  "learning_rate": 0.5,
+  "trees": [
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": -0.14101846670397977
+        },
+        "right": {
+          "score": 0.15789800995024922
+        }
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": 0.2618374558303896
+        },
+        "right": {
+          "score": 0.45056360708534754
+        }
+      }
+    },
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": -0.12782314874397
+        },
+        "right": {
+          "score": 0.14343016763837854
+        }
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": 0.23690682599140483
+        },
+        "right": {
+          "score": 0.4081969333127142
+        }
+      }
+    },
+    {
+      "feature": 7,
+      "threshold": 0.5,
+      "left": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": 0.028433104537353003
+        },
+        "right": {
+          "score": 0.3084200468774259
+        }
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": -0.17295176777793572
+        },
+        "right": {
+          "score": -0.015023063798244704
+        }
+      }
+    },
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": -0.10490560614131333
+        },
+        "right": {
+          "score": 0.1071592739527888
+        }
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": 0.21885196077875563
+        },
+        "right": {
+          "score": 0.32895576055767584
+        }
+      }
+    },
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": -0.09523155104249552
+        },
+        "right": {
+          "score": 0.09802724658815834
+        }
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.5,
+        "left": {
+          "score": 0.19804891715404338
+        },
+        "right": {
+          "score": 0.29752818351254123
+        }
+      }
+    }
+  ]
+}

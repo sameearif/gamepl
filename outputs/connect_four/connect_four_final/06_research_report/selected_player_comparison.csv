@@ -1,0 +1,16 @@
+Teacher seed,Player,Nodes,Validation agreement,Test agreement,Random wins,Random losses,Tactical losses,Bounded-search losses,Randomized tactical losses,Randomized search losses,Missed wins on sampled boards,Avoidable immediate losses on sampled boards
+42,Neural teacher,Reference,Reference,Reference,200,0,100,200,75,200,0,3
+42,Board-cell tree (control),2473,46.30%,43.64%,143,57,200,200,197,200,531,1238
+42,Shared tactical move tree,109,66.29%,67.12%,195,5,100,100,141,149,14,8
+42,Squared-error move ensemble,60,68.19%,69.84%,199,1,200,100,68,156,98,23
+42,Ranking move ensemble (comparison),300,71.46%,71.85%,194,6,200,100,145,149,0,89
+7,Neural teacher,Reference,Reference,Reference,199,1,100,200,63,200,0,0
+7,Board-cell tree (control),2167,46.62%,45.82%,161,39,200,200,194,200,542,1349
+7,Shared tactical move tree,107,69.12%,68.80%,200,0,200,100,82,149,43,30
+7,Squared-error move ensemble,300,71.90%,72.28%,200,0,100,200,72,200,43,27
+7,Ranking move ensemble (comparison),300,74.24%,74.18%,198,2,100,100,73,146,28,77
+123,Neural teacher,Reference,Reference,Reference,200,0,100,100,36,126,0,0
+123,Board-cell tree (control),2225,47.33%,49.02%,188,12,100,200,151,200,488,1326
+123,Shared tactical move tree,115,69.99%,69.40%,200,0,200,100,75,156,57,8
+123,Squared-error move ensemble,75,75.54%,75.71%,199,1,100,100,51,166,6,59
+123,Ranking move ensemble (comparison),300,76.63%,77.23%,200,0,200,100,49,166,3,54

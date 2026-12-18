@@ -1,0 +1,22 @@
+{
+  "kinematic_tree": {
+    "candidate": "depth_4",
+    "nodes": 31,
+    "validation_teacher_agreement": 0.6154782608695653
+  },
+  "trajectory_tree": {
+    "candidate": "depth_4",
+    "nodes": 31,
+    "validation_teacher_agreement": 0.9803478260869565
+  },
+  "squared_ensemble": {
+    "candidate": "depth_3_trees_15",
+    "nodes": 219,
+    "validation_teacher_agreement": 0.9834782608695652
+  },
+  "ranking_ensemble": {
+    "candidate": "depth_2_trees_15",
+    "nodes": 105,
+    "validation_teacher_agreement": 0.9681739130434782
+  }
+}

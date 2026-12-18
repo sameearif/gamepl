@@ -1,0 +1,188 @@
+{
+  "scope": "Post-hoc exhaustive Tic-tac-toe compiler audit; no new model selection",
+  "policies": [
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_123/03_readable_policies/board_cells/selected_program.json",
+      "source_sha256": "c264332aba93ae1f51e81e311de16efe1ad6fd45a5ef021e2d483abcece426c8",
+      "boards": 4520,
+      "tree_evaluations": 4520,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 2099,
+      "simplified_nodes": 2099
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_123/03_readable_policies/board_tactics/selected_program.json",
+      "source_sha256": "b8f4926543fbaa7db14a0b8b5b0cc8ee8d405c84f65e2bc016f21449b7565b9b",
+      "boards": 4520,
+      "tree_evaluations": 4520,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 1063,
+      "simplified_nodes": 1063
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_123/03_readable_policies/move_after_effects/selected_program.json",
+      "source_sha256": "2bdc4709e7ae817fa56b5a38352f9e4b3cbc31a1f5c194e8c22135376998902c",
+      "boards": 4520,
+      "tree_evaluations": 16167,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 47,
+      "simplified_nodes": 47
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_123/03_readable_policies/move_tactics/selected_program.json",
+      "source_sha256": "16db248ff1a430b5cb45e9a2db656e7f96108acd013b50d75d91af066737f42e",
+      "boards": 4520,
+      "tree_evaluations": 16167,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 43,
+      "simplified_nodes": 43
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_123/03_readable_policies/ranking_ensemble/selected_program.json",
+      "source_sha256": "4ad6725f7cb630b9b0e3e95fbbe0e00f29b25d18b62b1f30cfdd632b242d273d",
+      "boards": 4520,
+      "tree_evaluations": 323340,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 300,
+      "simplified_nodes": 300
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_123/03_readable_policies/squared_error_ensemble/selected_program.json",
+      "source_sha256": "0b3ff844de7c58080330694e4622a0a6a153af7c6839aa26a56f7080e2bf7a70",
+      "boards": 4520,
+      "tree_evaluations": 323340,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 140,
+      "simplified_nodes": 140
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_42/03_readable_policies/board_cells/selected_program.json",
+      "source_sha256": "d22ee335feb5ac3916277a87fcf7f17f8bdb241b768d3896c1613532193b1112",
+      "boards": 4520,
+      "tree_evaluations": 4520,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 2829,
+      "simplified_nodes": 2829
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_42/03_readable_policies/board_tactics/selected_program.json",
+      "source_sha256": "31b229815329556ff16c4290f1231b322e2306529454c061eddf1636b94cc71d",
+      "boards": 4520,
+      "tree_evaluations": 4520,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 1025,
+      "simplified_nodes": 1025
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_42/03_readable_policies/move_after_effects/selected_program.json",
+      "source_sha256": "53617cbf33f932e0ebe92f5d6fe1bd9f3a56bd362de2660a45337787ba3c8b21",
+      "boards": 4520,
+      "tree_evaluations": 16167,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 47,
+      "simplified_nodes": 47
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_42/03_readable_policies/move_tactics/selected_program.json",
+      "source_sha256": "23e8356bc3cd79be864337c0b666bdfe3889aa52467b36c51b3602c6bb29771d",
+      "boards": 4520,
+      "tree_evaluations": 16167,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 43,
+      "simplified_nodes": 43
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_42/03_readable_policies/ranking_ensemble/selected_program.json",
+      "source_sha256": "5785b2b86b0a533de79a028872c5938c8491ac3f1815835ca10ef8d0ec060b07",
+      "boards": 4520,
+      "tree_evaluations": 323340,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 300,
+      "simplified_nodes": 300
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_42/03_readable_policies/squared_error_ensemble/selected_program.json",
+      "source_sha256": "46bfc4f9fc1c191da0c1a61e7a305731da75747fde33438fdff22f1661079876",
+      "boards": 4520,
+      "tree_evaluations": 161670,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 70,
+      "simplified_nodes": 70
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_7/03_readable_policies/board_cells/selected_program.json",
+      "source_sha256": "8cf8ce68ed974905d26908f83bb87d2f2dae19f841e1fcd5bfd410803a25b619",
+      "boards": 4520,
+      "tree_evaluations": 4520,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 1169,
+      "simplified_nodes": 1169
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_7/03_readable_policies/board_tactics/selected_program.json",
+      "source_sha256": "eef84437d8fe3f896e3cc8e350589fbafce274bcbd2e086ef8a4e82a8b1dd0d7",
+      "boards": 4520,
+      "tree_evaluations": 4520,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 1113,
+      "simplified_nodes": 1113
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_7/03_readable_policies/move_after_effects/selected_program.json",
+      "source_sha256": "5a32966decf00cea250fa9e16c42c1527066185382f18a8f5fe4349fb56f772c",
+      "boards": 4520,
+      "tree_evaluations": 16167,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 29,
+      "simplified_nodes": 29
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_7/03_readable_policies/move_tactics/selected_program.json",
+      "source_sha256": "9125b7a9bd715d680cc414953eef392f16238f694fbef9aee3e05db5b917df58",
+      "boards": 4520,
+      "tree_evaluations": 16167,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 43,
+      "simplified_nodes": 43
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_7/03_readable_policies/ranking_ensemble/selected_program.json",
+      "source_sha256": "ac4ab3a3b24af1dce49564a504b1f097dad8bd19a7e7b2e6f1bd992903ba5dab",
+      "boards": 4520,
+      "tree_evaluations": 161670,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 150,
+      "simplified_nodes": 150
+    },
+    {
+      "source": "outputs/tic_tac_toe/first_run/teacher_seed_7/03_readable_policies/squared_error_ensemble/selected_program.json",
+      "source_sha256": "1f77b276139827ace9af445edda36bf2e115f4f9e0503e81fd9ed08ce0384ec7",
+      "boards": 4520,
+      "tree_evaluations": 80835,
+      "value_mismatches": 0,
+      "action_mismatches": 0,
+      "original_nodes": 35,
+      "simplified_nodes": 35
+    }
+  ],
+  "total_tree_evaluations": 1498317,
+  "total_board_policy_pairs": 81360,
+  "mismatches": 0
+}

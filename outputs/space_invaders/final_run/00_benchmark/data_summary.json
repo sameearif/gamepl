@@ -1,0 +1,20 @@
+{
+  "decisions": 41413,
+  "counts": {
+    "train": {
+      "natural": 15826,
+      "threat_probe": 7861
+    },
+    "validation": {
+      "natural": 3789,
+      "threat_probe": 1961
+    },
+    "test": {
+      "natural": 7989,
+      "threat_probe": 3987
+    }
+  },
+  "split_rule": "episode-disjoint seed banks; threat probes inherit their parent episode split",
+  "threat_probes": "synthetic legal-coordinate bullet additions; not claimed to be observed rollouts",
+  "reference": "holds fire while aiming/dodging; no learned strategic fire timing"
+}

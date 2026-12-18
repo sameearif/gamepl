@@ -1,0 +1,65 @@
+{
+  "status": "ready_for_next_game_certified_KRK_pilot",
+  "plan": {
+    "version": 1,
+    "teacher_seeds": [
+      42,
+      7,
+      123
+    ],
+    "split_seed": 830117,
+    "validation_case_seed": 830119,
+    "test_case_seed": 830123,
+    "rollout_seed": 830129,
+    "cases_per_distance_band": 8,
+    "ply_budget": 100,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "batch_size": 512,
+    "device": "cpu",
+    "distillation_states": 20000,
+    "distillation_seed": 830137,
+    "tree_depths": [
+      4,
+      8,
+      12
+    ],
+    "ensemble_depths": [
+      2,
+      3
+    ],
+    "ensemble_counts": [
+      10,
+      30
+    ],
+    "ensemble_rate": 0.1,
+    "rule_audit_positions": 10000,
+    "rule_audit_seed": 234199,
+    "method": "exact_supervised_KRK_values_with_separate_unshielded_and_tablebase_certified_modes",
+    "source_sha256": "68e9549ae95946ad759df86983ac1a8f45ba59a55284464ab5067bc765dfcc87",
+    "software": {
+      "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+      "torch": "2.15.0",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.9.1",
+      "matplotlib": "3.11.2",
+      "pygame": "2.6.1",
+      "pytest": "9.2.0",
+      "chess": "1.11.2"
+    }
+  },
+  "limits": "KRK only; certified wins rely on runtime exact tablebase; unshielded results are separate.",
+  "stages": {
+    "00_data": "ae0bd0d1e618236784b4cbe8379dfd1c5cd0d42c976451a2294f5fb7cc2c4153",
+    "05_report": "74d1833971ece4c184212ec46b0300e762f26aecc03aff04ca5b3f9887aa5f1e",
+    "teacher_seed_123/01_teacher": "5cb94d236056081c1eb26a1784ee7a0ace7c18f4f63ed93e91c4de8ed63c82ea",
+    "teacher_seed_123/02_programs": "15c7023bea50d827789962355319de33c0e0d48f0fbe6d853a317db0a0e4d75e",
+    "04_test": "eecbdfe7eff030ef2683267f96d797161ffa81a14cd3febf29f1b20f838fff67",
+    "03_validation": "9b1dc59f072a81b0616ca75b566aa405c70fb7dd229058c706d30a18f2503432",
+    "teacher_seed_7/01_teacher": "4b93360c98bded4d936f7356271988741951db49f86fa78deb80d2553538d1d9",
+    "teacher_seed_7/02_programs": "3d815f25f7069cdd1507379bed0bb7d8ec55527930af9650393d40d334275e0b",
+    "teacher_seed_42/01_teacher": "23beefee026f33022f6124cc581cf6beb2f798828fc1a3b8eacae4d427861b15",
+    "teacher_seed_42/02_programs": "5c7f79c594a3927200564e76594c3972035772127f865b33f0aeea346b87b086",
+    "00_reference": "23eb9b2a9a8f834c75f23c8829dcc191930ee0f00ac3b4cf61684224c0dd9f43"
+  }
+}

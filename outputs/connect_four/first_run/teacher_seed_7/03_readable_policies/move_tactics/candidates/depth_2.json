@@ -1,0 +1,34 @@
+{
+  "language_version": 1,
+  "game": "connect_four",
+  "name": "Shared tactical move tree",
+  "method": "move_tactics",
+  "kind": "move_scores",
+  "rate": 1.0,
+  "trees": [
+    {
+      "feature": 5,
+      "threshold": 2.5,
+      "left": {
+        "feature": 5,
+        "threshold": 0.5,
+        "left": {
+          "score": 0.42715222169501527
+        },
+        "right": {
+          "score": 0.2207512867512667
+        }
+      },
+      "right": {
+        "feature": 6,
+        "threshold": 2.5,
+        "left": {
+          "score": 0.17532915035741362
+        },
+        "right": {
+          "score": 0.04753218801050393
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "status": "ready_for_next_game_bounded_planning_condition",
+  "settings": {
+    "schema_version": 2,
+    "level_seed": 873201,
+    "split_seed": 552811,
+    "sample_seed": 237119,
+    "case_seed": 679011,
+    "split_counts": [
+      300,
+      40,
+      40
+    ],
+    "states_per_class": 128,
+    "cases_per_level": 10,
+    "deadlock_target": 64,
+    "teacher_seeds": [
+      42,
+      7,
+      123
+    ],
+    "epochs": 80,
+    "learning_rate": 0.001,
+    "batch_size": 512,
+    "tree_depths": [
+      4,
+      8,
+      12
+    ],
+    "ensemble_depths": [
+      2,
+      3
+    ],
+    "ensemble_counts": [
+      10,
+      30
+    ],
+    "ensemble_rate": 0.1,
+    "distillation_states": 20000,
+    "distillation_seed": 480971,
+    "search_budget": 2000,
+    "greedy_horizon": 128,
+    "minimum_solve_rate": 0.95,
+    "method": "full_board_value_supervision_and_explicit_graph_search",
+    "device": "cpu",
+    "source_sha256": "c712967c15ced3361ce6cbf8055f7337e9c6e71dfaa8e50094ce5416ea006c7f",
+    "software": {
+      "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+      "torch": "2.15.0",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.9.1",
+      "matplotlib": "3.11.2",
+      "pygame": "2.6.1",
+      "pytest": "9.2.0"
+    },
+    "baseline_manifest_sha256": "84fb1a4a255ea710a2590aa73be960040dcf46a59f162c7e0197995794126a39"
+  },
+  "warning": "Readiness relies on explicit graph search; greedy policies and large-board performance are separate.",
+  "stage_hashes": {
+    "00_benchmark": "6b4d752f53e2e7ae7c190354222ef15f8d66d9f67e26081a146829c9adb760ee",
+    "05_report": "741d6f7f85f5a48530ebe7fadd9fe86dfb42096fb66ebc3d9fe77d7f44880475",
+    "teacher_seed_123/01_teacher": "97be85c956fb1c1171ee68ede1473f4a9c0e932441ba066d11bb53e1ce36f398",
+    "teacher_seed_123/02_programs": "963c16b82d3b641534babe0633e9693004241573faab09586f2bb45acf612a4a",
+    "04_test": "e89498d8924411b12bfaad1788aa5cf0905719c7b6e57156a506e3796868f350",
+    "03_validation": "cfa9ef4bd05288cc352bb0089b59d68f217e0b21c2a731c85489a3cd867d6320",
+    "teacher_seed_7/01_teacher": "8c391f502ef7f4e9d6feeef7cf16ac47dc10bf0a96ba3ccc643e3a2da18e9c0f",
+    "teacher_seed_7/02_programs": "7db9c90f55848830b8d821adb8386cf18d73a855856078cc130ac87d7bf2c87b",
+    "teacher_seed_42/01_teacher": "5df20b837871fa2b8ec659374e175116f7a2dd5bc38a8fbfb11c6c3101efd1e1",
+    "teacher_seed_42/02_programs": "33fbf3531ef413e0ca351a65dc44b3951a74ea9ce9fc2b7a3f22d15521271260"
+  }
+}

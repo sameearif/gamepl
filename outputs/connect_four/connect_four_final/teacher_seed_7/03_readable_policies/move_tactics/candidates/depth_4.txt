@@ -1,0 +1,53 @@
+Shared tactical move tree
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 1.0 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Occupies an opponent winning column <= 0.5:
+        IF Wins immediately <= 0.5:
+            IF Our open three-disc lines after move <= 0.5:
+                IF Distance from center column <= 1.5:
+                    score = 0.130760
+                ELSE:
+                    score = 0.022923
+            ELSE:
+                IF Opponent winning columns after move <= 0.5:
+                    score = 0.273532
+                ELSE:
+                    score = 0.016875
+        ELSE:
+            IF Distance from center column <= 1.5:
+                IF Our open three-disc lines after move <= 6.5:
+                    score = 0.963000
+                ELSE:
+                    score = 0.000000
+            ELSE:
+                IF Our open three-disc lines after move <= 1.5:
+                    score = 0.853879
+                ELSE:
+                    score = 0.640205
+    ELSE:
+        IF Opponent winning columns after move <= 0.5:
+            IF Our winning columns after move <= 0.5:
+                IF Our open three-disc lines after move <= 4.5:
+                    score = 0.997131
+                ELSE:
+                    score = 0.849785
+            ELSE:
+                IF Creates at least two immediate threats <= 0.5:
+                    score = 0.674388
+                ELSE:
+                    score = 0.324294
+        ELSE:
+            IF Opponent winning columns after move <= 1.5:
+                IF Our winning columns after move <= 0.5:
+                    score = 0.239015
+                ELSE:
+                    score = 0.411949
+            ELSE:
+                IF Opponent open three-disc lines after move <= 6.5:
+                    score = 0.065393
+                ELSE:
+                    score = 0.461538

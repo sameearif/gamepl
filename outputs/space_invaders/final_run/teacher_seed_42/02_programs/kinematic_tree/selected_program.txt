@@ -1,0 +1,55 @@
+kinematic_tree
+
+Joint actions: left, left+fire, stay, stay+fire, right, right+fire.
+Sum all vector leaf scores, multiply by rate, choose largest; lowest action index breaks ties.
+rate = 1.0. No reference-action override or search fallback is applied.
+Trajectory/clearance features are hand-designed; their computation is excluded from node counts.
+The supervised reference holds fire; these programs do not learn strategic fire timing.
+
+Tree 1
+  IF fleet direction <= 0:
+    IF fleet origin x <= 0.16496399790048599:
+      IF alive fraction <= 0.54444447159767151:
+        IF nearest alien x <= 0.68988442420959473:
+          return [0.0, 0.23251028806584362, 0.0, 0.5922496570644719, 0.0, 0.1752400548696845]
+        ELSE:
+          return [0.0, 0.06796116504854369, 0.0, 0.32038834951456313, 0.0, 0.6116504854368932]
+      ELSE:
+        IF fleet speed <= 0.38094402849674225:
+          return [0.0, 0.13160854893138357, 0.0, 0.7525309336332958, 0.0, 0.11586051743532058]
+        ELSE:
+          return [0.0, 0.09133858267716535, 0.0, 0.6622047244094488, 0.0, 0.24645669291338582]
+    ELSE:
+      IF alive fraction <= 0.7638888955116272:
+        IF nearest alien x <= 0.54146468639373779:
+          return [0.0, 0.3918840579710145, 0.0, 0.543768115942029, 0.0, 0.06434782608695652]
+        ELSE:
+          return [0.0, 0.2566983578219533, 0.0, 0.581676750216076, 0.0, 0.1616248919619706]
+      ELSE:
+        IF player x <= 0.74868670105934143:
+          return [0.0, 0.23337856173677068, 0.0, 0.7241067390321122, 0.0, 0.04251469923111714]
+        ELSE:
+          return [0.0, 0.7, 0.0, 0.3, 0.0, 0.0]
+  ELSE:
+    IF nearest alien x <= 0.83297798037528992:
+      IF fleet speed <= 0.36480365693569183:
+        IF alive fraction <= 0.40833333134651184:
+          return [0.0, 0.12123115577889447, 0.0, 0.6162060301507538, 0.0, 0.26256281407035176]
+        ELSE:
+          return [0.0, 0.09956538917423943, 0.0, 0.7096009482418016, 0.0, 0.1908336625839589]
+      ELSE:
+        IF alive fraction <= 0.68333333730697632:
+          return [0.0, 0.1519913885898816, 0.0, 0.5519913885898816, 0.0, 0.2960172228202368]
+        ELSE:
+          return [0.0, 0.10375454178441663, 0.0, 0.6491723859507469, 0.0, 0.2470730722648365]
+    ELSE:
+      IF player x <= 0.73731160163879395:
+        IF fleet origin x <= 0.40375010669231415:
+          return [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+        ELSE:
+          return [0.0, 0.0, 0.0, 0.09523809523809523, 0.0, 0.9047619047619048]
+      ELSE:
+        IF alive fraction <= 0.59166666865348816:
+          return [0.0, 0.37358490566037733, 0.0, 0.5886792452830188, 0.0, 0.03773584905660377]
+        ELSE:
+          return [0.0, 0.19142857142857142, 0.0, 0.6885714285714286, 0.0, 0.12]

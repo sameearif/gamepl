@@ -1,0 +1,227 @@
+squared_ensemble
+
+Only legal U,R,D,L actions are candidates; that order breaks ties.
+Board trees return four action preferences; score trees are summed for each candidate.
+Score multiplier: 0.5. Feature calculations are excluded from node counts.
+Features use normalized fractions; exact definitions are in features.py and docs/sokoban_features.md.
+
+Tree 1
+  IF nearest push position after <= 0.041666666977107525:
+    IF matching distance change <= 0.013888888992369175:
+      return 0.5245759756114019
+    ELSE:
+      return 0.07647163435888374
+  ELSE:
+    IF nearest push position before <= 0.069444445893168449:
+      return 0.10826903723583359
+    ELSE:
+      return 0.5135239567233344
+Tree 2
+  IF matching distance change <= -0.013888888992369175:
+    IF dead square count change <= 0.25:
+      return 0.6952403460885183
+    ELSE:
+      return -0.1937197861909015
+  ELSE:
+    IF legal moves after <= 0.625:
+      return 0.02392430570960209
+    ELSE:
+      return 0.2462181102152829
+Tree 3
+  IF nearest player to box after <= 0.041666666977107525:
+    IF matching distance change <= 0.013888888992369175:
+      return 0.25088984428660643
+    ELSE:
+      return -0.08466701077131085
+  ELSE:
+    IF nearest push position before <= 0.041666666977107525:
+      return -0.07781427925361549
+    ELSE:
+      return 0.1480387671991841
+Tree 4
+  IF player on goal after <= 0.5:
+    IF nearest push position after <= 0.013888888992369175:
+      return 0.16453166982502504
+    ELSE:
+      return 0.03674528236442838
+  ELSE:
+    IF reachable push positions after <= 0.4375:
+      return -3.133249613024827e-05
+    ELSE:
+      return -0.17546643302094223
+Tree 5
+  IF legal moves after <= 0.875:
+    IF reachable floor fraction after <= 0.87083333730697632:
+      return 0.038010067083825906
+    ELSE:
+      return -0.04937380719944256
+  ELSE:
+    IF nearest player to box after <= 0.041666666977107525:
+      return 0.07447319574688821
+    ELSE:
+      return 0.2775165874320242
+Tree 6
+  IF action down <= 0.5:
+    IF nearest push position after <= 0.069444445893168449:
+      return 0.050012218483882716
+    ELSE:
+      return -0.13058761019712287
+  ELSE:
+    IF matching distance change <= -0.013888888992369175:
+      return 0.1377679100150387
+    ELSE:
+      return -0.0742458671512341
+Tree 7
+  IF nearest push position before <= 0.041666666977107525:
+    IF nearest player to box after <= 0.041666666977107525:
+      return 0.02218791520512647
+    ELSE:
+      return -0.06816974450186472
+  ELSE:
+    IF nearest push position after <= 0.069444445893168449:
+      return 0.09970901038115307
+    ELSE:
+      return -0.0898637428200944
+Tree 8
+  IF player on goal after <= 0.5:
+    IF matching distance change <= 0.013888888992369175:
+      return 0.024274532254353918
+    ELSE:
+      return -0.12802117870865934
+  ELSE:
+    IF nearest push position after <= 0.041666666977107525:
+      return -0.12194742478904161
+    ELSE:
+      return 0.03653018197843853
+Tree 9
+  IF action up <= 0.5:
+    IF reachable floor fraction after <= 0.86190477013587952:
+      return 0.029443266093544324
+    ELSE:
+      return -0.038806236292625654
+  ELSE:
+    IF nearest player to box after <= 0.069444445893168449:
+      return 0.07504166677170442
+    ELSE:
+      return -0.049045119966593644
+Tree 10
+  IF nearest push position before <= 0.097222223877906799:
+    IF new boxes on goals <= 0.25:
+      return -0.005755624784046722
+    ELSE:
+      return 0.1546719916666751
+  ELSE:
+    IF nearest player to box after <= 0.069444445893168449:
+      return 0.4451172955668477
+    ELSE:
+      return -0.06766805191797101
+Tree 11
+  IF legal moves after <= 0.875:
+    IF nearest player to box after <= 0.041666666977107525:
+      return 0.020547840971027586
+    ELSE:
+      return -0.028165217099362767
+  ELSE:
+    IF boxes on goals before <= 0.25:
+      return -0.024289452452805907
+    ELSE:
+      return 0.13674968887056152
+Tree 12
+  IF action down <= 0.5:
+    IF nearest push position before <= 0.041666666977107525:
+      return -0.004540256111388894
+    ELSE:
+      return 0.04911739992193688
+  ELSE:
+    IF reachable floor fraction after <= 0.85164836049079895:
+      return 0.04552288799887339
+    ELSE:
+      return -0.040474431524439754
+Tree 13
+  IF nearest push position after <= 0.069444445893168449:
+    IF nearest push position before <= 0.041666666977107525:
+      return -0.004991447448597988
+    ELSE:
+      return 0.038393099798404794
+  ELSE:
+    IF nearest push position before <= 0.097222223877906799:
+      return -0.10891764008835612
+    ELSE:
+      return 0.09073650839695974
+Tree 14
+  IF player on goal after <= 0.5:
+    IF nearest player to box after <= 0.041666666977107525:
+      return 0.029548220636167473
+    ELSE:
+      return -0.013157352802443179
+  ELSE:
+    IF nearest push position before <= 0.013888888992369175:
+      return 0.022565734027925194
+    ELSE:
+      return -0.0866891134618228
+Tree 15
+  IF legal moves after <= 0.375:
+    IF new boxes on goals <= 0.25:
+      return -0.13616616758313752
+    ELSE:
+      return 0.27776058093881895
+  ELSE:
+    IF reachable floor fraction after <= 0.87083333730697632:
+      return 0.015007820430196094
+    ELSE:
+      return -0.017008720518301372
+Tree 16
+  IF matching distance change <= 0.013888888992369175:
+    IF action up <= 0.5:
+      return -0.0066921292467361365
+    ELSE:
+      return 0.037265652337585164
+  ELSE:
+    IF new boxes on goals <= -0.25:
+      return 0.050339257282666965
+    ELSE:
+      return -0.08125230019724916
+Tree 17
+  IF reachable push positions after <= 0.5625:
+    IF nearest push position before <= 0.013888888992369175:
+      return -0.031137622090827807
+    ELSE:
+      return 0.025650762557980485
+  ELSE:
+    IF action left <= 0.5:
+      return 0.004590484378283838
+    ELSE:
+      return -0.07414845136836941
+Tree 18
+  IF matching distance change <= -0.013888888992369175:
+    IF nearest push position after <= 0.041666666977107525:
+      return 0.006078857301779391
+    ELSE:
+      return 0.2433928849233361
+  ELSE:
+    IF nearest push position after <= 0.041666666977107525:
+      return 0.005221557302006188
+    ELSE:
+      return -0.025259800768619056
+Tree 19
+  IF nearest push position after <= 0.097222223877906799:
+    IF nearest push position before <= 0.069444445893168449:
+      return -0.0010321734629997847
+    ELSE:
+      return 0.04117956562706516
+  ELSE:
+    IF nearest push position before <= 0.1527777835726738:
+      return -0.09421592209447692
+    ELSE:
+      return 0.44244217203401526
+Tree 20
+  IF player on goal after <= 0.5:
+    IF nearest player to box after <= 0.069444445893168449:
+      return 0.009009934403692353
+    ELSE:
+      return -0.02809806979525765
+  ELSE:
+    IF nearest player to box after <= 0.069444445893168449:
+      return -0.04478246921368258
+    ELSE:
+      return 0.14745920613544772

@@ -1,0 +1,117 @@
+{
+  "language_version": 2,
+  "game": "sokoban_value",
+  "method": "board_value_tree",
+  "input": "board",
+  "rate": 1.0,
+  "trees": [
+    {
+      "feature": 86,
+      "threshold": 0.5,
+      "left": {
+        "feature": 62,
+        "threshold": 0.5,
+        "left": {
+          "feature": 82,
+          "threshold": 0.5,
+          "left": {
+            "feature": 58,
+            "threshold": 0.5,
+            "left": {
+              "value": 1.6830303538490834
+            },
+            "right": {
+              "value": 0.927866733840561
+            }
+          },
+          "right": {
+            "feature": 58,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.9144544187611441
+            },
+            "right": {
+              "value": 0.3910214915038908
+            }
+          }
+        },
+        "right": {
+          "feature": 82,
+          "threshold": 0.5,
+          "left": {
+            "feature": 58,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.8684343447119117
+            },
+            "right": {
+              "value": 0.3450377391610584
+            }
+          },
+          "right": {
+            "feature": 113,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.25697816603128865
+            },
+            "right": {
+              "value": 0.53732470524582
+            }
+          }
+        }
+      },
+      "right": {
+        "feature": 58,
+        "threshold": 0.5,
+        "left": {
+          "feature": 62,
+          "threshold": 0.5,
+          "left": {
+            "feature": 82,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.8606147297525201
+            },
+            "right": {
+              "value": 0.4070478118452671
+            }
+          },
+          "right": {
+            "feature": 32,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.32902967497887925
+            },
+            "right": {
+              "value": 0.5987003527459551
+            }
+          }
+        },
+        "right": {
+          "feature": 41,
+          "threshold": 0.5,
+          "left": {
+            "feature": 113,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.2339483842671619
+            },
+            "right": {
+              "value": 0.5053336862907853
+            }
+          },
+          "right": {
+            "feature": 37,
+            "threshold": 0.5,
+            "left": {
+              "value": 0.5020756569824049
+            },
+            "right": {
+              "value": 2.0133419036865234
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+Shared tactical move tree
+
+Columns are numbered 1-7 from left to right.
+Only non-full columns compete. Lowest column number breaks score ties.
+Final score = 1.0 x sum of tree scores (or column preferences for a board tree).
+
+Tree 1
+    IF Distance from center column <= 1.5:
+        IF Landing row (zero at top) <= 0.5:
+            IF Wins immediately <= 0.5:
+                IF Our winning columns after move <= 0.5:
+                    score = 0.240250
+                ELSE:
+                    score = 0.162382
+            ELSE:
+                IF Our open three-disc lines after move <= 2.5:
+                    score = 0.581745
+                ELSE:
+                    score = 0.000000
+        ELSE:
+            IF Distance from center column <= 0.5:
+                IF Occupies an opponent winning column <= 0.5:
+                    score = 0.382509
+                ELSE:
+                    score = 0.645378
+            ELSE:
+                IF Our open three-disc lines after move <= 1.5:
+                    score = 0.319621
+                ELSE:
+                    score = 0.368181
+    ELSE:
+        IF Landing row (zero at top) <= 2.5:
+            IF Landing row (zero at top) <= 1.5:
+                IF Opponent open three-disc lines after move <= 0.5:
+                    score = 0.301008
+                ELSE:
+                    score = 0.216566
+            ELSE:
+                IF Occupies an opponent winning column <= 0.5:
+                    score = 0.152199
+                ELSE:
+                    score = 0.254159
+        ELSE:
+            IF Distance from center column <= 2.5:
+                IF Our open three-disc lines after move <= 0.5:
+                    score = 0.083508
+                ELSE:
+                    score = 0.161176
+            ELSE:
+                IF Opponent open three-disc lines after move <= 0.5:
+                    score = 0.040367
+                ELSE:
+                    score = 0.083247

@@ -1,0 +1,152 @@
+[
+  {
+    "seed": 42,
+    "policy": "neural_teacher",
+    "test_states": 2920,
+    "teacher_agreement": 1.0,
+    "optimal_action_rate": 0.7756849315068493,
+    "immediate_deadlocks": 18,
+    "raw_illegal_argmax": 175,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 42,
+    "policy": "board_tree",
+    "test_states": 2920,
+    "teacher_agreement": 0.6537671232876713,
+    "optimal_action_rate": 0.6352739726027397,
+    "immediate_deadlocks": 123,
+    "raw_illegal_argmax": 88,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 42,
+    "policy": "move_tree",
+    "test_states": 2920,
+    "teacher_agreement": 0.8133561643835616,
+    "optimal_action_rate": 0.7592465753424658,
+    "immediate_deadlocks": 29,
+    "raw_illegal_argmax": 472,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 42,
+    "policy": "squared_ensemble",
+    "test_states": 2920,
+    "teacher_agreement": 0.8486301369863014,
+    "optimal_action_rate": 0.7551369863013698,
+    "immediate_deadlocks": 46,
+    "raw_illegal_argmax": 569,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 42,
+    "policy": "ranking_ensemble",
+    "test_states": 2920,
+    "teacher_agreement": 0.8058219178082192,
+    "optimal_action_rate": 0.7715753424657534,
+    "immediate_deadlocks": 46,
+    "raw_illegal_argmax": 1672,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 7,
+    "policy": "neural_teacher",
+    "test_states": 2920,
+    "teacher_agreement": 1.0,
+    "optimal_action_rate": 0.779109589041096,
+    "immediate_deadlocks": 18,
+    "raw_illegal_argmax": 166,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 7,
+    "policy": "board_tree",
+    "test_states": 2920,
+    "teacher_agreement": 0.6791095890410959,
+    "optimal_action_rate": 0.6520547945205479,
+    "immediate_deadlocks": 97,
+    "raw_illegal_argmax": 63,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 7,
+    "policy": "move_tree",
+    "test_states": 2920,
+    "teacher_agreement": 0.8304794520547946,
+    "optimal_action_rate": 0.7578767123287671,
+    "immediate_deadlocks": 38,
+    "raw_illegal_argmax": 446,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 7,
+    "policy": "squared_ensemble",
+    "test_states": 2920,
+    "teacher_agreement": 0.8544520547945206,
+    "optimal_action_rate": 0.7578767123287671,
+    "immediate_deadlocks": 46,
+    "raw_illegal_argmax": 401,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 7,
+    "policy": "ranking_ensemble",
+    "test_states": 2920,
+    "teacher_agreement": 0.8325342465753425,
+    "optimal_action_rate": 0.7578767123287671,
+    "immediate_deadlocks": 48,
+    "raw_illegal_argmax": 809,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 123,
+    "policy": "neural_teacher",
+    "test_states": 2920,
+    "teacher_agreement": 1.0,
+    "optimal_action_rate": 0.7732876712328767,
+    "immediate_deadlocks": 20,
+    "raw_illegal_argmax": 2032,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 123,
+    "policy": "board_tree",
+    "test_states": 2920,
+    "teacher_agreement": 0.6126712328767123,
+    "optimal_action_rate": 0.6465753424657534,
+    "immediate_deadlocks": 130,
+    "raw_illegal_argmax": 94,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 123,
+    "policy": "move_tree",
+    "test_states": 2920,
+    "teacher_agreement": 0.8089041095890411,
+    "optimal_action_rate": 0.7616438356164383,
+    "immediate_deadlocks": 32,
+    "raw_illegal_argmax": 100,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 123,
+    "policy": "squared_ensemble",
+    "test_states": 2920,
+    "teacher_agreement": 0.8599315068493151,
+    "optimal_action_rate": 0.7585616438356164,
+    "immediate_deadlocks": 34,
+    "raw_illegal_argmax": 1669,
+    "masked_illegal_actions": 0
+  },
+  {
+    "seed": 123,
+    "policy": "ranking_ensemble",
+    "test_states": 2920,
+    "teacher_agreement": 0.7931506849315069,
+    "optimal_action_rate": 0.7623287671232877,
+    "immediate_deadlocks": 50,
+    "raw_illegal_argmax": 927,
+    "masked_illegal_actions": 0
+  }
+]

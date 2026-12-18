@@ -1,0 +1,57 @@
+Board tree: cell values
+=======================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+Follow the conditions to a leaf, then choose the legal cell with the largest preference.
+If every legal preference is zero, choose the lowest-numbered legal cell.
+
+Tree 1
+    IF the center cell contains the rival's mark:
+        IF the bottom-left cell contains the rival's mark:
+            IF the top-right cell does not contain our mark:
+                IF the middle-left cell does not contain our mark:
+                    preferences = cell 1: 0.012500, cell 2: 0.025000, cell 3: 0.912500, cell 4: 0.012500, cell 5: 0.000000, cell 6: 0.025000, cell 7: 0.000000, cell 8: 0.012500, cell 9: 0.000000
+                ELSE:
+                    preferences = cell 1: 0.019231, cell 2: 0.019231, cell 3: 0.788462, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.019231, cell 7: 0.000000, cell 8: 0.057692, cell 9: 0.096154
+            ELSE:
+                IF the top-left cell does not contain our mark:
+                    preferences = cell 1: 0.358974, cell 2: 0.076923, cell 3: 0.000000, cell 4: 0.115385, cell 5: 0.000000, cell 6: 0.217949, cell 7: 0.000000, cell 8: 0.064103, cell 9: 0.166667
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.421053, cell 3: 0.000000, cell 4: 0.184211, cell 5: 0.000000, cell 6: 0.157895, cell 7: 0.000000, cell 8: 0.157895, cell 9: 0.078947
+        ELSE:
+            IF the bottom-left cell does not contain our mark:
+                IF the top-right cell contains the rival's mark:
+                    preferences = cell 1: 0.037879, cell 2: 0.068182, cell 3: 0.000000, cell 4: 0.068182, cell 5: 0.000000, cell 6: 0.068182, cell 7: 0.696970, cell 8: 0.022727, cell 9: 0.037879
+                ELSE:
+                    preferences = cell 1: 0.144404, cell 2: 0.115523, cell 3: 0.176895, cell 4: 0.093863, cell 5: 0.000000, cell 6: 0.108303, cell 7: 0.162455, cell 8: 0.083032, cell 9: 0.115523
+            ELSE:
+                IF the bottom-right cell contains the rival's mark:
+                    preferences = cell 1: 0.525773, cell 2: 0.072165, cell 3: 0.061856, cell 4: 0.185567, cell 5: 0.000000, cell 6: 0.092784, cell 7: 0.000000, cell 8: 0.061856, cell 9: 0.000000
+                ELSE:
+                    preferences = cell 1: 0.074766, cell 2: 0.098131, cell 3: 0.046729, cell 4: 0.172897, cell 5: 0.000000, cell 6: 0.112150, cell 7: 0.000000, cell 8: 0.205607, cell 9: 0.289720
+    ELSE:
+        IF the center cell does not contain our mark:
+            IF the top-left cell contains the rival's mark:
+                IF the bottom-right cell contains the rival's mark:
+                    preferences = cell 1: 0.000000, cell 2: 0.014706, cell 3: 0.073529, cell 4: 0.036765, cell 5: 0.786765, cell 6: 0.051471, cell 7: 0.036765, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.053125, cell 3: 0.125000, cell 4: 0.053125, cell 5: 0.415625, cell 6: 0.100000, cell 7: 0.118750, cell 8: 0.062500, cell 9: 0.071875
+            ELSE:
+                IF the top-left cell does not contain our mark:
+                    preferences = cell 1: 0.233663, cell 2: 0.025743, cell 3: 0.069307, cell 4: 0.035644, cell 5: 0.400000, cell 6: 0.039604, cell 7: 0.047525, cell 8: 0.057426, cell 9: 0.091089
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.070496, cell 3: 0.080940, cell 4: 0.086162, cell 5: 0.446475, cell 6: 0.039164, cell 7: 0.075718, cell 8: 0.044386, cell 9: 0.156658
+        ELSE:
+            IF the top-left cell does not contain our mark:
+                IF the top-left cell contains the rival's mark:
+                    preferences = cell 1: 0.000000, cell 2: 0.147239, cell 3: 0.184049, cell 4: 0.177914, cell 5: 0.000000, cell 6: 0.128834, cell 7: 0.193252, cell 8: 0.122699, cell 9: 0.046012
+                ELSE:
+                    preferences = cell 1: 0.363363, cell 2: 0.060060, cell 3: 0.123123, cell 4: 0.054054, cell 5: 0.000000, cell 6: 0.111111, cell 7: 0.102102, cell 8: 0.102102, cell 9: 0.084084
+            ELSE:
+                IF the bottom-right cell contains the rival's mark:
+                    preferences = cell 1: 0.000000, cell 2: 0.054348, cell 3: 0.260870, cell 4: 0.130435, cell 5: 0.000000, cell 6: 0.250000, cell 7: 0.184783, cell 8: 0.119565, cell 9: 0.000000
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.030928, cell 3: 0.020619, cell 4: 0.041237, cell 5: 0.000000, cell 6: 0.030928, cell 7: 0.010309, cell 8: 0.010309, cell 9: 0.855670

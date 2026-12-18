@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "teacher_seeds": [
+    42,
+    7,
+    123
+  ],
+  "split_seed": 830117,
+  "validation_case_seed": 830119,
+  "test_case_seed": 830123,
+  "rollout_seed": 830129,
+  "cases_per_distance_band": 8,
+  "ply_budget": 100,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "batch_size": 512,
+  "device": "cpu",
+  "distillation_states": 20000,
+  "distillation_seed": 830137,
+  "tree_depths": [
+    4,
+    8,
+    12
+  ],
+  "ensemble_depths": [
+    2,
+    3
+  ],
+  "ensemble_counts": [
+    10,
+    30
+  ],
+  "ensemble_rate": 0.1,
+  "rule_audit_positions": 10000,
+  "rule_audit_seed": 234199,
+  "method": "exact_supervised_KRK_values_with_separate_unshielded_and_tablebase_certified_modes",
+  "source_sha256": "68e9549ae95946ad759df86983ac1a8f45ba59a55284464ab5067bc765dfcc87",
+  "software": {
+    "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "torch": "2.15.0",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "pygame": "2.6.1",
+    "pytest": "9.2.0",
+    "chess": "1.11.2"
+  }
+}

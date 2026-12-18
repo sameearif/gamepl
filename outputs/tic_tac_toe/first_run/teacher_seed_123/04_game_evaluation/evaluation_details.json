@@ -1,0 +1,194 @@
+{
+  "random_reference": {
+    "against_random": {
+      "wins": 406,
+      "draws": 146,
+      "losses": 448,
+      "illegal_move_forfeits": 0
+    },
+    "against_perfect": {
+      "wins": 0,
+      "draws": 95,
+      "losses": 905,
+      "illegal_move_forfeits": 0
+    }
+  },
+  "perfect_reference": {
+    "against_random": {
+      "wins": 913,
+      "draws": 87,
+      "losses": 0,
+      "illegal_move_forfeits": 0
+    },
+    "against_perfect": {
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "illegal_move_forfeits": 0
+    }
+  },
+  "neural_teacher": {
+    "against_random": {
+      "wins": 922,
+      "draws": 33,
+      "losses": 45,
+      "illegal_move_forfeits": 0
+    },
+    "against_perfect": {
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "illegal_move_forfeits": 0
+    }
+  },
+  "board_cells": {
+    "against_random": {
+      "wins": 897,
+      "draws": 39,
+      "losses": 64,
+      "illegal_move_forfeits": 0
+    },
+    "against_perfect": {
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "illegal_move_forfeits": 0
+    },
+    "test_imitation": {
+      "boards": 677,
+      "agreement": 0.6159527326440177,
+      "raw_agreement": 0.5878877400295421,
+      "raw_illegal_choices": 42,
+      "zero_support_fallbacks": 35
+    },
+    "unfiltered_against_random": {
+      "wins": 869,
+      "draws": 34,
+      "losses": 97,
+      "illegal_move_forfeits": 41
+    },
+    "unfiltered_against_perfect": {
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "illegal_move_forfeits": 0
+    }
+  },
+  "board_tactics": {
+    "against_random": {
+      "wins": 860,
+      "draws": 107,
+      "losses": 33,
+      "illegal_move_forfeits": 0
+    },
+    "against_perfect": {
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "illegal_move_forfeits": 0
+    },
+    "test_imitation": {
+      "boards": 677,
+      "agreement": 0.6277695716395865,
+      "raw_agreement": 0.5908419497784343,
+      "raw_illegal_choices": 75,
+      "zero_support_fallbacks": 8
+    },
+    "unfiltered_against_random": {
+      "wins": 135,
+      "draws": 5,
+      "losses": 860,
+      "illegal_move_forfeits": 860
+    },
+    "unfiltered_against_perfect": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 1000,
+      "illegal_move_forfeits": 1000
+    }
+  },
+  "move_tactics": {
+    "against_random": {
+      "wins": 907,
+      "draws": 86,
+      "losses": 7,
+      "illegal_move_forfeits": 0
+    },
+    "against_perfect": {
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "illegal_move_forfeits": 0
+    },
+    "test_imitation": {
+      "boards": 677,
+      "agreement": 0.6750369276218612,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    }
+  },
+  "move_after_effects": {
+    "against_random": {
+      "wins": 917,
+      "draws": 70,
+      "losses": 13,
+      "illegal_move_forfeits": 0
+    },
+    "against_perfect": {
+      "wins": 0,
+      "draws": 500,
+      "losses": 500,
+      "illegal_move_forfeits": 0
+    },
+    "test_imitation": {
+      "boards": 677,
+      "agreement": 0.6691285081240768,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    }
+  },
+  "squared_error_ensemble": {
+    "against_random": {
+      "wins": 893,
+      "draws": 102,
+      "losses": 5,
+      "illegal_move_forfeits": 0
+    },
+    "against_perfect": {
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "illegal_move_forfeits": 0
+    },
+    "test_imitation": {
+      "boards": 677,
+      "agreement": 0.6883308714918759,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    }
+  },
+  "ranking_ensemble": {
+    "against_random": {
+      "wins": 936,
+      "draws": 53,
+      "losses": 11,
+      "illegal_move_forfeits": 0
+    },
+    "against_perfect": {
+      "wins": 0,
+      "draws": 500,
+      "losses": 500,
+      "illegal_move_forfeits": 0
+    },
+    "test_imitation": {
+      "boards": 677,
+      "agreement": 0.6765140324963073,
+      "raw_agreement": null,
+      "raw_illegal_choices": null,
+      "zero_support_fallbacks": null
+    }
+  }
+}

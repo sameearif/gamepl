@@ -1,0 +1,22 @@
+{
+  "board_value_tree": {
+    "candidate": "depth_12",
+    "nodes": 2373,
+    "validation_teacher_mae_steps": 13.811785894883938
+  },
+  "geometry_value_tree": {
+    "candidate": "depth_8",
+    "nodes": 391,
+    "validation_teacher_mae_steps": 4.290390575835094
+  },
+  "squared_value_ensemble": {
+    "candidate": "depth_3_trees_30",
+    "nodes": 451,
+    "validation_teacher_mae_steps": 5.145405363504282
+  },
+  "absolute_value_ensemble": {
+    "candidate": "depth_3_trees_30",
+    "nodes": 451,
+    "validation_teacher_mae_steps": 4.776746715293
+  }
+}

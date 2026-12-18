@@ -1,0 +1,9 @@
+{
+  "domain": "original training+validation only; old exposed test excluded",
+  "states": 11522,
+  "unique_observations": 10170,
+  "conflicting_optimal_action_groups": 283,
+  "best_possible_deterministic_optimal_action_rate_given_identical_feature_arrays": 0.9734421107446624,
+  "unavoidable_errors_from_exact_feature_collisions": 306,
+  "note": "This collision bound concerns the old 24-feature shared action representation, not the full board or graph planner."
+}

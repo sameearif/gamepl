@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "toolchain": "leanprover/lean4:v4.24.0",
+  "source_sha256": "1d11d5411be5856698f01131bc46dc467f7df56831e476a5b204d7f3eb7746c1",
+  "kernel_checked": true,
+  "theorem_count": 5,
+  "axioms": [
+    "propext"
+  ],
+  "log": "'GamePL.compileK_correct' depends on axioms: [propext]\n'GamePL.compile_correct' depends on axioms: [propext]\n'GamePL.simplify_correct' depends on axioms: [propext]\n'GamePL.optimized_compile_correct' depends on axioms: [propext]\n'GamePL.observer_preservation' depends on axioms: [propext]\n",
+  "trust_boundary": "Abstract typed predicate trees and structured stack code only. Not a kernel proof of Python generation, JSON parsing, feature code, floating point, minimax, or game rules."
+}

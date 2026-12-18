@@ -1,0 +1,57 @@
+Board tree: tactical features
+=============================
+
+X means us, O the rival. Cell numbers run 1-9 in reading order.
+Only empty cells are candidates. The lowest cell number breaks score ties.
+Feature definitions and their implementation cost are part of this program.
+
+Follow the conditions to a leaf, then choose the legal cell with the largest preference.
+If every legal preference is zero, choose the lowest-numbered legal cell.
+
+Tree 1
+    IF center: opponent can win here is false:
+        IF bottom-left: we can win here is false:
+            IF top-right: opponent can win here is false:
+                IF bottom-right: opponent can win here is false:
+                    preferences = cell 1: 0.179856, cell 2: 0.125623, cell 3: 0.090205, cell 4: 0.110681, cell 5: 0.112894, cell 6: 0.102380, cell 7: 0.095739, cell 8: 0.100719, cell 9: 0.081904
+                ELSE:
+                    preferences = cell 1: 0.043333, cell 2: 0.070000, cell 3: 0.026667, cell 4: 0.063333, cell 5: 0.010000, cell 6: 0.033333, cell 7: 0.026667, cell 8: 0.033333, cell 9: 0.693333
+            ELSE:
+                IF top-right: we can win here is false:
+                    preferences = cell 1: 0.029851, cell 2: 0.049751, cell 3: 0.592040, cell 4: 0.059701, cell 5: 0.029851, cell 6: 0.049751, cell 7: 0.044776, cell 8: 0.074627, cell 9: 0.069652
+                ELSE:
+                    preferences = cell 1: 0.009091, cell 2: 0.036364, cell 3: 0.881818, cell 4: 0.027273, cell 5: 0.000000, cell 6: 0.009091, cell 7: 0.009091, cell 8: 0.027273, cell 9: 0.000000
+        ELSE:
+            IF top-middle: we can win here is false:
+                IF middle-left: we can win here is false:
+                    preferences = cell 1: 0.035714, cell 2: 0.026786, cell 3: 0.031250, cell 4: 0.013393, cell 5: 0.008929, cell 6: 0.049107, cell 7: 0.803571, cell 8: 0.004464, cell 9: 0.026786
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 1.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+            ELSE:
+                IF bottom-middle: we can fork here is false:
+                    preferences = cell 1: 0.000000, cell 2: 0.785714, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.214286, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000
+    ELSE:
+        IF center: we can win here is false:
+            IF top-right: opponent can win here is false:
+                IF bottom-right: opponent can win here is false:
+                    preferences = cell 1: 0.071429, cell 2: 0.046218, cell 3: 0.025210, cell 4: 0.033613, cell 5: 0.638655, cell 6: 0.063025, cell 7: 0.063025, cell 8: 0.037815, cell 9: 0.021008
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.040000, cell 3: 0.000000, cell 4: 0.040000, cell 5: 0.320000, cell 6: 0.040000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.560000
+            ELSE:
+                IF middle-right: we can fork here is false:
+                    preferences = cell 1: 0.043478, cell 2: 0.000000, cell 3: 0.652174, cell 4: 0.086957, cell 5: 0.217391, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 1.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+        ELSE:
+            IF bottom-left: we can win here is false:
+                IF top-middle: we can win here is false:
+                    preferences = cell 1: 0.000000, cell 2: 0.014706, cell 3: 0.000000, cell 4: 0.014706, cell 5: 0.931373, cell 6: 0.004902, cell 7: 0.019608, cell 8: 0.004902, cell 9: 0.009804
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 1.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 0.000000, cell 8: 0.000000, cell 9: 0.000000
+            ELSE:
+                IF the bottom-middle cell does not contain our mark:
+                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.666667, cell 6: 0.000000, cell 7: 0.333333, cell 8: 0.000000, cell 9: 0.000000
+                ELSE:
+                    preferences = cell 1: 0.000000, cell 2: 0.000000, cell 3: 0.000000, cell 4: 0.000000, cell 5: 0.000000, cell 6: 0.000000, cell 7: 1.000000, cell 8: 0.000000, cell 9: 0.000000

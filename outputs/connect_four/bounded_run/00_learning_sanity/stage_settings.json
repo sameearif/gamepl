@@ -1,0 +1,10 @@
+{
+  "pool_sha256": "4f2dd64024fc3bea6ddbcb910291882d4f0789889b1b69e772af2c4ff31fbb12",
+  "seed": 42,
+  "steps": 2000,
+  "device": "mps",
+  "boards_per_kind": 12,
+  "target": "Double DQN",
+  "bounded_values": true,
+  "criteria": "All tiny-set wins/blocks correct; terminal prediction mean absolute error <= 0.10"
+}

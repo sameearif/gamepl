@@ -1,0 +1,25 @@
+Training case,Board,Chosen column,Winning columns,Safe columns,Correct tactical choice
+Immediate win,. . . X . . . / . . . X . . . / . . . X . . . / O . . O . . . / O . . O O . . / X . X X O . .,2,2,1 2 3 5 6 7,True
+Immediate win,. . O O X . . / . . X X O . . / X . O O O . . / X . O X X . . / X X X O O O X / O X O X O X O,1,1 2,1 2 7,True
+Immediate win,. . O O O . . / . . X O X . . / . . O X O . . / . . O O X . . / . . O X X . O / O X X O X X X,6,6,1 6 7,True
+Immediate win,. . X X . . . / . . O X . . . / . . X O . . . / . . O O . . . / . . X X X O . / . O X O O X O,2,2,2 5,True
+Immediate win,. . . O . . . / . . . O X . . / . . . X O O . / X O O O X X . / X O X X O X . / X O O O X X .,1,1 7,1 2 7,True
+Immediate win,. . . O . . . / . . . O . . . / . . . X . . . / . . O O . . . / . . X O . . . / . . X X X . O,2,2 6,1 2 3 5 6 7,True
+Immediate win,. . . O . . . / . . . O . . . / . . O X . . . / . . X O . . O / O . O X . . X / X O X O X . X,2,2,1 2 3 5 6 7,True
+Immediate win,. . O X . . . / . . O O . . . / X . X X . . . / O . X O O . . / X . O O X X O / X O X O X O X,2,2,2 5,True
+Immediate win,. . X X . . . / . . O O . . . / X . X X X . . / O . O O X . . / O . O X X . O / O X X O O O X,6,5 6,1 5 6 7,True
+Immediate win,. . O O . . . / . . X X . . . / X . O O O . . / O . X X X O . / O . X X O X X / O . X X O O O,6,6,6,True
+Immediate win,. . X O . . . / . . O X . . . / . . O O . . . / . . X X O X . / . . O O X X . / X X O X O O .,5,5,5 6,True
+Immediate win,. . X X . . . / . . O X . . . / . . O O . . . / . X X X . O X / O X X X O O O / O X O O O X O,5,1 2 5,1 2 5,True
+Blockable threat,. . X X X . . / . . X O O . . / . O O X X . . / O X X O O X . / X O O X O O X / O O O X X X O,6,,2,False
+Blockable threat,. . . X . . . / . . O O . . . / X . O X . . . / O . O X . . . / O . X O . . X / X . O X O . X,3,,3,True
+Blockable threat,. . O X . . . / . . O O . O . / . . X X X O . / . . O O X X . / . . O X O O . / . X X O X O X,7,,5,False
+Blockable threat,. . . X . . . / . . . O . . . / . . . O . . X / . . X X O . O / . . O X O X O / X . X O O X O,5,,5,True
+Blockable threat,. . . . . . . / . . . . . . . / . . . . . . . / . . . O . . . / X . . O . . . / X . . O . X O,4,,4,True
+Blockable threat,. . O O . . . / . . X O . . . / . . O O O . . / . . O X X . . / X O X O O . X / X X X O O X X,7,,5,False
+Blockable threat,. . O O . . . / . . O X . . . / . . X O . . . / . . X X O . . / . . O O X . O / X X O X X O X,6,,6,True
+Blockable threat,. . O X . . . / . . X O O . O / . . O O X . X / . . X X O . O / X X O X O . X / X X O O X O O,6,,6,True
+Blockable threat,. . . O . . . / . . . X . . . / . . . O . . . / . . . O X . . / . . O X O . . / . O X O X . X,5,,5,True
+Blockable threat,. . . O . . . / . . . X . . . / . . . O . . . / . . . X . . . / . O O X X . . / O X O O X O X,3,,3,True
+Blockable threat,. . . . . . . / . . . . . . . / . X . O . . . / . X . O . . . / . O . O . . . / . O . X . X .,4,,4,True
+Blockable threat,. . . X . . . / . . . O . . . / . . . X . . . / O . . O O X . / X X . O O X . / X O X X O O .,5,,5,True

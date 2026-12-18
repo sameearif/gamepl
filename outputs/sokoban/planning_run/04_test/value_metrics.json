@@ -1,0 +1,89 @@
+[
+  {
+    "seed": 42,
+    "policy": "neural_search",
+    "reference_mae_steps": 5.027089595794678
+  },
+  {
+    "seed": 42,
+    "policy": "board_value_tree",
+    "teacher_mae_steps": 12.31588594612413,
+    "reference_mae_steps": 13.074371173596797
+  },
+  {
+    "seed": 42,
+    "policy": "geometry_value_tree",
+    "teacher_mae_steps": 4.132615681130694,
+    "reference_mae_steps": 4.253954090627636
+  },
+  {
+    "seed": 42,
+    "policy": "squared_value_ensemble",
+    "teacher_mae_steps": 4.98258374700012,
+    "reference_mae_steps": 4.84392686517581
+  },
+  {
+    "seed": 42,
+    "policy": "absolute_value_ensemble",
+    "teacher_mae_steps": 4.6663623814362545,
+    "reference_mae_steps": 4.77910295355604
+  },
+  {
+    "seed": 7,
+    "policy": "neural_search",
+    "reference_mae_steps": 5.093155860900879
+  },
+  {
+    "seed": 7,
+    "policy": "board_value_tree",
+    "teacher_mae_steps": 12.016953734592654,
+    "reference_mae_steps": 13.254373018706643
+  },
+  {
+    "seed": 7,
+    "policy": "geometry_value_tree",
+    "teacher_mae_steps": 4.664143111868929,
+    "reference_mae_steps": 4.0422548602400585
+  },
+  {
+    "seed": 7,
+    "policy": "squared_value_ensemble",
+    "teacher_mae_steps": 5.341609175111934,
+    "reference_mae_steps": 4.931982612028925
+  },
+  {
+    "seed": 7,
+    "policy": "absolute_value_ensemble",
+    "teacher_mae_steps": 5.1660305747009625,
+    "reference_mae_steps": 4.398786337636326
+  },
+  {
+    "seed": 123,
+    "policy": "neural_search",
+    "reference_mae_steps": 5.528790473937988
+  },
+  {
+    "seed": 123,
+    "policy": "board_value_tree",
+    "teacher_mae_steps": 11.741470961533262,
+    "reference_mae_steps": 13.017079748303718
+  },
+  {
+    "seed": 123,
+    "policy": "geometry_value_tree",
+    "teacher_mae_steps": 4.877519714107177,
+    "reference_mae_steps": 4.140667250527684
+  },
+  {
+    "seed": 123,
+    "policy": "squared_value_ensemble",
+    "teacher_mae_steps": 5.651228599818819,
+    "reference_mae_steps": 5.1650456249408645
+  },
+  {
+    "seed": 123,
+    "policy": "absolute_value_ensemble",
+    "teacher_mae_steps": 5.347071895028102,
+    "reference_mae_steps": 4.458097025473633
+  }
+]

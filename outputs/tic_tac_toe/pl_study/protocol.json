@@ -1,0 +1,17 @@
+{
+  "registered_before_new_fits": true,
+  "status": "Exploratory follow-up; historical partitions are exposed, not fresh confirmatory tests",
+  "teacher_seeds": [42, 7, 123],
+  "depths": [2, 4, 6, 8, 10],
+  "features": "board_tactics, unchanged 45-coordinate function",
+  "weights": ["uniform", "neural_q_spread", "exact_value_spread_privileged"],
+  "neural_q_spread": "1 + (max legal teacher Q - min legal teacher Q); training states only",
+  "exact_value_spread_privileged": "1 + (max legal minimax value - min legal minimax value); training states only; privileged specification control",
+  "fit": "DecisionTreeClassifier; teacher action labels; normalize weights to mean one; identical seed/depth/features/data",
+  "selection": "Within each weighting method and seed, validation fidelity descending, then nodes ascending, then depth ascending",
+  "audit": "All candidates: exhaustive 4520-board minimax outcome errors and two fixed-minimax seat traces; never select on these audits",
+  "repair": "Selected uniform classifier only: use all 4520 states and exact minimax constraints to repair leaves, refining with raw cell predicates as needed. This is finite-domain synthesis, not held-out learning.",
+  "repair_goal": "Every reachable decision chooses an outcome-optimal legal action; no runtime oracle",
+  "controls": "Original programs and selected uniform/weighted classifiers; same wrapper; size, fidelity and strategic error reported separately",
+  "formal_scope": "Lean abstract typed-tree optimizer and continuation compiler; Python and IEEE arithmetic remain outside kernel theorem"
+}

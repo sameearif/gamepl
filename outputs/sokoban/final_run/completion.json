@@ -1,0 +1,71 @@
+{
+  "status": "complete_bounded_supervised_pilot",
+  "plan": {
+    "schema_version": 1,
+    "level_seed": 271828,
+    "split_seed": 161803,
+    "rollout_seed": 314159,
+    "levels": 60,
+    "training_layouts": 40,
+    "validation_layouts": 10,
+    "test_layouts": 10,
+    "teacher_seeds": [
+      42,
+      7,
+      123
+    ],
+    "epochs": 120,
+    "learning_rate": 0.002,
+    "batch_size": 512,
+    "cases_per_level": 12,
+    "horizon": 128,
+    "board_depths": [
+      4,
+      8,
+      12
+    ],
+    "move_depths": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "ensemble_depths": [
+      2,
+      3
+    ],
+    "ensemble_counts": [
+      5,
+      10,
+      20
+    ],
+    "ensemble_rate": 0.5,
+    "training_method": "exact_solver_supervised_multi_optimal_action_imitation",
+    "architecture": "sokoban_shared_24_64_64_v1",
+    "device": "cpu",
+    "source_sha256": "bc4cbd0e1834b6166ee66140e1af47adf2b603b3320b291e341c755443d0b5a9",
+    "software": {
+      "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+      "torch": "2.15.0",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.9.1",
+      "matplotlib": "3.11.2",
+      "pygame": "2.6.1",
+      "pytest": "9.2.0"
+    }
+  },
+  "stages": {
+    "00_benchmark": "82c6db93379bf81596161c36d0df24807ab4776ea04aa64fcaa2f9d545703006",
+    "04_evaluation": "fd361b3eafaf99df777095c4399d162d49c6358d08d02923c2b5bd45e06f925a",
+    "05_report": "32ea0b50f7f11c1b69f6adea5a79ca074d5856899c8616970c62e9409a3147f5",
+    "teacher_seed_123/01_teacher": "084699beb6c7d07d6c4a385eb7b71c4c5159db4432fc905e2012cb89fbd31a38",
+    "teacher_seed_123/02_examples": "88dbf8b68ee286d7a3af00af00b5371a396e0f83fdba61b5298209a8b277320a",
+    "teacher_seed_123/03_programs": "063bca6b6a97d0982b3202c2278628cee57c6fc8722c74a02dce970c7e3ac135",
+    "teacher_seed_7/01_teacher": "b7d70ab623261d8471080243eb3a282d6e04e1e9ebda467cd07190d3dfef3619",
+    "teacher_seed_7/02_examples": "7b2463db5a2713c364e4cce71da9d22731d44a855c5e732b2c4544b1c33b5872",
+    "teacher_seed_7/03_programs": "618ce691492be7fe2eb55c470e8c2d30b118f631f35744838da2d29f4dd7104a",
+    "teacher_seed_42/01_teacher": "4a63c03f2d776df8dcd5e3198f21d8b90ce6297078e03b04f3627d6686bec5e6",
+    "teacher_seed_42/02_examples": "09a6a581baaf73e97c6a5244da0ce5d212f1739302dcf3a386a1391e44747c09",
+    "teacher_seed_42/03_programs": "57364eb526f6601aa86340ff60aea07e04fb367acc48a1ed4f1a8fea256bcb58"
+  }
+}

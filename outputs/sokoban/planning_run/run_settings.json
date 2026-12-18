@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "level_seed": 873201,
+  "split_seed": 552811,
+  "sample_seed": 237119,
+  "case_seed": 679011,
+  "split_counts": [
+    300,
+    40,
+    40
+  ],
+  "states_per_class": 128,
+  "cases_per_level": 10,
+  "deadlock_target": 64,
+  "teacher_seeds": [
+    42,
+    7,
+    123
+  ],
+  "epochs": 80,
+  "learning_rate": 0.001,
+  "batch_size": 512,
+  "tree_depths": [
+    4,
+    8,
+    12
+  ],
+  "ensemble_depths": [
+    2,
+    3
+  ],
+  "ensemble_counts": [
+    10,
+    30
+  ],
+  "ensemble_rate": 0.1,
+  "distillation_states": 20000,
+  "distillation_seed": 480971,
+  "search_budget": 2000,
+  "greedy_horizon": 128,
+  "minimum_solve_rate": 0.95,
+  "method": "full_board_value_supervision_and_explicit_graph_search",
+  "device": "cpu",
+  "source_sha256": "c712967c15ced3361ce6cbf8055f7337e9c6e71dfaa8e50094ce5416ea006c7f",
+  "software": {
+    "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "torch": "2.15.0",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "pygame": "2.6.1",
+    "pytest": "9.2.0"
+  },
+  "baseline_manifest_sha256": "84fb1a4a255ea710a2590aa73be960040dcf46a59f162c7e0197995794126a39"
+}
