@@ -93,4 +93,4 @@ New runs, local environment listings and generated snapshot archives stay outsid
 
 ## Collaboration and AI disclosure
 
-This was an individual project with no collaborators outside the course. I used OpenAI ChatGPT and Codex to brainstorm the project idea, find relevant literature, write and debug code and tests, and run and analyze experiments. They also helped develop proofs, create figures, and draft and polish the report.
+This was an individual project with no collaborators outside the course. I used OpenAI ChatGPT and Codex to brainstorm the project idea, find relevant literature, and write and debug code and tests. They also helped develop proofs, create figures, and draft and polish the report.
