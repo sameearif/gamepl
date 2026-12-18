@@ -41,18 +41,28 @@ python tools/check_final.py
 
 The checker works in a temporary directory. It checks both Lean files, runs the tests, compares interpreted and compiled policies, reproduces the 36 matched comparisons, refits 45 classifiers, reruns finite-domain repair and checks the regenerated results against the stored files. To run only the Python portion, use `python tools/check_final.py --skip-lean`.
 
-For a focused repair run, choose a new output directory.
-
-```sh
-python tools/final_repair.py --output outputs/tic_tac_toe/my_repair
-```
-
 ### What the checks establish
 
 - [Policy.lean](formal/Policy.lean) proves preservation for a typed tree language, a simplifier and a structured stack machine. [Preference.lean](formal/Preference.lean) proves two lemmas about choosing a feasible move order.
 - The [Python compiler audit](reports/cross_game/language_audit/audit.json) records zero mismatches across 81,360 board-policy pairs. The Lean model abstracts feature comparisons and does not certify the Python backend.
 - The [repair experiment](outputs/tic_tac_toe/final_study/summary.json) uses every reachable decision as a synthesis constraint. The priority method reduces node counts by 25–28% relative to a common-action repair. All 15 synthesized policies preserve minimax value throughout this finite domain. This measures correctness on the enumerated game, with no claim of generalization.
 - [Cross-game measurements](reports/cross_game/data/) separate action fidelity, value error and gameplay. The games have different teachers, feature sets and execution rules. Their scores should be interpreted separately.
+
+## Guide to the experimental results
+
+The two Lean files use the pinned toolchain and its standard library. To check just the repair solver, run the following command with a new output directory. It reads the exported classifiers directly and requires no neural checkpoints.
+
+```sh
+python tools/final_repair.py --output outputs/tic_tac_toe/my_repair
+```
+
+| Report item | Supporting files |
+| --- | --- |
+| Table 1 · Selected players | [Original player comparison](outputs/tic_tac_toe/first_run/06_research_report/selected_player_comparison.csv) |
+| Figure 1 · Losing move | [Board, scores, tree paths and game trace](reports/cross_game/data/failure_walkthrough.json) |
+| Figure 2 · Matched objectives | [All 36 comparisons and traces](reports/cross_game/data/tictactoe_controlled.json) |
+| Table 2 · Weighting | [All 45 candidate fits](outputs/tic_tac_toe/pl_study/) and [independent audit](outputs/tic_tac_toe/pl_study/independent_audit.json) |
+| Table 3 and Figure 3 · Repair | [Exported trees and direct synthesis controls](outputs/tic_tac_toe/final_study/) and [results summary](outputs/tic_tac_toe/final_study/summary.json) |
 
 ## Train a new Tic-tac-toe teacher
 
